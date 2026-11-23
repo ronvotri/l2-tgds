@@ -20,16 +20,17 @@
     "1.0.33"
   ],
   "upstream_version": "v0.4.10",
-  "published_date": "2026-11-21",
+  "published_date": "2026-11-23",
   "artifact": "L2-VietHoa-Patch-1.0-len-1.0.33.zip",
-  "bytes": 10535857,
-  "sha256": "233276de24c94f2086fc4eefd1bfc21c1292eceb76bc9427144ef8a032d614cf",
+  "bytes": 10541068,
+  "sha256": "ce52fed42326cb75375fc29b05541f675bc8668148d03d16a7a10b9f2a65a1ec",
   "baseline_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
   "artifact_distribution": "separate-from-git",
   "source": "https://updates.l2livingworlds.space/releases.json",
   "native_loot_inventory_cases": 23,
   "scripts_compiled": 928,
   "live_client_gameplay_tested": false,
-  "revision": "shutdown-single-notice-20261121",
-  "shutdown_popup_reentrancy_tested": true
+  "revision": "raid-guide-20261123",
+  "shutdown_popup_reentrancy_tested": true,
+  "raid_guide_commands_and_navigation_verified": true
 }

@@ -39,3 +39,8 @@ ZIP/binary/save/model không đưa GitHub; [metadata/checksum](../releases/1.0.3
 Đã sửa riêng UiWindow.ps1: Done guard và Stop/Dispose trước popup, Stop hủy các monitor cũ, chặn click trùng đang chờ, lỗi shutdown thực vẫn báo một lần. Không đổi Stop.ps1/core hoặc database/save. Tái hiện 4 popup bằng WinForms Timer/message pump thật, notification/process stubbed; bản mới đúng một báo lỗi, shutdown Config chủ động không báo, success/timeout/click trùng đều qua. Không dừng server thật để test lại chỉ vì lỗi giao diện.
 
 Cùng số 1.0.33, revision shutdown-single-notice-20261121. ZIP cũ giữ lịch sử. Đã áp demo bằng thay một script và hash manifest có backup; đóng/mở lại bảng điều khiển để nạp script mới. Người dùng 1.0.32 hoặc 1.0.33 cũ tải lại patch cộng dồn mới nhất.
+
+## Bổ sung 2026-11-23 — Hướng dẫn raid trong game
+[OBSERVED] Thêm nút Đi raid boss ở .lenhgame, giữ texture/kích thước 100x22. Trang gồm tuyển đội theo cấp, kênh Tổ đội cho assist/all attack, raid party/raid party living/raid parties, điều kiện đội trưởng và giới hạn đội phụ, khoảng cách/đường đi/vai trò hỗ trợ/Raid Curse, tùy chọn chỉ tuyển Phantom trong thành và luật Command Channel gốc.
+
+Biên dịch PlayerGuide, đối chiếu native parser cho các lệnh, kiểm tra menu/quay lại/allow-list và giới hạn HTML (trang raid 1933 ký tự) qua. Chưa mở xem trong client. Cài main/demo có backup và cập nhật nguồn Việt hóa tách riêng, không đổi combat/core/save; server đang chạy cần khởi động lại để nạp Java script mới. Cùng số 1.0.33, revision raid-guide-20261123; ZIP trước giữ lịch sử.

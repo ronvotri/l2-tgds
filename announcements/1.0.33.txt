@@ -1,2 +1,1 @@
-🎮 Bổ sung patch 1.0.33: sửa lỗi bấm “Lưu và tắt” làm hiện hàng loạt hộp báo lỗi Config. Không đổi phần lưu dữ liệu server; giữ save, AI và cấu hình riêng.
-Ai đang dùng 1.0.32 hoặc đã tải 1.0.33 trước đó hãy tải gói 1.0.33 mới nhất, cài rồi đóng/mở lại bảng điều khiển. Không cần tải lại game hoặc cài từng patch.
+🎮 Bổ sung 1.0.33: thêm mục Đi raid boss trong Lệnh game (.lenhgame), hướng dẫn gọi đội phụ, ra lệnh đánh và kiểm tra bot đứng chờ. Giữ bản sửa thông báo Lưu và tắt, AI và save. Ai đã cài 1.0.33 trước đó tải lại patch mới nhất; cài xong mở lại server.
