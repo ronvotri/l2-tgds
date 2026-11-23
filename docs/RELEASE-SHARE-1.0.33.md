@@ -44,3 +44,8 @@ Cùng số 1.0.33, revision shutdown-single-notice-20261121. ZIP cũ giữ lịc
 [OBSERVED] Thêm nút Đi raid boss ở .lenhgame, giữ texture/kích thước 100x22. Trang gồm tuyển đội theo cấp, kênh Tổ đội cho assist/all attack, raid party/raid party living/raid parties, điều kiện đội trưởng và giới hạn đội phụ, khoảng cách/đường đi/vai trò hỗ trợ/Raid Curse, tùy chọn chỉ tuyển Phantom trong thành và luật Command Channel gốc.
 
 Biên dịch PlayerGuide, đối chiếu native parser cho các lệnh, kiểm tra menu/quay lại/allow-list và giới hạn HTML (trang raid 1933 ký tự) qua. Chưa mở xem trong client. Cài main/demo có backup và cập nhật nguồn Việt hóa tách riêng, không đổi combat/core/save; server đang chạy cần khởi động lại để nạp Java script mới. Cùng số 1.0.33, revision raid-guide-20261123; ZIP trước giữ lịch sử.
+
+## Bổ sung 2026-11-23 — Công tắc Raid Curse trong cấu hình
+[OBSERVED] Boss raid → Raid Curse có công tắc Cho phép đánh boss thấp cấp, không bị Raid Curse, liên kết khóa native DisableRaidCurse trong NPC.ini. Không tự đổi NPC.ini/default khi cài. Bật rồi lưu và khởi động lại server; tắt dùng luật gốc. Help nêu rõ áp dụng người chơi/bot cao hơn boss trên 8 cấp, tắt cả zone curse như Queen Ant, không gỡ curse hiện có hoặc bỏ luật loot/điều kiện chiến đấu khác.
+
+QA Edge headless: click True/False, serialize chỉ thay đúng khóa, roundtrip khớp, không lỗi JS; đã xem screenshot panel. Cài UI main/demo và nguồn Việt hóa có backup/hash, không đổi core/save/config. Cùng 1.0.33, revision raid-curse-option-20261123; ZIP cũ giữ lịch sử. Tải lại trang cấu hình để thấy nút mới.

@@ -1,1 +1,1 @@
-🎮 Bổ sung 1.0.33: thêm mục Đi raid boss trong Lệnh game (.lenhgame), hướng dẫn gọi đội phụ, ra lệnh đánh và kiểm tra bot đứng chờ. Giữ bản sửa thông báo Lưu và tắt, AI và save. Ai đã cài 1.0.33 trước đó tải lại patch mới nhất; cài xong mở lại server.
+🎮 Bổ sung 1.0.33: thêm công tắc tắt Raid Curse trong Cấu hình → Boss raid. Cho phép người chơi/bot cấp cao đánh boss thấp cấp mà không bị curse; mặc định giữ nguyên. Bật/tắt rồi lưu và khởi động lại server. Giữ hướng dẫn raid, GM, AI và save. Có bản 1.0 trở lên chỉ cài patch mới nhất.
