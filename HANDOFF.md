@@ -1,5 +1,14 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## Ưu tiên nghiên cứu mới 2026-11-28 — Living Worlds v0.5.0–v0.5.2 [UPSTREAM / NOT RUN]
+Đọc [nghiên cứu + ma trận QA](docs/RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md) và [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14) trước khi tích hợp. Mốc hiện hành xác nhận từ releases/latest.json: **1.0.33 / v0.4.10, revision raid-curse-option-20261123** (metadata 23/11). Giữ baseline 1.0 và patch cũ; chưa phát hành/built 0.5.x.
+- Classic 110 dùng cùng account/character, login 12306, **client riêng và chưa ổn định**; 0.5.1 Clan, 0.5.2 automatic shots. Giữ Interlude Việt hóa, không ép Classic hoặc chép system/locale chéo.
+- Cần xác thực payload Full/hotfix, cả GameServer.jar + LoginServer.jar. Merge NPC.ini, NpcStatMultipliers.ini, FakePlayers.ini, login Server.ini, living-population module.ini và clans.ini theo factory. Nguồn ghi backup before-v0.4.11 dù bản 0.5.0: kiểm tra, không đoán.
+- Market mặc định bật, bot giữ loot/craft/trade, offline stalls, player buy orders. Port và retest nhặt hộ OFF/ON (23 native cases), bảo toàn bot-only economy, rare raid loot, trades/market/warehouse; giữ GM tools, Raid Curse, HTML fallback, Việt hóa/AI/launcher.
+- Raid mặc định 75% (100 retail), focus boss, quest từ lv36, support orders; KoboldCPP backend tùy chọn, không đổi Ollama/gemma3:12b mặc định.
+- Reset population là khuyến nghị tùy chọn, có nguy cơ đổi Clan/castle/chợ/raid; test upgrade giữ bot trước, reset chỉ ở clone. Cumulative patch từ 1.0 và mọi bản đã hỗ trợ, giữ save/config/AI và rollback. Không tự đặt số patch tiếp theo.
+
+
 ## Latest verified release — 1.0.33 / Living Worlds v0.4.10
 [OBSERVED 2026-11-21] Main/demo installed, startup 6 modules clean, 928 scripts compile, native loot 23 cases, HTML fallback and config UI pass; cumulative installer 1.0–1.0.32 plus rollback tested. Preserve immutable baseline and previous patches. See [docs/RELEASE-SHARE-1.0.33.md](docs/RELEASE-SHARE-1.0.33.md). Live gameplay/soak not run; AI wiki not exhaustive.
 
