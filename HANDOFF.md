@@ -132,3 +132,8 @@ Latest 1.0.33 revision shutdown-single-notice-20261121: timer reentrant popup fi
 
 ## Bổ sung đã cài cục bộ — 1.0.34 (29/11 đồng bộ GitHub)
 Hướng dẫn và bot chỉ lệnh đã cài main/demo, chính thức 1.0.34 theo yêu cầu chủ dự án ngày 24/11; nền vẫn v0.4.10. Có 24 trang, 27 chủ đề và 89 alias, QA 996 ca API/nhận diện, Java/HTML và ZIP/preflight qua; chưa chơi thử client. Xem [release notes](docs/RELEASE-SHARE-1.0.34.md). Không cần bật/tắt wiki, phân loại từng tin nhắn. Giữ các chính sách/nghiên cứu 0.5.x ở trên; cập nhật game đang được chuẩn bị riêng, chưa coi đã cài.
+
+
+## Đã cài và phát hành 1.0.4 / v0.5.2 — 29/11/2026
+[OBSERVED] 1.0.4 là bản sau 1.0.34 theo yêu cầu chủ dự án. Cả main/demo lên v0.5.2, đủ 6 module, 928 script compile; 23 ca native loot, installer nâng/cài lặp/rollback và UI qua. Sửa tên Warlock, rà 9 trang/89 class GM không thiếu/trùng ID; cập nhật wiki/lệnh focus boss, dance/sing và đơn thu mua. Giữ Interlude, Ollama/gemma3:12b, tiến trình/cấu hình, không reset population. Chưa chơi thử client/Classic hoặc toàn bộ giao dịch Market/economy soak. [Chi tiết/QA](docs/RELEASE-SHARE-1.0.4.md). Checkpoint này supersede trạng thái pending upstream ở phần lịch sử. Không so thứ tự 1.0.4 và 1.0.34 theo từng phần số; dùng danh sách release hỗ trợ.
+

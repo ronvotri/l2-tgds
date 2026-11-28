@@ -1,0 +1,1072 @@
+{
+  "schema": 1,
+  "version": "2026-11-29-v0.5.2",
+  "topics": [
+    {
+      "id": "warlock",
+      "title": "Tìm Warlock trong GM",
+      "section": "tools",
+      "patterns": [
+        "warlock.*(?:gm|class|nghe|dau|thieu|ma thuat)|(?:gm|class|nghe|ma thuat).*warlock"
+      ],
+      "reply": "Warlock nằm ở GM → Human Mage, class ID 14; bản dịch cũ gọi nhầm là Ma thuật sĩ. Bản 1.0.4 giữ tên class tiếng Anh, Arcana Lord là nghề tiếp theo. Đổi nghề bằng GM cần chọn đúng nhân vật trước; không tự đổi chỉ vì hỏi bot.",
+      "lines": []
+    },
+    {
+      "id": "market",
+      "title": "Chợ và đơn thu mua",
+      "section": "trade",
+      "patterns": [
+        "cho.*(?:bot|don|mua|ban)|market|don thu mua|don mua"
+      ],
+      "reply": "Alt+B → Chợ → Đơn của bạn: đứng trong thành, nhập tên item tiếng Anh/ID, số lượng và giá mỗi món. Tối đa 5 đơn/48 giờ, giữ trước Adena; hàng giao tại thành đặt đơn. Quay lại tab để nhận hoặc hủy phần đơn còn mở. Không đặt món NPC có bán.",
+      "lines": []
+    },
+    {
+      "id": "songs",
+      "title": "Chọn dance và sing",
+      "section": "buff",
+      "patterns": [
+        "mage dance|fighter songs|no songs|songs on",
+        "(?:lenh|chon).*(?:dance|sing|bai hat)"
+      ],
+      "reply": "Trong chat Tổ đội: mage dance chọn dance cho pháp sư, fighter songs chọn sing cho nhóm vật lý; no songs tắt, songs on bật lại bài hát trong trận. sing, dance hoặc buff all yêu cầu dùng ngay giữa giao chiến nếu bot có skill, đủ MP và trong tầm.",
+      "lines": []
+    },
+    {
+      "id": "alt",
+      "title": "Tự tạo đồng đội cấp 1",
+      "section": "alt",
+      "patterns": [
+        "\\.alt\\b",
+        "(?:tao|dat ten|chon race|chon class|cap 1|lv\\s*1).*(?:bot|dong doi|nhan vat phu)",
+        "(?:bot|dong doi).*(?:cap 1|lv\\s*1|dat ten|chon race|chon class)",
+        "nhan vat phu"
+      ],
+      "reply": "Tạo nhân vật mới, đặt tên và chọn race/nghề khởi đầu; đăng xuất nó, vào nhân vật chính rồi gõ .alt TenNhanVat. Nó phải đang offline, còn sống; đội phải còn chỗ và ông là đội trưởng. Xem cách học skill và tiếp tế ở .lenhgame → Nhân vật AI.",
+      "lines": [
+        [
+          ".alt TenNhanVat",
+          "Tạo nhân vật ở màn hình chọn nhân vật để tự chọn tên, race và nghề khởi đầu, bắt đầu cấp 1. Đăng xuất nhân vật phụ, vào nhân vật chính rồi gõ lệnh này."
+        ],
+        [
+          "Điều kiện gọi",
+          "Nhân vật phụ phải đang offline, còn sống, không phải bot tạo sẵn. Nếu đã có đội, bạn phải là đội trưởng và đội còn chỗ."
+        ],
+        [
+          "Lên cấp và học kỹ năng",
+          "Nhân vật AI nhận phần EXP riêng và lên cấp. Không tự học skill: đăng nhập nhân vật phụ, gặp NPC dạy kỹ năng và làm chuyển chức khi đủ điều kiện."
+        ],
+        [
+          "Trang bị và tiếp tế",
+          "Dùng đồ, shots, bình HP và Adena của chính nhân vật đó; không được tặng vật phẩm miễn phí. Có mất EXP khi chết."
+        ],
+        [
+          "Cất nhân vật AI",
+          "Loại khỏi đội hoặc đăng xuất nhân vật chính để lưu/cất đồng đội. Đăng nhập tài khoản của nhân vật phụ cũng khiến nó rời đội. Không xóa nhân vật khi muốn cất."
+        ]
+      ]
+    },
+    {
+      "id": "loot",
+      "title": "Bot nhặt hộ",
+      "section": "loot",
+      "patterns": [
+        "nhat (?:ho|do|item)",
+        "lum (?:do|item)",
+        "(?:item|vat pham|do).*(?:ve tay|ve tui|nguoi choi nhan)",
+        "loot.*(?:share|player)"
+      ],
+      "reply": "Mở Cấu hình → Bot đồng hành → Tổ đội của bạn, bật “Bot nhặt đồ, người chơi nhận” rồi lưu; áp dụng bằng //reload config nếu có GM, hoặc lưu/tắt và mở lại server. Chỉ đồ nhặt mới theo luật đội; không lấy đồ cũ trong túi bot.",
+      "lines": [
+        [
+          "Bot nhặt đồ, người chơi nhận",
+          "Trong bảng cấu hình → Bot đồng hành → Tổ đội của bạn. Bật và lưu; dùng //reload config nếu có quyền GM, hoặc lưu/tắt và mở lại server."
+        ],
+        [
+          "Phạm vi",
+          "Chia vật phẩm/Adena nhặt mới cho người chơi đủ điều kiện theo luật đội. Không chuyển đồ đã nằm trong túi bot. Đội chỉ gồm bot vẫn giữ kinh tế riêng."
+        ],
+        [
+          "Cho bot nhặt đồ sau trận đánh",
+          "Bot chỉ nhặt đồ gần đội khi không còn bị tấn công. Nếu túi người chơi đầy hoặc không ai đủ điều kiện, vật phẩm có thể còn trên đất."
+        ],
+        [
+          "EXP và vật phẩm là hai thiết lập khác nhau",
+          "Không suy ra chia đồ từ nút chia EXP. Nhân vật .alt vẫn có phần EXP riêng theo module."
+        ]
+      ]
+    },
+    {
+      "id": "curse",
+      "title": "Raid Curse và chênh cấp",
+      "section": "raid",
+      "patterns": [
+        "raid curse",
+        "boss.*(?:dung nhin|khong danh|thap cap|vuot cap)",
+        "(?:bot|doi).*(?:dung nhin|khong danh).*(?:boss|raid)"
+      ],
+      "reply": "Khi luật Raid Curse bật, người chơi/bot cao hơn boss trên 8 cấp có thể bị curse hoặc từ chối đánh/buff. Cấu hình → Boss raid có nút cho phép đánh boss thấp cấp; lưu và khởi động lại server. Bật nút không xóa curse đã dính.",
+      "lines": []
+    },
+    {
+      "id": "raid",
+      "title": "Đi raid cùng bot",
+      "section": "raid",
+      "patterns": [
+        "raid part",
+        "all attack",
+        "(?:raid|boss).*(?:to chuc|tuyen|goi|danh|lenh)",
+        "(?:danh|di|to chuc|goi).*\\b(?:boss|raid)\\b"
+      ],
+      "reply": "Lập đội và làm đội trưởng; chọn boss, gõ assist rồi all attack ở chat Tổ đội. focus boss ưu tiên boss thay vì lính. raid party / raid party living xin đội phụ; raid parties xem danh sách. Vẫn cần đúng cấp, đủ sức và qua luật Raid Curse.",
+      "lines": []
+    },
+    {
+      "id": "petcall",
+      "title": "Gọi và cất thú đã bắt",
+      "section": "pet",
+      "patterns": [
+        "(?:goi|trieu hoi|cat|thu hoi|bat roi).*(?:pet|thu cung|con thu)",
+        "(?:pet|thu cung).*(?:goi|trieu hoi|cat|dau roi)",
+        "\\.thucuatoi\\b"
+      ],
+      "reply": "Gõ .thucuatoi để mở danh sách vòng cổ trong túi, chọn thú rồi bấm Gọi ra hoặc Thu hồi. Giữ Tamed Beast Collar trong túi; cần cất summon/pet khác và xuống thú cưỡi trước. Hồ sơ/kỹ năng chỉ xem thú đang gọi.",
+      "lines": []
+    },
+    {
+      "id": "petfeed",
+      "title": "Cho thú ăn và chữa thương",
+      "section": "pet",
+      "patterns": [
+        "(?:pet|thu cung|con thu).*(?:an|thuong|ky nang|ho so)",
+        "(?:cho an|chua thuong).*(?:thu|pet)",
+        "\\.(?:chothuanan|chuathu|kynangthu|tudongthu|sothu)\\b"
+      ],
+      "reply": "Thú đang gọi: .chothuanan để cho ăn, .chuathu để chữa thương; .kynangthu xem skill. .tudongthu on hoặc .tudongthu off bật/tắt tự dùng skill; .sothu xem sổ loài đã bắt. Chi phí và điều kiện xem trong hồ sơ thú.",
+      "lines": []
+    },
+    {
+      "id": "pet",
+      "title": "Bắt thú",
+      "section": "pet",
+      "patterns": [
+        "(?:bat|thuan hoa|taming).*(?:thu|pet|quai)",
+        "cuahangthu|tamestore|beast flute|beast bugle"
+      ],
+      "reply": "Gõ .cuahangthu để mua Broken Beast Flute bắt quái thường hoặc Ancient Beast Bugle bắt raid. Cất pet/summon, xuống thú cưỡi, chọn quái sống rồi dùng vật phẩm. Có thể thất bại; không bắt Grand Boss hay bot. Bắt xong mở .thucuatoi để gọi lại.",
+      "lines": []
+    },
+    {
+      "id": "address",
+      "title": "Đổi cách xưng hô",
+      "section": "social",
+      "patterns": [
+        "xung ho|gioi tinh|goi (?:ong|ba)|\\.xungho\\b"
+      ],
+      "reply": "Gõ .xungho rồi chọn Nam/trai hoặc Nữ/gái; server lưu lựa chọn cho nhân vật. Bot xưng tui, gọi ông hoặc bà khi chat riêng; kênh chung dùng bạn. Có thể mở lại để đổi bất cứ lúc nào.",
+      "lines": [
+        [
+          ".xungho",
+          "Chọn cách gọi ông hoặc bà. Lựa chọn gắn với nhân vật và được lưu lại; bot xưng tui. Kênh công cộng dùng bạn."
+        ],
+        [
+          "Hỏi bất kỳ bot AI nào",
+          "Nhắn riêng: “tao bot lv1 sao?”, “goi pet the nao?”, “bot nhat do ve tui sao?”. Không bắt buộc thêm wiki. Bot trả lời theo giọng riêng và mối quan hệ; vẫn hướng dẫn đúng dù lạnh nhạt."
+        ],
+        [
+          "Giới hạn",
+          "Bot có kết nối AI mới trả lời chat tự do. NPC nhiệm vụ/cửa hàng cố định dùng hộp hội thoại, không tự trở thành bot AI. Bot không tự biết mật khẩu, đồ trong túi hay trạng thái chưa được server cung cấp."
+        ]
+      ]
+    },
+    {
+      "id": "mana",
+      "title": "Hồi MP và Empower",
+      "section": "buff",
+      "patterns": [
+        "(?:buff|hoi|bom).*(?:mana|mp).*(?:sao|the nao|duoc|nao|lenh)",
+        "prophet.*empower|empower.*prophet",
+        "(?:can|tim).*(?:se|ee).*recharge"
+      ],
+      "reply": "Prophet không có Empower/Recharge. !tim buff DF lv 60 tìm Shillien Elder; SE có Empower và Recharge, EE có Recharge. Mời vào đội rồi nói buff mana trong đội hoặc nhắn riêng; bot cần đủ MP, đúng tầm, không Recharge cho nghề đã có Recharge.",
+      "lines": []
+    },
+    {
+      "id": "buff",
+      "title": "Tìm người buff/dance/sing",
+      "section": "buff",
+      "patterns": [
+        "!tim (?:buff|dance|sing)",
+        "(?:tim|goi|tuyen).*(?:buff|dance|sing)",
+        "buff.*(?:lenh|huong dan)"
+      ],
+      "reply": "Ở kênh hét: !tim buff lv 56 tìm Prophet; !tim buff DF lv 60 tìm SE, !tim dance lv 60 tìm BD, !tim sing lv 60 tìm SWS, !tim buff orc lv 60 tìm WC. Đổi cấp theo nhu cầu; bot phải sẵn có và đủ điều kiện.",
+      "lines": []
+    },
+    {
+      "id": "team",
+      "title": "Tìm đội farm",
+      "section": "team",
+      "patterns": [
+        "!tim (?:doi|team|pt)",
+        "(?:tim|tuyen|goi|lap).*(?:doi farm|team|party|to doi|\\bpt\\b)",
+        "lenh tim doi"
+      ],
+      "reply": "Gõ !tim doi lv 40 ở kênh hét để tìm đội farm; !tim team và !tim pt tương đương. Thay 40 bằng cấp muốn tìm, tránh gõ hai dấu ! nếu đã chọn kênh hét. Số bot nhận được còn tùy cấp, chỗ trống và bot sẵn có.",
+      "lines": []
+    },
+    {
+      "id": "orders",
+      "title": "Ra lệnh cho đồng đội",
+      "section": "orders",
+      "patterns": [
+        "lenh.*(?:bot|dong doi|party)",
+        "(?:bot|dong doi).*(?:theo|dung yen|ra lenh|nhuong duong)",
+        "nhuong duong|ne ra|assist"
+      ],
+      "reply": "Với bot trong đội, chat Tổ đội hoặc nhắn riêng: di theo, dung yen, tan cong, hoi mau; nhuong duong hoặc move để né lối. Câu hỏi hướng dẫn không tự ra lệnh, bot chỉ thực hiện khi nhận lệnh thật và đủ điều kiện.",
+      "lines": []
+    },
+    {
+      "id": "trade",
+      "title": "Mua bán với bot",
+      "section": "trade",
+      "patterns": [
+        "(?:mua ban|giao dich|rao mua|rao ban).*(?:bot|sao|the nao|lenh)",
+        "bot.*(?:ban do|mua do|giao dich|chot)",
+        "!mua|!ban do"
+      ],
+      "reply": "Alt+B → Chợ: xem shop, tìm hàng hoặc mở Đơn của bạn để đặt mua tại thành (5 đơn, 48 giờ, giữ Adena trước). Bot giao về thành đó; quay lại tab để nhận. Rao !mua tên item tiếng Anh vẫn được; bot phải có hàng và mua bán qua hệ thống thật.",
+      "lines": []
+    },
+    {
+      "id": "clan",
+      "title": "Gia nhập bang bot",
+      "section": "clan",
+      "patterns": [
+        "clanjoin|vaobang|xinvaobang",
+        "(?:vao|gia nhap|xin).*(?:bang|clan)",
+        "kho (?:bang|clan)"
+      ],
+      "reply": "Gõ .clanjoin TenBang hoặc .vaobang TenBang để xin vào bang bot; trưởng bang có thể từ chối theo điều kiện hiện tại. Thành viên xem/gửi đồ vào kho bang; trưởng bang và sĩ quan mới được lấy đồ ra.",
+      "lines": []
+    },
+    {
+      "id": "wiki",
+      "title": "Hỏi wiki game",
+      "section": "wiki",
+      "patterns": [
+        "(?:hoi|tra|dung).*(?:wiki|kien thuc game)",
+        "wiki.*(?:cach|huong dan)"
+      ],
+      "reply": "Nhắn riêng bot: wiki spoil Varnish o dau hoặc wiki Karmian Gloves kiem o dau. Giữ tên item/skill tiếng Anh; bot tra dữ liệu đã cài, nguồn thiếu thì cần nói chưa chắc. Lệnh và tính năng riêng xem .lenhgame.",
+      "lines": []
+    },
+    {
+      "id": "news",
+      "title": "Hỏi tin tức",
+      "section": "wiki",
+      "patterns": [
+        "(?:hoi|xem|doc|tra).*(?:tin tuc|tin moi|nguon tin)"
+      ],
+      "reply": "Nhắn bot tin tuc Viet Nam hoặc tin the gioi; nguon tin để hỏi nguồn bản tin vừa nhận. Cần kết nối mạng và bản tin có nguồn/thời gian; không có dữ liệu mới thì không coi tin cũ là tin hôm nay.",
+      "lines": []
+    },
+    {
+      "id": "admin",
+      "title": "Quyền GM và lệnh quản trị",
+      "section": "tools",
+      "patterns": [
+        "\\bgm\\b|lenh admin|quyen admin|tao do|add item"
+      ],
+      "reply": "Bản chia sẻ có nút Quyền GM / Tạo đồ trên bảng trạng thái server; bật rồi lưu/tắt và mở lại server. Khi có quyền, gõ //admin; .lenhadmin mở hướng dẫn. Quyền áp dụng cả thế giới riêng, bot không tự cấp GM hay tạo đồ qua chat.",
+      "lines": [
+        [
+          ".lenhadmin",
+          "Mở sổ tra lệnh quản trị; chỉ tài khoản có quyền phù hợp mới thực thi lệnh. Hỏi bot không tự cấp quyền."
+        ],
+        [
+          "Bật GM ở bản chia sẻ",
+          "Bảng trạng thái server → Quyền GM / Tạo đồ, bật và khởi động lại server. Áp dụng mọi nhân vật trong thế giới riêng; không phải lệnh cấp quyền từng người."
+        ],
+        [
+          "//admin",
+          "Mở bảng quản trị khi đã có GM. Xem tài liệu HUONG-DAN-GM-VA-TAI-KHOAN trong bộ chia sẻ để tạo tài khoản/đồ."
+        ],
+        [
+          ".autopilot / .autopilot spot",
+          "Công cụ thử nghiệm, mặc định chỉ GM: giao nhân vật cho AI. Gõ lại hoặc bấm chuột để di chuyển sẽ dừng. Có thể tiêu Adena, đổi trang bị/bán đồ; dùng nhân vật thử, không bật nhầm khi chỉ cần .alt."
+        ],
+        [
+          ".follow TenBot",
+          "Công cụ GM thử nghiệm theo dõi Living bot; khác câu di theo ra lệnh cho đồng đội. Gõ .follow lần nữa hoặc bấm chuột di chuyển để dừng."
+        ]
+      ]
+    },
+    {
+      "id": "autopilot",
+      "title": "Tự động chơi thử",
+      "section": "tools",
+      "patterns": [
+        "autopilot|\\.follow\\b|tu dong (?:danh|choi|farm)"
+      ],
+      "reply": ".autopilot là công cụ thử nghiệm, mặc định cần GM; có thể tiêu Adena, đổi đồ và bán loot, nên dùng nhân vật thử. .autopilot spot chỉ săn quanh chỗ đứng. Gõ lại hoặc bấm chuột di chuyển để dừng; muốn đồng đội tự đánh thì dùng .alt.",
+      "lines": []
+    },
+    {
+      "id": "account",
+      "title": "Tạo tài khoản mới",
+      "section": "basic",
+      "patterns": [
+        "tao (?:tai khoan|acc)|dang ky (?:tai khoan|acc)"
+      ],
+      "reply": "Bản chia sẻ đang bật tự tạo tài khoản: ở màn hình đăng nhập, nhập tên đăng nhập mới và mật khẩu muốn dùng. Đăng nhập xong tạo nhân vật. Mỗi máy có dữ liệu riêng; nhớ đúng mật khẩu, đừng gửi mật khẩu qua chat bot.",
+      "lines": [
+        [
+          "Tạo tài khoản",
+          "Bản chia sẻ bật tự tạo tài khoản: nhập tên đăng nhập mới và mật khẩu ở màn hình đăng nhập, sau đó tạo nhân vật. Mỗi máy chơi riêng có dữ liệu riêng."
+        ],
+        [
+          "Lưu và tắt",
+          "Bản chia sẻ: bấm Lưu và tắt hoặc DUNG-VA-LUU.bat, chờ lưu xong. Không tắt cưỡng bức khi đang lưu."
+        ],
+        [
+          "Alt + B",
+          "Mở Bảng cộng đồng. Mục Raid Bosses xem trạng thái boss và đánh dấu vị trí; các nút phụ thuộc cấu hình server. Grand Boss không thuộc danh sách raid thường."
+        ],
+        [
+          "Hỏi tiếp",
+          "Trong chat bot có thể hỏi “huong dan lenh” hoặc mở .lenhgame. Tên item, skill, class giữ tiếng Anh để dễ tra."
+        ]
+      ]
+    },
+    {
+      "id": "save",
+      "title": "Lưu và tắt server",
+      "section": "basic",
+      "patterns": [
+        "luu.*tat|tat.*(?:server|sv)|dung-va-luu"
+      ],
+      "reply": "Bản chia sẻ: bấm Lưu và tắt trên bảng trạng thái hoặc chạy DUNG-VA-LUU.bat, chờ lưu xong. Đóng cửa sổ trạng thái không đồng nghĩa tắt server; tránh tắt cưỡng bức giữa lúc lưu.",
+      "lines": []
+    },
+    {
+      "id": "board",
+      "title": "Bảng cộng đồng",
+      "section": "basic",
+      "patterns": [
+        "alt\\s*\\+?\\s*b|community board|bang cong dong|danh sach boss"
+      ],
+      "reply": "Bấm Alt + B mở Bảng cộng đồng, chọn Raid Bosses để xem boss và đánh dấu vị trí. Nút hồi sinh phụ thuộc cấu hình/quyền GM; Grand Boss như Antharas và Valakas không nằm trong danh sách raid thường.",
+      "lines": []
+    },
+    {
+      "id": "play",
+      "title": "Auto Play cho người chơi",
+      "section": "utility",
+      "patterns": [
+        "\\.play\\b|playskills|playitems|playpotion|auto play"
+      ],
+      "reply": "Gõ .play để mở Auto Play; .playskills, .playitems, .playpotion chọn kỹ năng/vật phẩm/bình có sẵn. .play start bắt đầu, .play stop dừng. Khác .autopilot thử nghiệm GM; không tự được cấp đồ hay skill.",
+      "lines": [
+        [
+          ".play / .play start / .play stop",
+          "Mở bảng Auto Play / bắt đầu / dừng. Phụ thuộc EnableAutoPlay trong cấu hình, hiện đang bật. Dùng vật phẩm/kỹ năng của nhân vật, không được cấp miễn phí."
+        ],
+        [
+          ".playskills / .playitems / .playpotion",
+          "Chọn kỹ năng, vật phẩm và bình tự dùng. Khác lệnh .autopilot chỉ dành thử nghiệm GM."
+        ],
+        [
+          ".expoff / .expon",
+          "Tạm ngừng / bật lại nhận EXP cho nhân vật của bạn."
+        ],
+        [
+          ".offline",
+          "Mở cửa hàng cá nhân trước, rồi gõ .offline và xác nhận để bán/chế tạo khi thoát client. Server trên máy vẫn phải chạy; tắt máy không tiếp tục bán."
+        ],
+        [
+          "Lệnh phụ thuộc cấu hình",
+          ".offlineplay và .changepassword hiện tắt theo cấu hình mặc định của bản đang kiểm tra. Không phải gõ tên là tự bật tính năng. Không gửi mật khẩu trong chat với bot."
+        ]
+      ]
+    },
+    {
+      "id": "offline",
+      "title": "Bán hàng khi thoát client",
+      "section": "utility",
+      "patterns": [
+        "\\.offline\\b|ban (?:hang|do).*offline|cua hang.*offline"
+      ],
+      "reply": "Mở cửa hàng cá nhân, gõ .offline rồi xác nhận để thoát client và giữ cửa hàng nếu cấu hình cho phép. Server trên máy phải còn chạy; tắt máy không tiếp tục bán. .offlineplay tự farm khi thoát là tính năng khác, hiện chưa bật.",
+      "lines": []
+    },
+    {
+      "id": "exp",
+      "title": "Bật/tắt EXP",
+      "section": "utility",
+      "patterns": [
+        "\\.expo(?:ff|n)\\b|(?:tat|dung|bat).*(?:exp|kinh nghiem)"
+      ],
+      "reply": ".expoff tạm ngừng nhận EXP cho nhân vật của ông; .expon bật lại. Đây là lựa chọn riêng cho nhân vật, khác thiết lập chia EXP của tổ đội/bot.",
+      "lines": []
+    },
+    {
+      "id": "password",
+      "title": "Đổi mật khẩu",
+      "section": "utility",
+      "patterns": [
+        "changepassword|doi mat khau"
+      ],
+      "reply": ".changepassword phụ thuộc cấu hình AllowChangePassword, hiện chưa bật trong bản đang kiểm tra. Đừng gửi mật khẩu cho bot; xem hướng dẫn tài khoản của bộ chia sẻ hoặc nhờ chủ server hỗ trợ.",
+      "lines": []
+    },
+    {
+      "id": "aliases",
+      "title": "Lệnh Việt / lệnh gốc",
+      "section": "aliases",
+      "patterns": [
+        "/(?:moi|gd|giaodich|roinhom|duoinhom|invite|trade)\\b",
+        "lenh (?:viet|tieng viet)|phim tat|lenh goc"
+      ],
+      "reply": "/moi TenNhanVat = /invite; /roinhom = /leave; /duoinhom = /dismiss; /gd hoặc /giaodich = /trade. /timnhom mở bảng ghép đội, khác !tim doi tuyển bot. Mở .lenhgame → Lệnh Việt để xem toàn bộ bí danh đã cài.",
+      "lines": []
+    },
+    {
+      "id": "help",
+      "title": "Mở hướng dẫn lệnh",
+      "section": "home",
+      "patterns": [
+        "huong dan|lenh (?:nao|gi|game)|(?:cach|sao).*dung lenh|\\bhelp\\b|\\.lenhgame|lenh (?:bot|moi)|co nhung (?:gi|tinh nang)"
+      ],
+      "reply": "Gõ .lenhgame để mở mục lục: tìm đội/buff, nhân vật AI .alt, raid, pet, mua bán, nhặt hộ và lệnh Việt. Có thể hỏi thẳng tui một mục, ví dụ “tao bot lv1 sao?” hoặc “goi pet the nao?”.",
+      "lines": []
+    }
+  ],
+  "aliases": [
+    {
+      "group": "Tổ đội",
+      "english": "Invite",
+      "alias": "moi",
+      "action_id": 16,
+      "description": "Mời người đang chọn hoặc /moi TênNhânVật."
+    },
+    {
+      "group": "Tổ đội",
+      "english": "Leave",
+      "alias": "roi",
+      "action_id": 17,
+      "description": "Rời tổ đội."
+    },
+    {
+      "group": "Tổ đội",
+      "english": "Leave",
+      "alias": "roinhom",
+      "action_id": 17,
+      "description": "Rời tổ đội."
+    },
+    {
+      "group": "Tổ đội",
+      "english": "Dismiss",
+      "alias": "duoi",
+      "action_id": 18,
+      "description": "Loại thành viên khỏi tổ đội (dành cho trưởng nhóm)."
+    },
+    {
+      "group": "Tổ đội",
+      "english": "Dismiss",
+      "alias": "duoinhom",
+      "action_id": 18,
+      "description": "Loại thành viên khỏi tổ đội (dành cho trưởng nhóm)."
+    },
+    {
+      "group": "Tổ đội",
+      "english": "changepartyleader",
+      "alias": "doitruong",
+      "action_id": 85,
+      "description": "Chuyển quyền trưởng nhóm."
+    },
+    {
+      "group": "Tổ đội",
+      "english": "changepartyleader",
+      "alias": "chuyentruongnhom",
+      "action_id": 85,
+      "description": "Chuyển quyền trưởng nhóm."
+    },
+    {
+      "group": "Tổ đội",
+      "english": "partyinfo",
+      "alias": "nhom",
+      "action_id": 81,
+      "description": "Xem thông tin tổ đội."
+    },
+    {
+      "group": "Tổ đội",
+      "english": "partyinfo",
+      "alias": "thongtinnhom",
+      "action_id": 81,
+      "description": "Xem thông tin tổ đội."
+    },
+    {
+      "group": "Tổ đội",
+      "english": "partymatching",
+      "alias": "timnhom",
+      "action_id": 20,
+      "description": "Mở bảng ghép tổ đội; khác !tim team gọi bot farm."
+    },
+    {
+      "group": "Mua bán",
+      "english": "trade",
+      "alias": "giaodich",
+      "action_id": 11,
+      "description": "Yêu cầu giao dịch với nhân vật đang chọn."
+    },
+    {
+      "group": "Mua bán",
+      "english": "trade",
+      "alias": "gd",
+      "action_id": 11,
+      "description": "Yêu cầu giao dịch với nhân vật đang chọn."
+    },
+    {
+      "group": "Mua bán",
+      "english": "vendor",
+      "alias": "banhang",
+      "action_id": 19,
+      "description": "Mở cửa hàng cá nhân bán đồ."
+    },
+    {
+      "group": "Mua bán",
+      "english": "vendor",
+      "alias": "ban",
+      "action_id": 19,
+      "description": "Mở cửa hàng cá nhân bán đồ."
+    },
+    {
+      "group": "Mua bán",
+      "english": "buy",
+      "alias": "muahang",
+      "action_id": 39,
+      "description": "Mở cửa hàng cá nhân thu mua đồ; khác !mua rao mua với bot."
+    },
+    {
+      "group": "Mua bán",
+      "english": "buy",
+      "alias": "mua",
+      "action_id": 39,
+      "description": "Mở cửa hàng cá nhân thu mua đồ; khác !mua rao mua với bot."
+    },
+    {
+      "group": "Mua bán",
+      "english": "findprivatestore",
+      "alias": "timshop",
+      "action_id": 84,
+      "description": "Tìm cửa hàng cá nhân."
+    },
+    {
+      "group": "Mua bán",
+      "english": "findprivatestore",
+      "alias": "timcuahang",
+      "action_id": 84,
+      "description": "Tìm cửa hàng cá nhân."
+    },
+    {
+      "group": "Mua bán",
+      "english": "dwarvenmanufacture",
+      "alias": "chetaolun",
+      "action_id": 59,
+      "description": "Mở cửa hàng chế tạo Dwarven Craft."
+    },
+    {
+      "group": "Mua bán",
+      "english": "generalmanufacture",
+      "alias": "chetao",
+      "action_id": 101,
+      "description": "Mở cửa hàng chế tạo thông thường."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "friendinvite",
+      "alias": "ketban",
+      "action_id": 36,
+      "description": "Gửi lời mời kết bạn."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "friendinvite",
+      "alias": "kb",
+      "action_id": 36,
+      "description": "Gửi lời mời kết bạn."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "friendlist",
+      "alias": "banbe",
+      "action_id": 37,
+      "description": "Xem danh sách bạn bè."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "friendlist",
+      "alias": "dsban",
+      "action_id": 37,
+      "description": "Xem danh sách bạn bè."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "frienddel",
+      "alias": "xoaban",
+      "action_id": 38,
+      "description": "Xóa bạn khỏi danh sách."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "block",
+      "alias": "chan",
+      "action_id": 44,
+      "description": "Chặn nhân vật."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "unblock",
+      "alias": "bochan",
+      "action_id": 45,
+      "description": "Bỏ chặn nhân vật."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "blocklist",
+      "alias": "dschan",
+      "action_id": 43,
+      "description": "Xem danh sách chặn."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "allblock",
+      "alias": "chantatca",
+      "action_id": 78,
+      "description": "Chặn tất cả."
+    },
+    {
+      "group": "Bạn bè",
+      "english": "allunblock",
+      "alias": "bochantatca",
+      "action_id": 79,
+      "description": "Bỏ chế độ chặn tất cả."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "loc",
+      "alias": "vitri",
+      "action_id": 0,
+      "description": "Xem vị trí hiện tại."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "sit",
+      "alias": "ngoi",
+      "action_id": 4,
+      "description": "Ngồi xuống."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "stand",
+      "alias": "dungday",
+      "action_id": 5,
+      "description": "Đứng dậy."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "sitstand",
+      "alias": "ngoidung",
+      "action_id": 57,
+      "description": "Chuyển giữa ngồi và đứng."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "walk",
+      "alias": "dibo",
+      "action_id": 6,
+      "description": "Đi bộ."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "run",
+      "alias": "chay",
+      "action_id": 7,
+      "description": "Chạy."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "walkrun",
+      "alias": "dichay",
+      "action_id": 58,
+      "description": "Chuyển giữa đi bộ và chạy."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "attack",
+      "alias": "danh",
+      "action_id": 8,
+      "description": "Tấn công mục tiêu."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "attack",
+      "alias": "tancong",
+      "action_id": 8,
+      "description": "Tấn công mục tiêu."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "attackforce",
+      "alias": "epdanh",
+      "action_id": 9,
+      "description": "Tấn công cưỡng chế, như /attackforce."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "attackstand",
+      "alias": "danhdungyen",
+      "action_id": 10,
+      "description": "Tấn công tại chỗ."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "target",
+      "alias": "chon",
+      "action_id": 12,
+      "description": "Chọn mục tiêu theo tên."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "target",
+      "alias": "muctieu",
+      "action_id": 12,
+      "description": "Chọn mục tiêu theo tên."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "targetnext",
+      "alias": "chontiep",
+      "action_id": 13,
+      "description": "Chọn mục tiêu tiếp theo."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "assist",
+      "alias": "hotro",
+      "action_id": 15,
+      "description": "Chọn mục tiêu của nhân vật đang chọn, như /assist."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "pickup",
+      "alias": "nhat",
+      "action_id": 14,
+      "description": "Nhặt đồ."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "pickup",
+      "alias": "nhatdo",
+      "action_id": 14,
+      "description": "Nhặt đồ."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "useskill",
+      "alias": "dungskill",
+      "action_id": 24,
+      "description": "Dùng skill theo tên tiếng Anh."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "useskill",
+      "alias": "dungkynang",
+      "action_id": 24,
+      "description": "Dùng skill theo tên tiếng Anh."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "useskillforce",
+      "alias": "epskill",
+      "action_id": 25,
+      "description": "Dùng skill cưỡng chế."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "useskillstand",
+      "alias": "skilldungyen",
+      "action_id": 26,
+      "description": "Dùng skill tại chỗ."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "useshortcut",
+      "alias": "dungphimtat",
+      "action_id": 27,
+      "description": "Dùng ô phím tắt; giữ nguyên tham số lệnh gốc."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "equip",
+      "alias": "trangbi",
+      "action_id": 80,
+      "description": "Trang bị vật phẩm theo tham số lệnh gốc."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "unstuck",
+      "alias": "ket",
+      "action_id": 52,
+      "description": "Dùng chức năng thoát kẹt của game."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "unstuck",
+      "alias": "thoatket",
+      "action_id": 52,
+      "description": "Dùng chức năng thoát kẹt của game."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "duel",
+      "alias": "thachdau",
+      "action_id": 111,
+      "description": "Thách đấu nhân vật."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "partyduel",
+      "alias": "thachdaunhom",
+      "action_id": 113,
+      "description": "Thách đấu giữa hai tổ đội."
+    },
+    {
+      "group": "Di chuyển và chiến đấu",
+      "english": "withdraw",
+      "alias": "rutlui",
+      "action_id": 112,
+      "description": "Rút khỏi trận thách đấu."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "mount",
+      "alias": "cuoi",
+      "action_id": 61,
+      "description": "Cưỡi thú."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "dismount",
+      "alias": "xuongthu",
+      "action_id": 62,
+      "description": "Xuống thú cưỡi."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "pethold",
+      "alias": "thudungyen",
+      "action_id": 63,
+      "description": "Cho thú nuôi đứng yên/theo chủ, theo lệnh gốc."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "petattack",
+      "alias": "thudanh",
+      "action_id": 64,
+      "description": "Cho thú nuôi tấn công."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "petstop",
+      "alias": "thudung",
+      "action_id": 65,
+      "description": "Cho thú nuôi ngừng hành động."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "petcollect",
+      "alias": "thunhatdo",
+      "action_id": 66,
+      "description": "Cho thú nuôi nhặt đồ."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "petrevert",
+      "alias": "thuve",
+      "action_id": 67,
+      "description": "Thu thú nuôi về."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "petmove",
+      "alias": "thudichuyen",
+      "action_id": 106,
+      "description": "Cho thú nuôi di chuyển."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "summonhold",
+      "alias": "trieuhoidungyen",
+      "action_id": 69,
+      "description": "Cho sinh vật triệu hồi đứng yên/theo chủ."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "summonattack",
+      "alias": "trieuhoidanh",
+      "action_id": 70,
+      "description": "Cho sinh vật triệu hồi tấn công."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "summonstop",
+      "alias": "trieuhoidung",
+      "action_id": 71,
+      "description": "Cho sinh vật triệu hồi ngừng hành động."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "servitormove",
+      "alias": "trieuhoidichuyen",
+      "action_id": 107,
+      "description": "Cho sinh vật triệu hồi di chuyển."
+    },
+    {
+      "group": "Thú nuôi và triệu hồi",
+      "english": "unsummon",
+      "alias": "thutrieuhoi",
+      "action_id": 108,
+      "description": "Thu hồi sinh vật triệu hồi."
+    },
+    {
+      "group": "Liên minh",
+      "english": "allyinvite",
+      "alias": "moilienminh",
+      "action_id": 30,
+      "description": "Mời vào liên minh."
+    },
+    {
+      "group": "Liên minh",
+      "english": "allyleave",
+      "alias": "roilienminh",
+      "action_id": 31,
+      "description": "Rời liên minh."
+    },
+    {
+      "group": "Liên minh",
+      "english": "allydismiss",
+      "alias": "duoilienminh",
+      "action_id": 32,
+      "description": "Loại khỏi liên minh."
+    },
+    {
+      "group": "Liên minh",
+      "english": "allyinfo",
+      "alias": "lienminh",
+      "action_id": 35,
+      "description": "Xem thông tin liên minh."
+    },
+    {
+      "group": "Liên minh",
+      "english": "allycrest",
+      "alias": "hieulienminh",
+      "action_id": 34,
+      "description": "Đặt huy hiệu liên minh."
+    },
+    {
+      "group": "Khác",
+      "english": "Time",
+      "alias": "gio",
+      "action_id": 77,
+      "description": "Xem giờ trong game."
+    },
+    {
+      "group": "Khác",
+      "english": "delay",
+      "alias": "cho",
+      "action_id": 76,
+      "description": "Chờ trong macro; giữ nguyên tham số lệnh gốc."
+    },
+    {
+      "group": "Khác",
+      "english": "nick",
+      "alias": "danhhieu",
+      "action_id": 98,
+      "description": "Đổi danh hiệu theo quyền của nhân vật."
+    },
+    {
+      "group": "Khác",
+      "english": "olympiadstat",
+      "alias": "thongkeolympiad",
+      "action_id": 109,
+      "description": "Xem thống kê Olympiad."
+    },
+    {
+      "group": "Cử chỉ",
+      "english": "socialhello",
+      "alias": "chao",
+      "action_id": 21,
+      "description": "Chào."
+    },
+    {
+      "group": "Cử chỉ",
+      "english": "socialvictory",
+      "alias": "chienthang",
+      "action_id": 22,
+      "description": "Ăn mừng chiến thắng."
+    },
+    {
+      "group": "Cử chỉ",
+      "english": "socialyes",
+      "alias": "dongy",
+      "action_id": 47,
+      "description": "Cử chỉ đồng ý; không thay lời nhắn chốt mua bán với bot."
+    },
+    {
+      "group": "Cử chỉ",
+      "english": "socialno",
+      "alias": "khongdongy",
+      "action_id": 46,
+      "description": "Cử chỉ không đồng ý."
+    },
+    {
+      "group": "Cử chỉ",
+      "english": "socialbow",
+      "alias": "cuichao",
+      "action_id": 48,
+      "description": "Cúi chào."
+    },
+    {
+      "group": "Cử chỉ",
+      "english": "sociallaugh",
+      "alias": "cuoiemote",
+      "action_id": 51,
+      "description": "Cười (cử chỉ)."
+    },
+    {
+      "group": "Cử chỉ",
+      "english": "socialapplause",
+      "alias": "votay",
+      "action_id": 54,
+      "description": "Vỗ tay."
+    },
+    {
+      "group": "Cử chỉ",
+      "english": "socialdance",
+      "alias": "nhay",
+      "action_id": 55,
+      "description": "Nhảy múa."
+    },
+    {
+      "group": "Cử chỉ",
+      "english": "socialsad",
+      "alias": "buon",
+      "action_id": 56,
+      "description": "Cử chỉ buồn."
+    }
+  ]
+}

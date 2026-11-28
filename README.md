@@ -6,9 +6,9 @@
 
 ## Bản chia sẻ hiện tại
 - **1.0**: ZIP đầy đủ bất biến, nền Living Worlds v0.4.5.
-- **1.0.33 mới nhất**: patch cộng dồn lên Living Worlds v0.4.10. Gồm sửa Xenos, nhặt hộ, công cụ GM, giữ Việt hóa/AI/save và cấu hình riêng.
-- Có **1.0–1.0.32 chỉ cài patch 1.0.33**, không cần chuỗi patch trung gian.
-- [Nội dung/QA](docs/RELEASE-SHARE-1.0.33.md) · [Metadata/checksum](releases/1.0.33.json) · [Thông báo group](announcements/1.0.33.txt).
+- **1.0.4 mới nhất**: sau 1.0.34, patch cộng dồn lên Living Worlds v0.5.2; chợ bot, lệnh mới, sửa tên class GM và giữ Việt hóa/AI/save.
+- Có **1.0–1.0.34 chỉ cài patch 1.0.4**, không cần chuỗi patch trung gian.
+- [Nội dung/QA](docs/RELEASE-SHARE-1.0.4.md) · [Metadata/checksum](releases/1.0.4.json) · [Thông báo group](announcements/1.0.4.txt).
 - GitHub lưu docs/công cụ/checksum; ZIP game/AI và save phân phối riêng. [Luật nhặt đồ](docs/BOT-LOOT.md).
 
 ## Nghiên cứu upstream mới — v0.5.0–v0.5.2 (2026-11-28)
@@ -202,3 +202,8 @@
 
 ## Bổ sung đã cài cục bộ — 1.0.34 (29/11 đồng bộ GitHub)
 Hướng dẫn và bot chỉ lệnh đã cài main/demo, chính thức 1.0.34 theo yêu cầu chủ dự án ngày 24/11; nền vẫn v0.4.10. Có 24 trang, 27 chủ đề và 89 alias, QA 996 ca API/nhận diện, Java/HTML và ZIP/preflight qua; chưa chơi thử client. Xem [release notes](docs/RELEASE-SHARE-1.0.34.md). Không cần bật/tắt wiki, phân loại từng tin nhắn. Giữ các chính sách/nghiên cứu 0.5.x ở trên; cập nhật game đang được chuẩn bị riêng, chưa coi đã cài.
+
+
+## Đã cài và phát hành 1.0.4 / v0.5.2 — 29/11/2026
+[OBSERVED] 1.0.4 là bản sau 1.0.34 theo yêu cầu chủ dự án. Cả main/demo lên v0.5.2, đủ 6 module, 928 script compile; 23 ca native loot, installer nâng/cài lặp/rollback và UI qua. Sửa tên Warlock, rà 9 trang/89 class GM không thiếu/trùng ID; cập nhật wiki/lệnh focus boss, dance/sing và đơn thu mua. Giữ Interlude, Ollama/gemma3:12b, tiến trình/cấu hình, không reset population. Chưa chơi thử client/Classic hoặc toàn bộ giao dịch Market/economy soak. [Chi tiết/QA](docs/RELEASE-SHARE-1.0.4.md). Checkpoint này supersede trạng thái pending upstream ở phần lịch sử. Không so thứ tự 1.0.4 và 1.0.34 theo từng phần số; dùng danh sách release hỗ trợ.
+

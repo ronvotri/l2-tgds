@@ -1,0 +1,5 @@
+🎮 L2 Việt hóa 1.0.4 — Living Worlds v0.5.2
+• Chợ bot và đơn thu mua mới trong Alt+B; cải tiến kinh tế, raid và hỗ trợ tổ đội.
+• Bổ sung wiki/lệnh focus boss, dance/sing mới; sửa tên Warlock và rà đủ 89 class trong GM.
+• Giữ Interlude Việt hóa, AI hiện tại, save và cấu hình riêng; không tự reset bot.
+1.0.4 là bản SAU 1.0.34. Có bản 1.0 trở lên chỉ cài patch 1.0.4 mới nhất, không cần cài từng bản.

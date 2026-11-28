@@ -1,0 +1,159 @@
+{
+  "passed": true,
+  "gm_pages": 9,
+  "classes": 89,
+  "buttons": 89,
+  "missing_ids": [],
+  "duplicate_ids": {},
+  "native_short_name_differences": [
+    {
+      "page": "dark_elf_fighter.htm",
+      "id": 31,
+      "button": "Fighter",
+      "canonical": "Dark Fighter"
+    },
+    {
+      "page": "dark_elf_mage.htm",
+      "id": 38,
+      "button": "Mystic",
+      "canonical": "Dark Mystic"
+    },
+    {
+      "page": "dark_elf_mage.htm",
+      "id": 39,
+      "button": "Wizard",
+      "canonical": "Dark Wizard"
+    },
+    {
+      "page": "dark_elf_mage.htm",
+      "id": 41,
+      "button": "Phan. Summoner",
+      "canonical": "Phantom Summoner"
+    },
+    {
+      "page": "dwarf.htm",
+      "id": 53,
+      "button": "Fighter",
+      "canonical": "Dwarf Fighter"
+    },
+    {
+      "page": "elf_fighter.htm",
+      "id": 18,
+      "button": "Fighter",
+      "canonical": "Elven Fighter"
+    },
+    {
+      "page": "elf_fighter.htm",
+      "id": 19,
+      "button": "Knight",
+      "canonical": "Elven Knight"
+    },
+    {
+      "page": "elf_fighter.htm",
+      "id": 22,
+      "button": "Scout",
+      "canonical": "Elven Scout"
+    },
+    {
+      "page": "elf_mage.htm",
+      "id": 25,
+      "button": "Mystic",
+      "canonical": "Elven Mystic"
+    },
+    {
+      "page": "elf_mage.htm",
+      "id": 26,
+      "button": "Wizard",
+      "canonical": "Elven Wizard"
+    },
+    {
+      "page": "elf_mage.htm",
+      "id": 28,
+      "button": "Elem. Summoner",
+      "canonical": "Elemental Summoner"
+    },
+    {
+      "page": "elf_mage.htm",
+      "id": 104,
+      "button": "Elem. Master",
+      "canonical": "Elemental Master"
+    },
+    {
+      "page": "elf_mage.htm",
+      "id": 29,
+      "button": "Oracle",
+      "canonical": "Elven Oracle"
+    },
+    {
+      "page": "elf_mage.htm",
+      "id": 30,
+      "button": "Elder",
+      "canonical": "Elven Elder"
+    },
+    {
+      "page": "elf_mage.htm",
+      "id": 105,
+      "button": "Evas Saint",
+      "canonical": "Eva's Saint"
+    },
+    {
+      "page": "human_fighter.htm",
+      "id": 0,
+      "button": "Fighter",
+      "canonical": "Human Fighter"
+    },
+    {
+      "page": "human_fighter.htm",
+      "id": 4,
+      "button": "Knight",
+      "canonical": "Human Knight"
+    },
+    {
+      "page": "human_mage.htm",
+      "id": 10,
+      "button": "Mystic",
+      "canonical": "Human Mystic"
+    },
+    {
+      "page": "human_mage.htm",
+      "id": 11,
+      "button": "Wizard",
+      "canonical": "Human Wizard"
+    },
+    {
+      "page": "orc_fighter.htm",
+      "id": 44,
+      "button": "Fighter",
+      "canonical": "Orc Fighter"
+    },
+    {
+      "page": "orc_fighter.htm",
+      "id": 45,
+      "button": "Raider",
+      "canonical": "Orc Raider"
+    },
+    {
+      "page": "orc_mage.htm",
+      "id": 49,
+      "button": "Mystic",
+      "canonical": "Orc Mystic"
+    },
+    {
+      "page": "orc_mage.htm",
+      "id": 50,
+      "button": "Shaman",
+      "canonical": "Orc Shaman"
+    }
+  ],
+  "warlock": {
+    "classId": "14",
+    "name": "Warlock",
+    "parentClassId": "11"
+  },
+  "arcana_lord": {
+    "classId": "96",
+    "name": "Arcana Lord",
+    "parentClassId": "14"
+  },
+  "scope": "GM class menu only; no live job changes performed"
+}

@@ -1,0 +1,41 @@
+{
+  "release": "1.0.4",
+  "release_order_note": "1.0.4 follows 1.0.34 by owner request; compare supported release list, not numeric segments",
+  "base_release": "1.0",
+  "cumulative": true,
+  "includes_releases": [
+    "1.0.1",
+    "1.0.2",
+    "1.0.3",
+    "1.0.31",
+    "1.0.32",
+    "1.0.33",
+    "1.0.34",
+    "1.0.4"
+  ],
+  "supported_upgrade_from": [
+    "1.0",
+    "1.0.1",
+    "1.0.2",
+    "1.0.3",
+    "1.0.31",
+    "1.0.32",
+    "1.0.33",
+    "1.0.34",
+    "1.0.4"
+  ],
+  "upstream_version": "v0.5.2",
+  "published_date": "2026-11-29",
+  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.4.zip",
+  "bytes": 11080174,
+  "sha256": "12628cce19ccf0116c5bdfe1a9c442c1be1938e9dd19aed2db484e211ae69487",
+  "baseline_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
+  "artifact_distribution": "separate-from-git",
+  "source": "https://updates.l2livingworlds.space/releases.json",
+  "native_loot_inventory_cases": 23,
+  "scripts_compiled": 928,
+  "gm_class_pages": 9,
+  "gm_classes": 89,
+  "live_client_gameplay_tested": false,
+  "revision": "living-worlds-052-vi-20261129"
+}
