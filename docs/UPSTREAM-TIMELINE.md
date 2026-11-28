@@ -1,5 +1,12 @@
 # Niên biểu cập nhật Living Worlds (tổng hợp đến 2026-11-18)
 
+## Living Worlds v0.5.0–v0.5.2 — changelog nhận 2026-11-28 [UPSTREAM]
+- **v0.5.0:** Classic protocol 110, port login 12306, cùng account/character với Interlude; client riêng chưa ổn định. Market sống, offline stalls, 5 buy orders/48h, bot trade shop người chơi; raid giảm 25% mặc định, raid simulation, quest lv36, gear/support, KoboldCPP, monitor economy. Cập nhật cả GameServer.jar/LoginServer.jar và 6 config; backup path nguồn ghi before-v0.4.11. Khuyên reset population nhưng không bắt buộc.
+- **v0.5.1:** Classic sửa DC khi login character có Clan, member list/skills/status/privileges và invitations (name/target/Academy).
+- **v0.5.2:** Classic sửa DC khi auto spiritshots/blessed spiritshots và status bar của soul/spirit/pet/summon shots.
+- Nguồn: thông báo do người dùng gửi; chưa xác minh ZIP/EXE/client chính thức, ngày release riêng hoặc gameplay. [Nghiên cứu và QA](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md). **Mốc Việt hóa 1.0.33 / v0.4.10**, chưa tích hợp 0.5.x.
+
+
 > **[UPSTREAM]** Các mục dưới đây dựa trên changelog/thông báo cộng đồng được người dùng chép vào cuộc trò chuyện. Các mục lịch sử không mặc nhiên là bản đã cài. Riêng v0.4.6 đã có [smoke test Việt hóa 1.0.1](RELEASE-SHARE-1.0.1.md). Không tự lấp các phiên bản thiếu bằng suy đoán. Mốc thời gian là ngày bài đăng khi có trong nội dung; một số mốc không có ngày chính xác.
 
 ## Dòng thời gian
