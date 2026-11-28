@@ -1,5 +1,13 @@
 # Bản đồ hệ thống Living Worlds
 
+## Thay đổi v0.5.0–v0.5.2 [UPSTREAM / NOT RUN]
+- **Living economy:** hunter giữ/bán loot, crafter mua nguyên liệu; shop [Offline] khi bot đi săn; Market trên Community Board lọc/search/radar; player đặt tối đa 5 buy orders hiệu lực 48h, bot đáp ứng; bot trade shop player. Giá động, shot stalls, AA refill; economy mặc định bật, TownCrowd off giữ stalls.
+- **Raid/quest/gear:** raid mặc định 75%, simulation thắng trước khi đi, clan goals, focus boss; class quest lần 2 từ lv36, giữ quest kills, không nghỉ, empty-zone knowledge; mage hồi MP và mua vũ khí đúng grade.
+- **Party:** Clan bot vào party theo yêu cầu; healer/buffer hỗ trợ PvP, sing/dance/buff all giữa trận, mage dance/fighter songs/no songs/songs on, không tan đội khi nghỉ, không auto potions duel.
+- **Classic 110** song song Interlude (cùng character, login 12306); hotfix 0.5.1 Clan và 0.5.2 shots; vẫn cần QA. **KoboldCPP** là backend AI chat tùy chọn, không thay thuật toán săn quái.
+- Monitor economy, clan tithe tối đa 50%, reset population khuyên nhưng không bắt buộc. [Chi tiết](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md).
+
+
 > Mục đích: tránh nhầm **AI chiến thuật server**, **AI hội thoại** và **NPC giả lập** khi lập kế hoạch phát triển.
 
 ## Các loại nhân vật
