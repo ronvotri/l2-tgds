@@ -1,5 +1,9 @@
 # AGENTS.md — Instructions for Codex / assistants
 
+## Pending upstream research — v0.5.0–v0.5.2 (2026-11-28)
+Read [docs/RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md](docs/RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md) and [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14) before any migration. Not integrated. Current release metadata remains 1.0.33 / v0.4.10 (raid-curse-option-20261123). Verify full/hotfix payloads and rebuild both server JARs with existing mods; retest loot OFF/ON against new economy, preserve Raid Curse/GM/locale/AI. Classic protocol 110 is optional, separate and unstable; retain Interlude, never copy system files across protocols. Population reset is recommended upstream but optional; never reset production or player worlds by default. Keep Ollama/gemma3:12b by default; KoboldCPP is optional. Do not change release metadata until actual build/QA.
+
+
 ## Latest verified release — 1.0.33 / Living Worlds v0.4.10
 [OBSERVED 2026-11-21] Main/demo installed, startup 6 modules clean, 928 scripts compile, native loot 23 cases, HTML fallback and config UI pass; cumulative installer 1.0–1.0.32 plus rollback tested. Preserve immutable baseline and previous patches. See [docs/RELEASE-SHARE-1.0.33.md](docs/RELEASE-SHARE-1.0.33.md). Live gameplay/soak not run; AI wiki not exhaustive.
 
