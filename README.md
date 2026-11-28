@@ -2,7 +2,7 @@
 
 > Kho tài liệu tiếng Việt để **theo dõi Living Worlds**, bảo vệ dự án **Việt hóa Lineage II**, thử nghiệm AI bot và chuẩn bị cho việc phát triển tiếp bằng GitHub/Codex.
 >
-> **Cập nhật tài liệu:** 2026-11-21. **Đây không phải source code chính thức của Living Worlds**, cũng không chứa client game, bản quyền tài nguyên, database hay bản sao save.
+> **Cập nhật tài liệu:** 2026-11-28. **Đây không phải source code chính thức của Living Worlds**, cũng không chứa client game, bản quyền tài nguyên, database hay bản sao save.
 
 ## Bản chia sẻ hiện tại
 - **1.0**: ZIP đầy đủ bất biến, nền Living Worlds v0.4.5.
@@ -10,6 +10,10 @@
 - Có **1.0–1.0.32 chỉ cài patch 1.0.33**, không cần chuỗi patch trung gian.
 - [Nội dung/QA](docs/RELEASE-SHARE-1.0.33.md) · [Metadata/checksum](releases/1.0.33.json) · [Thông báo group](announcements/1.0.33.txt).
 - GitHub lưu docs/công cụ/checksum; ZIP game/AI và save phân phối riêng. [Luật nhặt đồ](docs/BOT-LOOT.md).
+
+## Nghiên cứu upstream mới — v0.5.0–v0.5.2 (2026-11-28)
+**[UPSTREAM / chưa tích hợp]** Classic protocol 110 (login 12306) song song Interlude, dùng chung account/character; client riêng còn bất ổn. Market sống, offline bot stalls, buy orders (tối đa 5, 48h), raid yếu hơn 25% mặc định, quest/class gear/support mới, KoboldCPP tùy chọn. v0.5.1 sửa Clan trên Classic, v0.5.2 sửa auto shots/DC. Reset Living Population được khuyên nhưng **không bắt buộc**; không tự reset. [Nghiên cứu và QA](docs/RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md) · [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14).
+**Bản Việt hóa hiện hành theo metadata:** 1.0.33 / LW v0.4.10, revision raid-curse-option-20261123. Không đổi số bản phát hành hoặc artifact chỉ vì nhận changelog.
 
 ## Đọc từ đâu?
 
