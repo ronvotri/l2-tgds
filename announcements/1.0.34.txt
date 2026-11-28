@@ -1,0 +1,1 @@
+🎮 Việt hóa 1.0.34: bổ sung sổ lệnh trong game, tạo đồng đội bằng .alt, nhặt hộ, gọi/chăm pet và các lệnh Việt. Hỏi bot AI cách dùng ngay trong chat, không cần bật/tắt wiki; bot hướng dẫn theo tính cách và quan hệ. Có 1.0 trở lên chỉ cài patch 1.0.34 mới nhất. Giữ nguyên AI, tiến trình và cấu hình riêng.

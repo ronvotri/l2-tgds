@@ -127,3 +127,8 @@ Người dùng gửi **hai phần changelog mà người dùng xác nhận thu�
 - Các checklist cũ chưa được kiểm thử vẫn giữ TODO; xem [QA](docs/QA-AND-BACKLOG.md). Không đóng các issue về gameplay chỉ vì server khởi động thành công.
 
 Latest 1.0.33 revision shutdown-single-notice-20261121: timer reentrant popup fix; cancel intentional Config close monitors when stopping. Server shutdown logic/save untouched. Timer/message pump regression tests passed.
+
+
+
+## Bổ sung đã cài cục bộ — 1.0.34 (29/11 đồng bộ GitHub)
+Hướng dẫn và bot chỉ lệnh đã cài main/demo, chính thức 1.0.34 theo yêu cầu chủ dự án ngày 24/11; nền vẫn v0.4.10. Có 24 trang, 27 chủ đề và 89 alias, QA 996 ca API/nhận diện, Java/HTML và ZIP/preflight qua; chưa chơi thử client. Xem [release notes](docs/RELEASE-SHARE-1.0.34.md). Không cần bật/tắt wiki, phân loại từng tin nhắn. Giữ các chính sách/nghiên cứu 0.5.x ở trên; cập nhật game đang được chuẩn bị riêng, chưa coi đã cài.

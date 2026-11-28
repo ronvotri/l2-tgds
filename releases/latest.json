@@ -1,5 +1,5 @@
 {
-  "release": "1.0.33",
+  "release": "1.0.34",
   "base_release": "1.0",
   "cumulative": true,
   "includes_releases": [
@@ -8,7 +8,8 @@
     "1.0.3",
     "1.0.31",
     "1.0.32",
-    "1.0.33"
+    "1.0.33",
+    "1.0.34"
   ],
   "supported_upgrade_from": [
     "1.0",
@@ -17,21 +18,24 @@
     "1.0.3",
     "1.0.31",
     "1.0.32",
-    "1.0.33"
+    "1.0.33",
+    "1.0.34"
   ],
   "upstream_version": "v0.4.10",
-  "published_date": "2026-11-23",
-  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.33.zip",
-  "bytes": 10541494,
-  "sha256": "50bd1acb9ab260b3bd8314cc6e7b24f8c608ea64bc9c95fb640aa08c056f674c",
+  "published_date": "2026-11-24",
+  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.34.zip",
+  "bytes": 10631254,
+  "sha256": "a6e976cc489980b826bde4a0ab4685beb83b9e0e6fc55701c38bdb863cc3a0bc",
   "baseline_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
   "artifact_distribution": "separate-from-git",
   "source": "https://updates.l2livingworlds.space/releases.json",
   "native_loot_inventory_cases": 23,
   "scripts_compiled": 928,
   "live_client_gameplay_tested": false,
-  "revision": "raid-curse-option-20261123",
+  "revision": "player-handbook-1.0.34-20261124",
   "shutdown_popup_reentrancy_tested": true,
   "raid_guide_commands_and_navigation_verified": true,
-  "raid_curse_ui_toggle_verified": true
+  "raid_curse_ui_toggle_verified": true,
+  "player_handbook_topics": 27,
+  "handbook_aliases": 89
 }
