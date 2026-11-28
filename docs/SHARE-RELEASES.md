@@ -1,5 +1,10 @@
 # Bản chia sẻ và patch cộng dồn
 
+## Mốc nghiên cứu 2026-11-28 — v0.5.0–v0.5.2 (chưa build)
+Mốc hiện hành theo [releases/latest.json](../releases/latest.json): **1.0.33 / Living Worlds v0.4.10**, revision raid-curse-option-20261123, metadata 23/11. Mọi mục “mới nhất” 1.0.2/1.0.3 bên dưới là lịch sử, không phải bản phát hành hiện tại.
+[Changelog/QA](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md) · [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14). Patch tới cần tái tạo toàn bộ mod trên core 0.5.x (cả GameServer/LoginServer), merge factory config, retest nhặt hộ với market, bảo vệ save/AI/GM/Raid Curse. Classic 110 tải riêng/tùy chọn, không ép tải full 1.0 lần nữa. **Không tự reset population, không đổi model/backend AI mặc định, không chọn số release tiếp khi chưa được xác nhận.** Chưa có build/QA/artifact mới; giữ nguyên metadata và mọi ZIP.
+
+
 ## Latest verified release — 1.0.33 / Living Worlds v0.4.10
 [OBSERVED 2026-11-21] Main/demo installed, startup 6 modules clean, 928 scripts compile, native loot 23 cases, HTML fallback and config UI pass; cumulative installer 1.0–1.0.32 plus rollback tested. Preserve immutable baseline and previous patches. See [RELEASE-SHARE-1.0.33.md](RELEASE-SHARE-1.0.33.md). Live gameplay/soak not run; AI wiki not exhaustive.
 
