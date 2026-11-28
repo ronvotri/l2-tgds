@@ -1,5 +1,10 @@
 # Mục tiêu: chơi lại từ đầu và cùng farm với bot
 
+## Thế giới mới từ v0.5.0–v0.5.2 [UPSTREAM]
+Market sống tạo cơ hội chơi hunter/crafter/merchant, bot mở shop offline và mua hàng từ player. Quan sát giá/đơn hàng/shot stock/grade, bot class quest lv36 và phân bố level theo thời gian. Raid yếu hơn 25% mặc định; nếu muốn retail cân nhắc 100 trong NPC.ini sau backup. **Chưa có xác nhận bot đồng loạt cấp 1 hoặc lên cấp cùng tốc độ với player.**
+Tác giả khuyên reset Living Population vì thay đổi economy, **không bắt buộc**. Upgrade giữ bot trước; nếu cần reset thì clone riêng, đo ảnh hưởng Clan/Castle/raid/market, backup và không reset world chính tự động. Classic 110 tùy chọn, client chưa ổn định. [Chi tiết/QA](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md).
+
+
 ## Kết luận hiện tại
 
 **Có thể trải nghiệm**: nhân vật mới cấp 1, cùng bot đi săn, làm quest, lên cấp, mua đồ, party, phát triển clan. **Không được xác nhận**: toàn bộ bot luôn bắt đầu ở level 1 cùng lúc, hay bot bị giới hạn tốc độ phát triển bằng người chơi.
