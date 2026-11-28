@@ -1,5 +1,14 @@
 # Runbook cập nhật Living Worlds mà không mất Việt hóa/save
 
+## Ưu tiên nâng cấp v0.5.0–v0.5.2 (nghiên cứu 2026-11-28)
+**[UPSTREAM / NOT RUN]** [Changelog và QA](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md) · [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14). Mốc đích nghiên cứu 0.5.2, mốc đã phát hành theo metadata **1.0.33 / v0.4.10**.
+- Cần xác thực Full/hotfix chain, đừng mặc định 0.5.2 chứa toàn bộ payload. Classic cần **GameServer.jar + LoginServer.jar**, login 12306; client 110 tải riêng. Tái tạo mod Việt trên core mới, không chép JAR cũ.
+- 6 config công bố thay ở 0.5.0: NPC.ini, NpcStatMultipliers.ini, FakePlayers.ini, login Server.ini, living-population module.ini/clans.ini. Nguồn ghi backup `config-backup\\before-v0.4.11\\` dù tiêu đề 0.5.0; kiểm tra đường thực. Setting raid/economy chưa tùy chỉnh nhận defaults mới (raid giảm 25%, economy on). Merge ba chiều, giữ tùy chỉnh.
+- Backup SQL/save/bot state/market/Clan/Castle/raid/AI/client, test upgrade giữ bot trước. Reset Living Population **khuyên, không bắt buộc**; hủy raid đang chạy và có nguy cơ mất Clan/castle bot. Không reset/wipe tự động.
+- Retest loot 23 cases và economy, Raid Curse, lệnh Việt, locale/HTML, GM, one-click, AI; giữ Interlude là lựa chọn hiện hành, Classic tùy chọn.
+- Bản chia sẻ vẫn 1.0 + **một patch cộng dồn mới nhất**. Không đổi metadata/hashes/ZIP đã công bố; QA và rollback trước phát hành.
+
+
 > Checklist dành cho **bản server cá nhân đã Việt hóa**. Không thay thế hướng dẫn cụ thể của launcher/phát hành đúng version. Đã có kiểm kê và lượt cập nhật cục bộ 1.0.1 ngày 2026-11-14; xem [báo cáo](RELEASE-SHARE-1.0.1.md).
 
 ## Lưu ý updater Living Worlds v0.4.10 — trích changelog
