@@ -1,5 +1,9 @@
 # Nguồn, độ tin cậy và cách bổ sung nghiên cứu
 
+## Nguồn nghiên cứu 2026-11-28 — Living Worlds v0.5.0–v0.5.2
+Ba thông báo được chủ dự án chép vào chat, gồm 0.5.0 (Classic/Market/Raids/Quests/Gear/Party/AI/Updating), 0.5.1 (Classic Clan), 0.5.2 (Classic auto shots). [Tổng hợp](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md) · [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14). Nguồn ghi backup before-v0.4.11 cho 0.5.0; giữ nguyên ghi nhận để đối chiếu. Chưa tải/kiểm tra feed, gói patch, client 110, ngày phát hành từng bản trong lượt này. Nhãn **[UPSTREAM]**, không phải [OBSERVED]. Mốc phát hành Việt hóa theo [metadata](../releases/latest.json) là 1.0.33 / v0.4.10.
+
+
 ## Nguồn chủ chốt
 
 1. **Changelog/thông báo từ cộng đồng Living Worlds** được người dùng gửi trực tiếp trong cuộc trò chuyện, qua các bài đăng của Teras và cộng tác viên; kênh: [Discord đã chia sẻ](https://discord.com/channels/1528476427979067524/1528476428587237499). Một số bài không có ngày/version chính xác trong phần trích.
