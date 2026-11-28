@@ -1,5 +1,5 @@
-🎮 L2 Việt hóa 1.0.4 — Living Worlds v0.5.2
-• Chợ bot và đơn thu mua mới trong Alt+B; cải tiến kinh tế, raid và hỗ trợ tổ đội.
-• Bổ sung wiki/lệnh focus boss, dance/sing mới; sửa tên Warlock và rà đủ 89 class trong GM.
-• Giữ Interlude Việt hóa, AI hiện tại, save và cấu hình riêng; không tự reset bot.
-1.0.4 là bản SAU 1.0.34. Có bản 1.0 trở lên chỉ cài patch 1.0.4 mới nhất, không cần cài từng bản.
+🎮 Bổ sung L2 Việt hóa 1.0.4
+• Buff hỗ trợ và Dance/Sing trong danh sách mặc định 2 giờ.
+• Cấu hình → Thời lượng buff: tự chỉnh phút riêng từng nhóm; 0 = thời gian gốc. Lưu, khởi động lại server rồi buff lại.
+• Giữ các sửa Warlock, wiki/lệnh mới và chợ v0.5.2; không đổi kỹ năng đặc biệt/debuff, save hoặc model AI.
+Đã tải 1.0.4 trước đó thì tải lại patch mới này; có 1.0 trở lên chỉ cần patch mới nhất.

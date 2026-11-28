@@ -70,3 +70,6 @@ Hướng dẫn và bot chỉ lệnh đã cài main/demo, chính thức 1.0.34 th
 ## Đã cài và phát hành 1.0.4 / v0.5.2 — 29/11/2026
 [OBSERVED] 1.0.4 là bản sau 1.0.34 theo yêu cầu chủ dự án. Cả main/demo lên v0.5.2, đủ 6 module, 928 script compile; 23 ca native loot, installer nâng/cài lặp/rollback và UI qua. Sửa tên Warlock, rà 9 trang/89 class GM không thiếu/trùng ID; cập nhật wiki/lệnh focus boss, dance/sing và đơn thu mua. Giữ Interlude, Ollama/gemma3:12b, tiến trình/cấu hình, không reset population. Chưa chơi thử client/Classic hoặc toàn bộ giao dịch Market/economy soak. [Chi tiết/QA](docs/RELEASE-SHARE-1.0.4.md). Checkpoint này supersede trạng thái pending upstream ở phần lịch sử. Không so thứ tự 1.0.4 và 1.0.34 theo từng phần số; dùng danh sách release hỗ trợ.
 
+
+## Bổ sung buff 2 giờ cùng 1.0.4 — 29/11/2026
+[OBSERVED] Revision buff-duration-20261129: native duration list 66 buff + 26 Dance/Sing = 7200 giây; trang Thời lượng buff chỉnh riêng phút từng nhóm/0 = gốc. Giữ hiệu ứng đặc biệt/debuff, ID duration tự chỉnh ngoài nhóm. Native 9 mẫu + UI + fixture cập nhật cùng số phiên bản/cài lặp qua. Core/AI model/save không đổi; chưa test client HUD. Xem [release notes](docs/RELEASE-SHARE-1.0.4.md). Giữ ZIP trước sửa trong history.

@@ -6,7 +6,7 @@
 
 ## Bản chia sẻ hiện tại
 - **1.0**: ZIP đầy đủ bất biến, nền Living Worlds v0.4.5.
-- **1.0.4 mới nhất**: sau 1.0.34, patch cộng dồn lên Living Worlds v0.5.2; chợ bot, lệnh mới, sửa tên class GM và giữ Việt hóa/AI/save.
+- **1.0.4 mới nhất**: sau 1.0.34, patch cộng dồn lên Living Worlds v0.5.2; chợ bot, lệnh mới, sửa tên class GM, buff/Dance/Sing mặc định 2 giờ với bảng chỉnh thời lượng và giữ Việt hóa/AI/save.
 - Có **1.0–1.0.34 chỉ cài patch 1.0.4**, không cần chuỗi patch trung gian.
 - [Nội dung/QA](docs/RELEASE-SHARE-1.0.4.md) · [Metadata/checksum](releases/1.0.4.json) · [Thông báo group](announcements/1.0.4.txt).
 - GitHub lưu docs/công cụ/checksum; ZIP game/AI và save phân phối riêng. [Luật nhặt đồ](docs/BOT-LOOT.md).

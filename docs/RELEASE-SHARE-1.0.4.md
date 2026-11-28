@@ -23,7 +23,7 @@ Mở `.lenhgame`. Hướng dẫn trong game và catalog bot được bổ sung c
 | Alt+B → Chợ → Đơn của bạn | Đặt ở thành, giữ Adena trước; tối đa 5 đơn/48 giờ, nhận hàng tại thành đặt đơn; tên item tiếng Anh hoặc ID, không đặt món NPC có bán |
 | Hỏi về Warlock | Bot giải thích vị trí GM, ID 14 và lỗi tên dịch cũ |
 
-Không cần bật/tắt wiki: mỗi tin được phân loại riêng. Các câu `focus boss`/`mage dance` thực sự không bị FAQ nhận nhầm thành câu hỏi. Điều kiện thực thi lệnh vẫn do server quyết định, không phải lời hứa của AI. Chưa áp dụng đề xuất buff/Dance/Sing dài 2–3 giờ.
+Không cần bật/tắt wiki: mỗi tin được phân loại riêng. Các câu `focus boss`/`mage dance` thực sự không bị FAQ nhận nhầm thành câu hỏi. Điều kiện thực thi lệnh vẫn do server quyết định, không phải lời hứa của AI. Đã bổ sung buff hỗ trợ và Dance/Sing mặc định 2 giờ; xem mục bên dưới.
 
 ## Sửa và rà class GM
 
@@ -54,6 +54,22 @@ Giải nén cạnh `CHOI-NGAY.bat` và `Du-lieu`, chạy **CAP-NHAT-1.0.4.bat**,
 
 Main backup: `E:\L2\backup\truoc-v052-20261129-001122` (SQL + files-before.tar). Demo world backup `Sao-luu-cap-nhat/world-before-v052-*`, archive từng file đã đối chiếu; installer backup `Sao-luu-cap-nhat/1.0.4-*`. Lớp dịch riêng chuyển sang `E:\L2-VietHoa\versions\v0.5.2-vi`. Các bổ sung AI runtime/provider/class FAQ có bản sao nhỏ riêng. Muốn rollback sau khi đã chơi cần đối chiếu SQL/world tương ứng; không chỉ chép JAR cũ trên DB mới.
 
-ZIP **L2-VietHoa-Patch-1.0-len-1.0.4.zip**: 11.080.174 byte; SHA256 `12628cce19ccf0116c5bdfe1a9c442c1be1938e9dd19aed2db484e211ae69487`. Game/AI binaries và save phân phối riêng, không đưa lên GitHub.
+ZIP **L2-VietHoa-Patch-1.0-len-1.0.4.zip**: 11.161.867 byte; SHA256 `258e819737fb566a2a11b37846b9d6a5db05d032b49a93a01b10db038c09246e`. Game/AI binaries và save phân phối riêng, không đưa lên GitHub.
 
 Nguồn: [release feed chính thức](https://updates.l2livingworlds.space/releases.json), [patch v0.5.2](https://updates.l2livingworlds.space/releases/v0.5.2-patch/L2J-Offline-Patch.zip), [nghiên cứu 0.5.x](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md), [hướng dẫn 1.0.34](PLAYER-HANDBOOK.md). Các mục [OBSERVED] trên dựa vào QA cục bộ 29/11/2026, không chỉ changelog.
+
+## Bổ sung cùng 1.0.4 — buff 2 giờ (29/11/2026)
+
+[OBSERVED] Revision `buff-duration-20261129`: 66 buff hỗ trợ thông thường và 26 Dance/Sing được đặt **7.200 giây / 120 phút** bằng cơ chế native `EnableModifySkillDuration` + `SkillDurationList` trong Player.ini. Không sửa XML skill hoặc JAR.
+
+Bảng cấu hình có trang **Thời lượng buff** trong nhóm Thế giới. Hai ô số phút cho buff và Dance/Sing, từ 0 đến 1440; 120 = 2 giờ, 180 = 3 giờ. Nhập 0 để bỏ override riêng nhóm; tắt công tắc để dùng thời gian gốc toàn bộ. Lưu rồi khởi động lại server; buff đang tồn tại cần buff lại. Thời lượng không làm buff vĩnh viễn, không bảo đảm còn sau chết/cancel, không đổi MP/cooldown.
+
+Ô phút là khóa UI ảo, đọc/ghi các ID đã duyệt trong SkillDurationList; không thêm khóa lạ vào INI. Hai nhóm độc lập, giữ ID tùy chỉnh khác. Nếu từng ID có thời gian khác nhau, ô trống; nhập phút sẽ đồng bộ nhóm. Khi cập nhật, danh sách duration người chơi đã tự chỉnh trước được giữ theo merge ba chiều; mặc định chưa chỉnh nhận 2 giờ.
+
+Không kéo dài debuff, toggle, hiệu ứng kích hoạt, hồi phục theo thời gian, hero, Prophecy/Chant of Victory hoặc Dance of Shadows tàng hình. Một số bài hỗ trợ mạnh như Siren's Dance nằm trong nhóm Dance/Sing tiêu chuẩn đã chọn. Danh sách 92 ID được rà against operateType A2, abnormalTime dương và không có cờ debuff; danh sách chính xác lưu trong báo cáo build cục bộ.
+
+Hướng dẫn `.lenhgame` và catalog bot được bổ sung cách hỏi/chỉnh thời lượng. Main/demo đã cài; mọi thiết lập INI khác được so sánh giữ nguyên, không ghi save/model/nhân vật. Sao lưu riêng `backup/buff-duration-*` và `Sao-luu-cap-nhat/buff-duration-*`; lớp dịch riêng có metadata/asset được cập nhật.
+
+QA: Edge headless đã kiểm tra mặc định 120, đổi 180/60 → native 10800/3600 giây, tách nhóm, 0 khôi phục, giữ ID ngoài danh sách, không ghi khóa UI ảo và từ chối số âm/quá 1440. Server thật startup sạch và kiểm tra 9 mẫu native, gồm Shield/Haste/Song/Dance/Siren 7200; Raid Curse/Dance of Shadows/Prophecy giữ gốc. Chưa chơi thử biểu tượng đếm giờ trên client.
+
+Installer bổ sung **ini_revision_bases**: phân biệt 1.0.4 cũ (`living-worlds-052-vi-20261129`) với 1.0.4 mới. Fixture thật từ trạng thái 1.0.4 cũ đã thử cập nhật cả cấu hình mặc định và duration tự chỉnh, cài lặp INI byte-identical, giữ memory. Các payload ngoài 4 tệp buff/UI/guide/catalog giữ checksum; core v0.5.2 và 23 ca loot trước đó không thay. ZIP cũ giữ trong history; người đã tải 1.0.4 trước bổ sung cần tải lại patch mới nhất.

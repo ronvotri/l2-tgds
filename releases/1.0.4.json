@@ -27,8 +27,8 @@
   "upstream_version": "v0.5.2",
   "published_date": "2026-11-29",
   "artifact": "L2-VietHoa-Patch-1.0-len-1.0.4.zip",
-  "bytes": 11080174,
-  "sha256": "12628cce19ccf0116c5bdfe1a9c442c1be1938e9dd19aed2db484e211ae69487",
+  "bytes": 11161867,
+  "sha256": "258e819737fb566a2a11b37846b9d6a5db05d032b49a93a01b10db038c09246e",
   "baseline_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
   "artifact_distribution": "separate-from-git",
   "source": "https://updates.l2livingworlds.space/releases.json",
@@ -37,5 +37,9 @@
   "gm_class_pages": 9,
   "gm_classes": 89,
   "live_client_gameplay_tested": false,
-  "revision": "living-worlds-052-vi-20261129"
+  "revision": "buff-duration-20261129",
+  "buff_default_minutes": 120,
+  "buff_skills": 66,
+  "dance_song_skills": 26,
+  "buff_duration_ui": true
 }

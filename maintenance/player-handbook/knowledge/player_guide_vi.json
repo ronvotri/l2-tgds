@@ -3,6 +3,17 @@
   "version": "2026-11-29-v0.5.2",
   "topics": [
     {
+      "id": "buffduration",
+      "title": "Thời lượng buff 2 giờ",
+      "section": "buff",
+      "patterns": [
+        "(?:buff|dance|sing|bai hat).*(?:thoi gian|thoi luong|lau|het|2h|gio|phut)",
+        "(?:tang|doi|chinh|thoi luong|thoi gian).*(?:buff|dance|sing)"
+      ],
+      "reply": "Bản 1.0.4 mặc định buff hỗ trợ và Dance/Sing đã chọn là 2 giờ. Mở Cấu hình → Thời lượng buff để chỉnh phút riêng từng nhóm; 120 = 2 giờ, 180 = 3 giờ, 0 = thời gian gốc. Lưu, khởi động lại server rồi buff lại; kỹ năng đặc biệt không kéo dài.",
+      "lines": []
+    },
+    {
       "id": "warlock",
       "title": "Tìm Warlock trong GM",
       "section": "tools",
