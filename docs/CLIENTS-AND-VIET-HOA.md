@@ -1,5 +1,10 @@
 # Client, giao thức và rủi ro với bản Việt hóa
 
+## Cập nhật 2026-11-28 — Classic đã ra mắt trong v0.5.0, hotfix tới v0.5.2
+**[UPSTREAM]** Classic protocol **110** song song Interlude, dùng chung account/characters, login port **12306**. Tải client riêng đúng bản upstream cung cấp, cùng protocol không đảm bảo tương thích. Tác giả cảnh báo **unstable**; v0.5.1 sửa clan login/invites và v0.5.2 auto spirit/blessed shots/DC và shot status. Chưa có thử trên bản Việt hóa, không coi là client ổn định hoặc Classic gameplay chronicle. [Chi tiết/QA](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md).
+**Phần thử nghiệm Teras dưới đây là lịch sử trước 0.5.0.** Không nhầm với Fermata. Giữ Interlude Việt hóa hiện hành, thử Classic trên staging/ thư mục riêng. Port 12306 cần cả GameServer.jar và LoginServer.jar mới. Kiểm tra NPC/quest/Market/UI/font/gear/icons/packet/clan/party/shot. Không copy nguyên system/.dat/font Interlude sang 110, không bắt người dùng tải Classic.
+
+
 ## Ba con đường client
 
 | Lựa chọn | Mục tiêu | Mức độ chắc chắn |
