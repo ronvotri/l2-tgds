@@ -1,5 +1,9 @@
 # Ollama / AI Brain / Hiệu năng
 
+## Backend tùy chọn KoboldCPP — v0.5.0 [UPSTREAM]
+Theo changelog 2026-11-28, Configure-Brain có choice 7 KoboldCPP; chạy runtime cục bộ với model phù hợp để bot trò chuyện. Không phải thay combat/Cold Sim. Bản chia sẻ 1.0.33 giữ Ollama/gemma3:12b và AI Việt; **không tự đổi** model/runtime. Benchmark tùy chọn cùng prompt Việt, wiki/cá tính/xưng hô, TTFT/tokens/s/RAM/VRAM/concurrency, reconnect khi server đang chạy. Chưa có benchmark hay kiểm tra menu portable. [Chi tiết](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md).
+
+
 ## Tách hai lớp AI
 
 - **AI server Living Worlds**: bot tự farm, lên cấp, mua bán, quest, hỗ trợ party, clan, Shout định tuyến theo trạng thái; nhiều chức năng chạy **không cần Ollama**.
