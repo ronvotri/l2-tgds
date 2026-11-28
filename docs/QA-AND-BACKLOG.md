@@ -1,5 +1,17 @@
 # QA & backlog triển khai
 
+## QA mới — v0.5.0–v0.5.2 [UPSTREAM / NOT RUN]
+[Ma trận test đầy đủ 050-P0/P1/P2](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md#9-qa-đề-xuất--not-run) · [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14).
+- [ ] P0: Full/hotfix chain, Classic 110 chính thức, cả hai JAR, 6 config merge, đường backup thực; tái áp locale, nhặt hộ, Raid Curse, GM tools, AI và launcher.
+- [ ] P0: Native loot 23 case + chợ mới, OFF/ON, hunter/crafter, rare raid loot, player shop, no duplication; bảo vệ bot-only economy.
+- [ ] P0: Backup world/DB/client/AI, upgrade giữ bot, clone test reset/Clan/castle/raid/market; cumulative 1.0 → latest và 1.0.33 → latest, rerun/rollback/drift/downgrade. Không reset mặc định.
+- [ ] P1: Interlude regression; Classic login 12306, Clan hotfix 0.5.1 và shot/DC hotfix 0.5.2, chuyển client cùng character, font/UI.
+- [ ] P1: Market filters/radar, tối đa 5 đơn/48h, collection, shop online/offline, giá, shot vendors, AA refill, TownCrowd, Economy health, tithe.
+- [ ] P1: Raid default 75%/100 retail, simulation, focus boss, Raid Curse, quest lv36, gear/MP/hunting, clan-party/support/song commands, duel, Olympiad/siege/karma/dungeon, soak.
+- [ ] P2: KoboldCPP tùy chọn so Ollama, tiếng Việt, wiki, xưng hô, latency/VRAM. Không đổi backend mặc định.
+Mốc verified release vẫn **1.0.33 / v0.4.10** theo metadata; các test này chưa chạy.
+
+
 ## Latest verified release — 1.0.33 / Living Worlds v0.4.10
 [OBSERVED 2026-11-21] Main/demo installed, startup 6 modules clean, 928 scripts compile, native loot 23 cases, HTML fallback and config UI pass; cumulative installer 1.0–1.0.32 plus rollback tested. Preserve immutable baseline and previous patches. See [RELEASE-SHARE-1.0.33.md](RELEASE-SHARE-1.0.33.md). Live gameplay/soak not run; AI wiki not exhaustive.
 
