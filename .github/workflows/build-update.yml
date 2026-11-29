@@ -20,6 +20,8 @@ jobs:
   build:
     runs-on: windows-2022
     timeout-minutes: 30
+    outputs:
+      auto_publish: ${{ steps.prepare.outputs.auto_publish }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,12 +38,15 @@ jobs:
       - name: Fresh isolated native server, loot and two-hour buffs
         run: python -X utf8 tools/smoke_update.py
       - name: Prepare downloadable files and build summary
+        id: prepare
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Path download | Out-Null
           Copy-Item dist-update/*.zip,dist-update/SHA256.txt,dist-update/*report.json download/
           Copy-Item build/announcement.txt download/THONG-BAO.txt
           $report = Get-Content dist-update/build-report.json -Raw | ConvertFrom-Json
+          $publish = Get-Content build/publish.json -Raw | ConvertFrom-Json
+          "auto_publish=$($publish.publish_on_success.ToString().ToLowerInvariant())" >> $env:GITHUB_OUTPUT
           @"
           ## Patch $($report.share_version) / $($report.upstream_version)
           Download **L2-VietHoa-Update** below. Extract the inner patch ZIP into the folder containing CHOI-NGAY.bat, then run CAP-NHAT.
@@ -66,7 +71,7 @@ jobs:
             dist-update/smoke-logs/*.txt
           retention-days: 7
   publish:
-    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && ((github.event_name == 'push' && needs.build.outputs.auto_publish == 'true') || (github.event_name == 'workflow_dispatch' && inputs.publish))
     needs: build
     runs-on: ubuntu-latest
     permissions:
@@ -83,4 +88,4 @@ jobs:
         run: |
           version=$(python -c "import json;print(json.load(open('download/build-report.json'))['share_version'])")
           tag="vi-${version}-build-${GITHUB_RUN_NUMBER}"
-          gh release create "$tag" download/*.zip download/SHA256.txt --target "$GITHUB_SHA" --title "L2 Việt hóa ${version}" --notes-file download/THONG-BAO.txt
+          gh release create "$tag" download/*.zip download/SHA256.txt download/*report.json --target "$GITHUB_SHA" --title "L2 Việt hóa ${version}" --notes-file download/THONG-BAO.txt

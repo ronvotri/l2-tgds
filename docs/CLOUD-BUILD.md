@@ -4,18 +4,18 @@ Quy trình này dựng patch cộng dồn cho **bản chia sẻ 1.0**, từ ngu�
 
 ## Người chơi tải và cài
 
-1. Vào [Actions → Build Vietnamese update](https://github.com/ronvotri/l2-tgds/actions/workflows/build-update.yml), mở lượt chạy có dấu xanh.
+1. Tải ZIP patch trực tiếp ở [GitHub Releases](https://github.com/ronvotri/l2-tgds/releases). Nếu cần bản thử/PR chưa phát hành: vào [Actions → Build Vietnamese update](https://github.com/ronvotri/l2-tgds/actions/workflows/build-update.yml), mở lượt chạy có dấu xanh.
 2. Tải **L2-VietHoa-Update** ở phần Artifacts. GitHub có thể yêu cầu đăng nhập. Giải nén ZIP tải về; bên trong có ZIP patch, checksum và báo cáo.
 3. Giải nén **ZIP patch bên trong** vào thư mục có `CHOI-NGAY.bat` và `Du-lieu`. Chạy `CAP-NHAT-<phiên bản>.bat`. Không cần cài từng patch cũ.
 4. Trình cài kiểm tra tệp, lưu/dừng server, sao lưu các tệp sẽ thay, gộp cấu hình và áp patch. Nếu tệp mod bị thay ngoài bản phát hành, nó dừng để gộp riêng. Save, tài khoản, giới tính/xưng hô, bộ nhớ bot và model không nằm trong patch.
 
-Artifact lưu 90 ngày. Muốn link tải lâu dài: chủ repo chọn **Run workflow → publish = true** trên main. Sau khi toàn bộ kiểm tra qua, job publish tạo một [GitHub Release](https://github.com/ronvotri/l2-tgds/releases) mới; không thay bản đã phát hành. Không cần thêm PAT/secret: workflow dùng GitHub token theo quyền của job. Nếu tài khoản chưa được phép chạy Actions, cần chủ repo bật Actions trước.
+Artifact lưu 90 ngày. uild/publish.json bật publish_on_success: mỗi build do push main, sau khi toàn bộ kiểm tra qua, tự tạo một [GitHub Release](https://github.com/ronvotri/l2-tgds/releases) mới với link ZIP trực tiếp; không thay bản đã phát hành. Muốn chỉ thử build thì đặt false trong nhánh/commit đó. PR không được phát hành. Cũng có thể chọn **Run workflow → publish = true** trên main để xuất bản thủ công. Không cần thêm PAT/secret: workflow dùng GitHub token theo quyền của job. Nếu tài khoản chưa được phép chạy Actions, cần chủ repo bật Actions trước.
 
 ## Giao việc cho Codex Cloud
 
 Chọn repo `ronvotri/l2-tgds`, nhánh main rồi giao:
 
-> Cập nhật Living Worlds lên bản chính thức mới nhất, tạo patch Việt hóa cộng dồn từ 1.0. Đọc AGENTS.md và docs/CLOUD-BUILD.md. Giữ toàn bộ Việt hóa, AI/wiki/xưng hô, lệnh bot, thú, GM, loot và buff 2 giờ. Rà thay đổi gốc, gộp mod từ nguồn, không chép JAR cũ. Cập nhật bản dịch mới và hướng dẫn trong game. Chạy GitHub Actions Build Vietnamese update, xử lý đến khi xanh, trả link patch và ghi chú Discord ngắn. Không reset save hoặc đóng gói lại bản full 1.0. Dùng số bản tôi yêu cầu; nếu chưa có số bản thì hỏi trước khi phát hành.
+> Cập nhật Living Worlds lên bản chính thức mới nhất, tạo patch Việt hóa cộng dồn từ 1.0. Đọc AGENTS.md và docs/CLOUD-BUILD.md. Giữ toàn bộ Việt hóa, AI/wiki/xưng hô, lệnh bot, thú, GM, loot và buff 2 giờ. Rà thay đổi gốc, gộp mod từ nguồn, không chép JAR cũ. Cập nhật bản dịch mới và hướng dẫn trong game. Chạy GitHub Actions Build Vietnamese update, xử lý đến khi build và publish xanh, trả link ZIP trên GitHub Releases và ghi chú Discord ngắn. Không reset save hoặc đóng gói lại bản full 1.0. Dùng số bản tôi yêu cầu; nếu chưa có số bản thì hỏi trước khi phát hành.
 
 Cloud sửa nguồn và commit/PR; **Windows runner** chịu trách nhiệm JDK, MariaDB và runtime QA. Môi trường Cloud Linux có thể đọc nguồn, chuẩn bị diff và kiểm tra Python; không cần chạy nhị phân Windows tại đó. PR qua CI rồi mới gộp; nếu Cloud được giao cập nhật thẳng main, workflow cũng tự chạy khi nguồn build đổi.
 
@@ -50,7 +50,7 @@ Các trang baseline và fixture chỉ phục vụ tham chiếu/QA. Khi sửa ch�
 4. Chỉ sau khi rà, áp lock candidate; đặt archive mới đúng filename trong cache. Rà hook bytecode và các chuỗi mới. `python tools/build_update.py review-core --out review-update/core-review` dựng candidate **không xuất patch**. Xem `core-compare.json`, native diff và class đã đổi; sửa hook/chuỗi, rồi mới chấp nhận `core-reference.candidate.json` làm reference mới. Tuyệt đối không dùng thao tác này để bỏ qua lỗi cấu trúc hoặc thay bằng JAR cũ.
 5. Giữ mọi recipe cộng dồn, hash baseline/client và danh sách bản cũ. Cập nhật `release-manifest.json`: phiên bản, upstream, includes/supported releases, supported server versions, allowed JAR của các artifact đã phát hành, mốc INI từng bản/revision. **Lưu snapshot INI bản hiện tại trước khi đổi mặc định**, để giá trị người chơi tự sửa được giữ. Ghi rõ mọi removal và hash được phép xóa; không xóa save. Giữ phiên bản share riêng với upstream, không so số 1.0.34/1.0.4 theo semver.
 6. Cập nhật wiki/lệnh, release notes, `build/announcement.txt`. Installer template tự điền version/upstream từ lock; compatibility lấy từ manifest. Không sửa checksum/mốc của các ZIP đã phát hành.
-7. Commit/PR → Actions dựng từ nguồn sạch → xử lý mọi lỗi đến xanh. Tải artifact, đối chiếu SHA256 và báo cáo. Cần link lâu dài thì chạy workflow publish. Chỉ cập nhật `releases/latest.json` bằng **checksum artifact thực tế**, không dùng hash cũ hoặc đổi số bản khi chưa có artifact.
+7. Commit/PR → Actions dựng từ nguồn sạch → xử lý mọi lỗi đến xanh. Đối chiếu SHA256/báo cáo và kiểm tra job publish. Khi publish_on_success bật, push main đã tự tạo link Releases lâu dài; không cần chủ dự án thao tác máy cục bộ hoặc bấm workflow. Chỉ cập nhật `releases/latest.json` bằng **checksum artifact thực tế**, không dùng hash cũ hoặc đổi số bản khi chưa có artifact.
 
 ## Kiểm tra tự động và giới hạn
 
