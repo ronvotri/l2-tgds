@@ -29,3 +29,5 @@ Thumbs.db
 dist-update/
 review-update/
 download/
+.ui-test/
+node_modules/

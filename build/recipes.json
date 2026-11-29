@@ -982,7 +982,7 @@
     "base_sha256": "36967ddd76f1d4e991a116e930695a34eaec0d53b01fe63b2d9558f6c1ac4102",
     "edits": "overlays/Du-lieu/tools/l2admin/index.html.edits.json",
     "newline": "lf",
-    "sha256": "fa2bbd3cf09b6fb3d33629df9edcc9b9f85778ce731b06541cec7d1b99eac3b2"
+    "sha256": "80f889d8edce82245ffefc0af9cdc133c435b83ec31c77e1a47bb6b45e27875b"
   },
   "Du-lieu/tools/l2admin/item-icons.js": {
     "kind": "native",

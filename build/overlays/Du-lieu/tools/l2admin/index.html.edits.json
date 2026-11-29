@@ -60,6 +60,12 @@
     "text": "  if(fd.type===\"duration\"){\n    const box=document.createElement(\"div\");box.className=\"num\";\n    const input=document.createElement(\"input\");input.type=\"number\";input.min=\"0\";input.max=\"1440\";input.step=\"1\";\n    input.value=cur??fd.default;input.placeholder=\"Tùy chỉnh\";input.setAttribute(\"aria-label\",fd.label);\n    input.oninput=()=>{if(input.value!==\"\"&&input.checkValidity()){setVal(file,fd.key,input.value);syncControls();}};\n    const unit=document.createElement(\"span\");unit.className=\"unit\";unit.textContent=\"phút\";box.append(input,unit);return box;\n  }\n\n"
   },
   {
+    "start": 5284,
+    "end": 5285,
+    "old_sha256": "bb9960f7b0501f6ae344c4ee72c1cb78bfd53db95755068e84a499ce8e985067",
+    "text": "    { group:\"World\", items:[cfg(\"raids\"), cfg(\"gameplay\"), cfg(\"buffduration\"), cfg(\"combatlimits\"), cfg(\"communityboard\"),\n"
+  },
+  {
     "start": 10078,
     "end": 10078,
     "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",

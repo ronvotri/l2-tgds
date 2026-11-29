@@ -1,0 +1,5 @@
+{
+  "name": "l2-config-buffduration-regression",
+  "private": true,
+  "dependencies": { "playwright": "1.65.1" }
+}
