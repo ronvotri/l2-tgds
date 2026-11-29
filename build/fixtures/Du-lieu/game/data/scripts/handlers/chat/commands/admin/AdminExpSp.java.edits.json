@@ -1,0 +1,14 @@
+[
+  {
+    "start": 153,
+    "end": 154,
+    "old_sha256": "c05ea356f8c511bc9f62147f771e76f4ae422f0b280b86421c66ebd79d46dd50",
+    "text": "\t\t\tplayer.sendMessage(\"Người quản lý đang thêm anh vào \" + expval + \" xp và \" + spval + \" SP.\");\n"
+  },
+  {
+    "start": 200,
+    "end": 201,
+    "old_sha256": "20b88ef4fafaa750544c519d6bb47f75395fcde511325ea7ba242749207ccbb7",
+    "text": "\t\t\tplayer.sendMessage(\"Người quản lý đang gỡ bỏ anh \" + expval + \" xp và \" + spval + \" SP.\");\n"
+  }
+]

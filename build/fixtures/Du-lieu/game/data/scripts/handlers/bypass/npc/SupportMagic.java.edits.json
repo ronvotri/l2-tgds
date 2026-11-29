@@ -1,0 +1,8 @@
+[
+  {
+    "start": 73,
+    "end": 74,
+    "old_sha256": "3f5f4b2317985ba857109cca4e38c80fe05b0ec2d66aa0c1ea1ed98869e5be9a",
+    "text": "\t\t\t\tplayer.sendMessage(\"Chỉ những người phiêu lưu chưa hoàn thành chuyển đổi lớp 3rd của họ mới có thể nhận được các buff này.\"); // Custom message\n"
+  }
+]

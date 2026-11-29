@@ -1,0 +1,20 @@
+[
+  {
+    "start": 170,
+    "end": 171,
+    "old_sha256": "46a8906a15371f6f7ad75b9db5dcf3a092289dd4d6576c9357fc6bff72434d57",
+    "text": "\t\t\t\t\t\t\t\tactiveChar.sendMessage(hall.getName() + \" công thành: \" + c.getTime());\n"
+  },
+  {
+    "start": 338,
+    "end": 339,
+    "old_sha256": "ffa004e46ee5063890dcfe4b750a1e614934a2d4e8f85123262abde8ef70fb16",
+    "text": "\t\t\tgm.sendMessage(\"Mã trụ sở bang sai, không thể phân tích được!\");\n"
+  },
+  {
+    "start": 345,
+    "end": 346,
+    "old_sha256": "8188f86b502dfaba073a8b4c8d8de70abeb210a1a98449ec773406aea7539f8a",
+    "text": "\t\t\tgm.sendMessage(\"Không tìm thấy trụ sở bang.\");\n"
+  }
+]

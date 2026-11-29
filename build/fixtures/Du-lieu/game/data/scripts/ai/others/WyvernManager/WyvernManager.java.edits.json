@@ -1,0 +1,8 @@
+[
+  {
+    "start": 245,
+    "end": 246,
+    "old_sha256": "6be36045fcc42e94269d156a1bb54943d3dfe137a321de6bbaba86d55ea2e756",
+    "text": "\t\t\t\t\t\t\tplayer.sendMessage(\"Bạn không thể triệu hồi Wyvern trong công thành.\");\n"
+  }
+]

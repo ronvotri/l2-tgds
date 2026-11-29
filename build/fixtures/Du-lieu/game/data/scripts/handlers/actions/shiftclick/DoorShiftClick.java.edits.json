@@ -1,0 +1,8 @@
+[
+  {
+    "start": 54,
+    "end": 55,
+    "old_sha256": "84123d4440d6ae317a1d68bb0b1b6d1a8caae3e3ef7c3bb7b640c7cfbf56c413",
+    "text": "\t\t\thtml.replace(\"%unlock%\", door.isOpenableBySkill() ? \"<font color=00FF00>Phải<font>\" : \"<font color=FF0000>Không</font>\");\n"
+  }
+]

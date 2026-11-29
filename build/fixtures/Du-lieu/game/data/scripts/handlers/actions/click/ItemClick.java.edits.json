@@ -1,0 +1,14 @@
+[
+  {
+    "start": 41,
+    "end": 42,
+    "old_sha256": "83ebcb16fcfdd2fd05b8488a1909f04c63e5f1162c44f0bb29beb85284332cc4",
+    "text": "\t\t\t\tplayer.sendMessage(\"Bạn không thể thuê lính đánh thuê trong tổ đội.\");\n"
+  },
+  {
+    "start": 45,
+    "end": 46,
+    "old_sha256": "3922b3b4e229f9e8824f20f209863d9a8ec95c971223f797e0440c5ba92046bb",
+    "text": "\t\t\t\tplayer.sendMessage(\"Chỉ có chúa tể thành mới có thể thuê lính đánh thuê.\");\n"
+  }
+]

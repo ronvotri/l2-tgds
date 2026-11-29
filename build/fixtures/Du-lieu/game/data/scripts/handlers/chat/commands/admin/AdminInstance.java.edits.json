@@ -1,0 +1,8 @@
+[
+  {
+    "start": 118,
+    "end": 119,
+    "old_sha256": "ad4431d024f1872fd7e77a9fad1f06377e09b881d83cf71881fa935941b82764",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Quản trị viên đặt mẫu của bạn là:\" + val);\n"
+  }
+]

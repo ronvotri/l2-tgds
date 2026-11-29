@@ -1,0 +1,14 @@
+{
+  "payload_recipes": 233,
+  "compile_fixture_recipes": 158,
+  "kinds": {
+    "native": 142,
+    "patch": 13,
+    "text": 77,
+    "core": 1
+  },
+  "binary_files_committed": 0,
+  "source_bytes": 11343385,
+  "baseline_localized_pages": 12688,
+  "knowledge_files": 17
+}

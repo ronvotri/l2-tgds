@@ -1,0 +1,20 @@
+[
+  {
+    "start": 50,
+    "end": 51,
+    "old_sha256": "6bea9006c645bf02198b39871cc2950b90161567b08db892111fc36492a14391",
+    "text": "\t\t\tactiveChar.sendMessage(\"Ít nhất anh cần phải là \" + AutoPotionsConfig.AUTO_POTION_MIN_LEVEL + \" để sử dụng thuốc tự động.\");\n"
+  },
+  {
+    "start": 60,
+    "end": 61,
+    "old_sha256": "ef6826bac8992c8e80187f09c4a5f503992cbefd71bf403bb663fc890ed85f6b",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Tự động uống thuốc đã được kích hoạt.\");\n"
+  },
+  {
+    "start": 67,
+    "end": 68,
+    "old_sha256": "660c190b5fc34b26c847aa8b676a5f4190ff4c9d8f8bc4e9f7f18ff0d1ae4996",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Tự động uống thuốc đã bị tắt.\");\n"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "start": 636,
+    "end": 637,
+    "old_sha256": "9ce2746e8df682ed033cd322515252edeb130b4f21155ed98e834a254708aa4a",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Bỏ qua thời gian chờ đợi...\");\n"
+  },
+  {
+    "start": 641,
+    "end": 642,
+    "old_sha256": "0ec510fc71fb6be0f410837127e7191597e3f18388a467b143fd943b1ef9fd57",
+    "text": "\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Anh không thể bỏ qua thời gian chờ đợi ngay bây giờ!\");\n"
+  },
+  {
+    "start": 654,
+    "end": 655,
+    "old_sha256": "a2265affe73aab476432f6d56ebed171637e2bcce7d7abf072dec54dd875165c",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Antharas đã được tái sinh.\");\n"
+  },
+  {
+    "start": 659,
+    "end": 660,
+    "old_sha256": "cdc10039ab885400ac4b6e6cc5927821188a1099b926d07631b9701ec338caed",
+    "text": "\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Anh không thể hồi sinh Indaras trong khi Indaras còn sống!\");\n"
+  },
+  {
+    "start": 678,
+    "end": 679,
+    "old_sha256": "95724117d67c7877049edf8c0db7bab123744065ae7a2aea296f1b2d0bbb44cd",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Tất cả những người hầu đã bị xóa!\");\n"
+  },
+  {
+    "start": 683,
+    "end": 684,
+    "old_sha256": "096fd9235d19c3026b6fd538d822fb57a8dd21050e72ec5d191131a0a57dea1f",
+    "text": "\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Các người không thể loại bỏ những kẻ hầu hạ ngay bây giờ!\");\n"
+  },
+  {
+    "start": 726,
+    "end": 727,
+    "old_sha256": "2a26f68e79e9514fed4356b8bf6d5a39b502dad0fe983da8df85dc1d9007d458",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Trận đấu đã bị hủy bỏ!\");\n"
+  },
+  {
+    "start": 731,
+    "end": 732,
+    "old_sha256": "242900b6c16656036392d1997ac87fd6259ecd119adac5ecd1c3b020b7b41aed",
+    "text": "\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \"Anh không thể hủy trận đấu ngay bây giờ!\");\n"
+  }
+]

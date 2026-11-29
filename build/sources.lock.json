@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "upstream_version": "v0.5.3",
+  "share_version": "1.0.4.1",
+  "sources": [
+    {
+      "id": "base",
+      "url": "https://updates.l2livingworlds.space/releases/v0.5.0/L2J-Offline-OneClick.zip",
+      "sha256": "e89f157c819c7afce219d37bae3687957a20bbd5d77c5d6761192779f6d6fb54",
+      "bytes": 492367960,
+      "filename": "upstream-v050-full.zip"
+    },
+    {
+      "id": "patch",
+      "url": "https://updates.l2livingworlds.space/releases/v0.5.3-patch/L2J-Offline-Patch.zip",
+      "sha256": "e0b8487db4d86d3c67a49fcb3635f00b131c0cf02338e8c55c8b493beefed14b",
+      "bytes": 8731575,
+      "filename": "official-v053.zip"
+    }
+  ],
+  "java_version": "25.0.5.1",
+  "java_distribution": "bundled Temurin from pinned v0.5.0 archive",
+  "baseline_full_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5"
+}

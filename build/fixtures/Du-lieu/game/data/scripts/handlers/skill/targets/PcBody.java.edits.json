@@ -1,0 +1,8 @@
+[
+  {
+    "start": 88,
+    "end": 89,
+    "old_sha256": "36a71c74d2a03cb0eae5c2336876cd154f0b90da8b59dc9d941bca7d28822cee",
+    "text": "\t\t\t\t\t\tcreature.sendMessage(\"Cậu không thể hồi sinh những người tham gia lễ hội.\");\n"
+  }
+]

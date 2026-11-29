@@ -1,0 +1,8 @@
+[
+  {
+    "start": 41,
+    "end": 42,
+    "old_sha256": "15e8aca2a4e79497e2fadfa017c048f284ea2a3453e6dc53bc94d9bbe1a486f9",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh không ở trong một bang hội.\");\n"
+  }
+]

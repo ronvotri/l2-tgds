@@ -1,0 +1,8 @@
+[
+  {
+    "start": 81,
+    "end": 82,
+    "old_sha256": "a541c429d2889ecae0a29d03c8f652fb17018a01e9362724fe0448379592a7bc",
+    "text": "\t\t\tplayer.sendMessage(\"Thời gian máy chủ là \" + SDF.format(new Date(System.currentTimeMillis())));\n"
+  }
+]

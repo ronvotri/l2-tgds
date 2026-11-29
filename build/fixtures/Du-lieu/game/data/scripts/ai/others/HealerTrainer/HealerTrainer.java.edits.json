@@ -1,0 +1,20 @@
+[
+  {
+    "start": 19,
+    "end": 19,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "import org.l2jmobius.gameserver.cache.HtmCache;\n"
+  },
+  {
+    "start": 107,
+    "end": 108,
+    "old_sha256": "2dc26e96ab13c28b01dcba5629a8726e3626e761bbfff3792a2ecc3b7e8faa45",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Bạn không thể khởi động lại liên kết kỹ năng vì không có đủ Adena.\");\n"
+  },
+  {
+    "start": 121,
+    "end": 121,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "    @Override\n    public String getHtm(Player player, String file) {\n        // Locale fallback must use the canonical datapack cache key. With\n        // HtmCache=False an untranslated page has not necessarily been loaded.\n        String path=file.startsWith(\"data/\")?file:\"data/scripts/ai/others/HealerTrainer/\"+file;\n        String html=HtmCache.getInstance().getHtm(player,path);\n        return html!=null?html:HtmCache.getInstance().getHtm(null,path);\n    }\n\n"
+  }
+]

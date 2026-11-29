@@ -1,0 +1,86 @@
+[
+  {
+    "start": 126,
+    "end": 127,
+    "old_sha256": "91d9dc5a499f500464d949185868c1a2c5d58541f9e5d4eb353ae162da751da3",
+    "text": "\t\t\treplyMSG = \"<html><title>Đã chọn các mob để chiến đấu</title><body><table><tr><td>Thứ nhất</td><td>Thứ hai</td></tr><tr><td>cấp \" + lvl1 + \"</td><td>cấp \" + lvl2 + \"</td></tr><tr><td>ID \" + npc1.getId() + \"</td><td>ID \" + npc2.getId() + \"</td></tr><tr><td>\" + npc1.getName() + \"</td><td>\" + npc2.getName() + \"</td></tr></table><center><br><br><br><button value=\\\"Đồng ý\\\" action=\\\"bypass -h admin_fight_calculator_show \" + npc1.getId() + \" \" + npc2.getId() + \"\\\"  width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></center></body></html>\";\n"
+  },
+  {
+    "start": 132,
+    "end": 133,
+    "old_sha256": "b5411644f982623816465caa35e1f6d9729a72c7210ff5d88a7f9d2ec2e9ffec",
+    "text": "\t\t\tsb.append(\"<html><title>Chọn mob đầu tiên để chiến đấu</title><body><table>\");\n"
+  },
+  {
+    "start": 145,
+    "end": 146,
+    "old_sha256": "c76bb4521a39c46bfd6e95ead37d001cc15931ade1397202676ae11350bd3a83",
+    "text": "\t\t\tsb.append(\"<html><title>Chọn thứ hai để chiến đấu</title><body><table>\");\n"
+  },
+  {
+    "start": 156,
+    "end": 157,
+    "old_sha256": "11f98254a5e95aef02b4bcccddd87321c5cc5ce646b187306beb7f88b58239dc",
+    "text": "\t\t\treplyMSG = \"<html><title>Chọn mob để chiến đấu</title><body><table><tr><td>Thứ nhất</td><td>Thứ hai</td></tr><tr><td><edit var=\\\"lvl1\\\" width=80></td><td><edit var=\\\"lvl2\\\" width=80></td></tr></table><center><br><br><br><button value=\\\"Đồng ý\\\" action=\\\"bypass -h admin_fight_calculator lvl1 $lvl1 lvl2 $lvl2\\\"  width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></center></body></html>\";\n"
+  },
+  {
+    "start": 310,
+    "end": 311,
+    "old_sha256": "6b7dc1197e8aa8ac52bd492a6d442e9c97ced2da495bbf534a390abf2f9504cf",
+    "text": "\t\treplyMSG.append(\"<html><title>Đã chọn các mob để chiến đấu</title><body><table>\");\n"
+  },
+  {
+    "start": 313,
+    "end": 314,
+    "old_sha256": "c59cb2e9cf9d3012e88350fb3e70c61aa8a1da03e28b198b1ce04ee9b4e51088",
+    "text": "\t\t\treplyMSG.append(\"<tr><td width=140>Tham số</td><td width=70>tôi</td><td width=70>mục tiêu</td></tr>\");\n"
+  },
+  {
+    "start": 317,
+    "end": 318,
+    "old_sha256": "777218e92a94140f03a9a5e483558eb4f3a578ed570ea2a93d23e7589278b573",
+    "text": "\t\t\treplyMSG.append(\"<tr><td width=140>Tham số</td><td width=70>\" + ((NpcTemplate) npc1.getTemplate()).getName() + \"</td><td width=70>\" + ((NpcTemplate) npc2.getTemplate()).getName() + \"</td></tr>\");\n"
+  },
+  {
+    "start": 320,
+    "end": 321,
+    "old_sha256": "ebbda59674bd7c5d291f72233e9759b5d15925c6647ae4886c9d79da7ba4c26f",
+    "text": "\t\treplyMSG.append(\"<tr><td>cô</td><td>\" + miss1 + \"%</td><td>\" + miss2 + \"%</td></tr><tr><td>shld</td><td>\" + shld2 + \"%</td><td>\" + shld1 + \"%</td></tr><tr><td>critComment</td><td>\" + crit1 + \"%</td><td>\" + crit2 + \"%</td></tr><tr><td>pAtk / pDef</td><td>\" + (int) patk1 + \" / \" + (int) pdef1 + \"</td><td>\" + (int) patk2 + \" / \" + (int) pdef2 + \"</td></tr><tr><td>đã đọc</td><td>\" + sAtk1 + \"</td><td>\" + sAtk2 + \"</td></tr><tr><td>dmg mỗi lần chạm</td><td>\" + (int) dmg1 + \"</td><td>\" + (int) dmg2 + \"</td></tr><tr><td>có dmg</td><td>\" + tdmg2 + \"</td><td>\" + tdmg1 + \"</td></tr><tr><td>có mưa</td><td>\" + hp1 + \"</td><td>\" + hp2 + \"</td></tr><tr><td>có HP</td><td>\" + (int) maxHp1 + \"</td><td>\" + (int) maxHp2 + \"</td></tr><tr><td>ấy.</td>\");\n"
+  },
+  {
+    "start": 323,
+    "end": 324,
+    "old_sha256": "f84b38a6cfefe49d285335e6ceec6af3a8a8c27a120c17f805cdba1ffe0405e7",
+    "text": "\t\t\treplyMSG.append(\"<td>\" + ((int) ((100 * maxHp1) / (tdmg2 - hp1))) + \" giây</td>\");\n"
+  },
+  {
+    "start": 327,
+    "end": 328,
+    "old_sha256": "f8fcae468b863203e790e8df099081ee9129db6aa3ca0c6f0d5d699ab2bd4102",
+    "text": "\t\t\treplyMSG.append(\"<td>không bao giờ</td>\");\n"
+  },
+  {
+    "start": 332,
+    "end": 333,
+    "old_sha256": "bd71ea2b87f1f80bb327c52dd6dd084c4b6a5e6d33dfb9c8f128dc5e37315be2",
+    "text": "\t\t\treplyMSG.append(\"<td>\" + ((int) ((100 * maxHp2) / (tdmg1 - hp2))) + \" giây</td>\");\n"
+  },
+  {
+    "start": 336,
+    "end": 337,
+    "old_sha256": "f8fcae468b863203e790e8df099081ee9129db6aa3ca0c6f0d5d699ab2bd4102",
+    "text": "\t\t\treplyMSG.append(\"<td>không bao giờ</td>\");\n"
+  },
+  {
+    "start": 343,
+    "end": 344,
+    "old_sha256": "9139186f0d96f5d7e22b430f3327b5d0215d3297f25771fdf32702a72676503e",
+    "text": "\t\t\treplyMSG.append(\"<button value=\\\"Thử lại\\\" action=\\\"bypass -h admin_fight_calculator_show\\\"  width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\">\");\n"
+  },
+  {
+    "start": 347,
+    "end": 348,
+    "old_sha256": "7da8c0bb286fd5cbfe57c83fa0d34d5aab4de306569ab16ef9198c26b28b3101",
+    "text": "\t\t\treplyMSG.append(\"<button value=\\\"Thử lại\\\" action=\\\"bypass -h admin_fight_calculator_show \" + ((NpcTemplate) npc1.getTemplate()).getId() + \" \" + ((NpcTemplate) npc2.getTemplate()).getId() + \"\\\"  width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\">\");\n"
+  }
+]

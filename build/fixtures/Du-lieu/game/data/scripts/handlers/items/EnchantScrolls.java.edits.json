@@ -1,0 +1,8 @@
+[
+  {
+    "start": 54,
+    "end": 55,
+    "old_sha256": "c3087984eea8a8fd7c66ab460bb2939daa9ccac3649ce2866bb75427851d9d17",
+    "text": "\t\t\tplayer.sendMessage(\"Một phép lạ khác đang diễn ra. Xin hãy hoàn thành nhiệm vụ trước, rồi thử lại.\");\n"
+  }
+]

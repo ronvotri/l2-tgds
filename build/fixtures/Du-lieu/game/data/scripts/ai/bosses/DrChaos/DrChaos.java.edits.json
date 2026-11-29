@@ -1,0 +1,20 @@
+[
+  {
+    "start": 303,
+    "end": 304,
+    "old_sha256": "d535c57eb8af0ceecae25ac96f3d5a8134366eb74c548a5e05b98040c18ea424",
+    "text": "\t\t\t\thtmlText = \"<html><body>Doctor Chaos:<br>Cái gì? Anh là ai? Làm sao anh tới được đây?<br>Trông cậu thật đáng ngờ... ArenKhông phải những thành viên bẩn thỉu của Black Hội Anvil đã gửi anh đến đây à?</body></html>\";\n"
+  },
+  {
+    "start": 307,
+    "end": 308,
+    "old_sha256": "a995ac1fc67b21360a2f81726a43c6c54d2f66e03e509727a5358d1e44accdfa",
+    "text": "\t\t\t\thtmlText = \"<html><body>Doctor Chaos:<br>Sao anh lại đứng đây? Anh không thấy đây là tài sản cá nhân sao? Đừng nhìn hắn bằng con mắt đó... Anh có cười không? Đừng đùa với tôi! Hắn sẽ... phá hủy... anh... nếu anh tiếp tục!</body></html>\";\n"
+  },
+  {
+    "start": 311,
+    "end": 312,
+    "old_sha256": "877b492921ceac06ef2f66ef1291f194666f1815a7aca579d2307c167288268f",
+    "text": "\t\t\t\thtmlText = \"<html><body>Doctor Chaos:<br>Tôi biết tại sao anh ở đây, kẻ phản bội! Hắn phát hiện ra kế hoạch của anh! Anh là sát thủ... được phái bởi hội Anvil Black! Nhưng ngươi sẽ không giết Hoàng đế của ác quỷ!</body></html>\";\n"
+  }
+]

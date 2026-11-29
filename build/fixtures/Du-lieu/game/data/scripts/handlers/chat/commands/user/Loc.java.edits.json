@@ -1,0 +1,8 @@
+[
+  {
+    "start": 68,
+    "end": 69,
+    "old_sha256": "0e0990e60ad8fa5119297a8148e5b6e763343a222652c707fbbb0ebfc03910da",
+    "text": "\t\t\tplayer.sendMessage(\"Vị trí hiện tại: \" + player.getX() + \", \" + player.getY() + \", \" + player.getZ());\n"
+  }
+]

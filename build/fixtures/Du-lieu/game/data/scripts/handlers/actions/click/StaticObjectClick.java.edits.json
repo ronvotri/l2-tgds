@@ -1,0 +1,8 @@
+[
+  {
+    "start": 67,
+    "end": 68,
+    "old_sha256": "6372d25359c81b694a6c4b4c7ea2f8c1613cb736cb999f0c54835d8beec3e8b4",
+    "text": "\t\t\t\t\t\thtml.setHtml(\"<html><body>Không có biển hiệu:<br>\" + filename + \"</body></html>\");\n"
+  }
+]

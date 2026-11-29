@@ -1,0 +1,8 @@
+[
+  {
+    "start": 186,
+    "end": 187,
+    "old_sha256": "419772bff399ee7f73bf4a7453f523660d8691a51ace923c97f4eb4b5456e485",
+    "text": "\t\t\teventMaker.sendMessage(\"Sự kiện \" + getName() + \" không thể khởi động vì bảng NPC tùy chỉnh đã bị tắt!\");\n"
+  }
+]

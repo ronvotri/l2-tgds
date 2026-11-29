@@ -1,0 +1,38 @@
+[
+  {
+    "start": 58,
+    "end": 59,
+    "old_sha256": "b8b3de765ec3b8b2a675e5a926df19f67b3a49dbcbcb1684558b47859b047e84",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Điều khiển Bảy Dấu hiệu bằng tay đã bị tắt. Đặt SevenSignsNoSchedule = True trong Feature.ini để sử dụng nó.\");\n"
+  },
+  {
+    "start": 63,
+    "end": 64,
+    "old_sha256": "4f13380da937fa71405358441b604d5c310a8707f0a2ec6e56b58b5f088b1e18",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Thời gian xác minh dấu ấn đã được kích hoạt. Dùng //signs reset để bắt đầu một chu kỳ mới trước.\");\n"
+  },
+  {
+    "start": 68,
+    "end": 69,
+    "old_sha256": "37a2fedd51670541ceca649cff0470a2568eaec70e292fbee1db8fa680ddb45b",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Không có bọn Cabal nào tham gia, nên không có con hải cẩu nào bị bắt. Đăng ký với một Priest of Dawn / Priestess của Dusk và đóng góp đá ấn đầu tiên.\");\n"
+  },
+  {
+    "start": 72,
+    "end": 73,
+    "old_sha256": "facdb67e53d44e7bec397830c8adc682e264ab946e1daffd16e2eb969ccfa568",
+    "text": "\t\t\t\tplayer.sendMessage(\"Seven Signs: cuộc thi kết thúc. \" + signs.getSummaryText());\n"
+  },
+  {
+    "start": 79,
+    "end": 80,
+    "old_sha256": "b8b3de765ec3b8b2a675e5a926df19f67b3a49dbcbcb1684558b47859b047e84",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Điều khiển Bảy Dấu hiệu bằng tay đã bị tắt. Đặt SevenSignsNoSchedule = True trong Feature.ini để sử dụng nó.\");\n"
+  },
+  {
+    "start": 83,
+    "end": 84,
+    "old_sha256": "ff53da7388e9176edd0ebec3f0f8e17afb2d51abd0c01e02c09e43c897bed9b5",
+    "text": "\t\t\t\tplayer.sendMessage(\"Bảy dấu hiệu: một chu kỳ mới đã bắt đầu - đăng ký lại để tham gia. \" + signs.getSummaryText());\n"
+  }
+]

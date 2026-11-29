@@ -1,0 +1,26 @@
+[
+  {
+    "start": 74,
+    "end": 75,
+    "old_sha256": "91d13df81f57b9514536ebcc39d8da667d9243151cf76f55089f06af641720d7",
+    "text": "\t\t\t\ttarget.sendMessage(\"Quản trị viên đã đặt điểm Vitality của anh là \" + vitality);\n"
+  },
+  {
+    "start": 99,
+    "end": 100,
+    "old_sha256": "d91763700402f01875821091cd98abf38430b4ed74055416f73e436090f823d3",
+    "text": "\t\t\t\t\ttarget.sendMessage(\"Người quản lý đặt sức mạnh của cậu lên cấp \" + level);\n"
+  },
+  {
+    "start": 109,
+    "end": 110,
+    "old_sha256": "e471ab8ee2b560928cad0d90f5c62cd93b6a034a88e9515b3686f6f9abb62d13",
+    "text": "\t\t\t\ttarget.sendMessage(\"Admin đã hoàn toàn nạp lại năng lượng của anh.\");\n"
+  },
+  {
+    "start": 114,
+    "end": 115,
+    "old_sha256": "d221380d8ca9f90fd528f5ed67c986f2adec02354c350786e13ec140c236d043",
+    "text": "\t\t\t\ttarget.sendMessage(\"Admin đã hoàn toàn rỗng năng lượng của anh.\");\n"
+  }
+]

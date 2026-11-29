@@ -1,0 +1,14 @@
+[
+  {
+    "start": 59,
+    "end": 60,
+    "old_sha256": "bd0e73dbcdfc6014d96a7f7e016fa421d48b1223603c5469f94c579ec6b74b51",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Khu vực vẽ bị tắt. Anh có thể di chuyển.\");\n"
+  },
+  {
+    "start": 64,
+    "end": 65,
+    "old_sha256": "a85b466354587cc00a8f2e6a62c2246c5fd7085e71172222a031baff5dbd0933",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Khu vực vẽ đang hoạt động. Nhấn vào điểm để ghi âm.\");\n"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "start": 150,
+    "end": 151,
+    "old_sha256": "92f7a9a88909b72bfa5d912c93eb9f157209c8216d6d61a33ba9ae5a719de592",
+    "text": "\t\t\tactiveChar.sendMessage(\"Sử dụng: //goto <tên khu vực, tên người chơi, tên NPC hoặc ID NPC>\");\n"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "start": 220,
+    "end": 221,
+    "old_sha256": "2a1f5e7e45a45d90f4d6f1b10a27fcf27dccee747e4b7e340486b05e388809f4",
+    "text": "\t\t\tplayer.sendMessage(\"Người quản lý đã thay đổi phép thuật của anh. \" + itemInstance.getTemplate().getName() + \" từ \" + curEnchant + \" đến \" + enchant + \".\");\n"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "start": 99,
+    "end": 100,
+    "old_sha256": "e40b9853467a21b95c78b332cc496da92eecfab139b45625d075817d1acd9329",
+    "text": "\t\t\t\t\treplyMSG.append(\"<table width=270><tr><td>Tên:</td><td>\");\n"
+  },
+  {
+    "start": 112,
+    "end": 113,
+    "old_sha256": "75978768a7fb199da01f7a814e3b2ecb8f87f4ccfdd1e35812cd946afb446952",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"<tr><td>Giết:</td><td>\");\n"
+  },
+  {
+    "start": 116,
+    "end": 117,
+    "old_sha256": "1169ba2c5c7afde08789a0b5e11e553cc0d6053c69824cde68db95bc5eeb1034",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"</td></tr><tr><td>Thời gian còn lại:</td><td>\");\n"
+  },
+  {
+    "start": 119,
+    "end": 120,
+    "old_sha256": "742549b58806a253a9196aab1966ae2522a96e11029fdf579574afd7cb94017d",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"<tr><td><button value=\\\"Gỡ\\\" action=\\\"bypass -h admin_cw_remove \");\n"
+  },
+  {
+    "start": 122,
+    "end": 123,
+    "old_sha256": "c3f44c3605f9410b67728b20b6db6d81025924812c2f2dac543d18f0b53e241b",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"<td><button value=\\\"Đi\\\" action=\\\"bypass -h admin_cw_goto \");\n"
+  },
+  {
+    "start": 128,
+    "end": 129,
+    "old_sha256": "29504b9a94288b58cd6b208a89617310785aadc154193efd904940d3b37f36cd",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"<tr><td>Vị trí:</td><td>Nằm trên mặt đất</td></tr><tr><td>Thời gian còn lại:</td><td>\");\n"
+  },
+  {
+    "start": 130,
+    "end": 131,
+    "old_sha256": "58c27020ff47a4de2451217da617c2ae2f184185ece3a6477c8602c0b8164bf8",
+    "text": "\t\t\t\t\t\treplyMSG.append(\" min.</td></tr><tr><td>Giết:</td><td>\");\n"
+  },
+  {
+    "start": 132,
+    "end": 133,
+    "old_sha256": "fc6e3739dfc3cc59164a254c0b2a47a1ee1eba76a876a3e1d5ebac1b1896d0d1",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"</td></tr><tr><td><button value=\\\"Gỡ\\\" action=\\\"bypass -h admin_cw_remove \");\n"
+  },
+  {
+    "start": 135,
+    "end": 136,
+    "old_sha256": "c3f44c3605f9410b67728b20b6db6d81025924812c2f2dac543d18f0b53e241b",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"<td><button value=\\\"Đi\\\" action=\\\"bypass -h admin_cw_goto \");\n"
+  },
+  {
+    "start": 141,
+    "end": 142,
+    "old_sha256": "8c066010afcba8054d56f5f9b31dec5cc4dd943739bfb79e654049e1f3469c7d",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"<tr><td>Vị trí:</td><td>Không tồn tại.</td></tr><tr><td><button value=\\\"Đưa cho mục tiêu\\\" action=\\\"bypass -h admin_cw_add \");\n"
+  }
+]

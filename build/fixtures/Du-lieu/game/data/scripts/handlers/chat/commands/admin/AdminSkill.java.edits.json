@@ -1,0 +1,50 @@
+[
+  {
+    "start": 222,
+    "end": 223,
+    "old_sha256": "d402519858b8436ae1baae370b7d10824f39aa529236ba5f0c3c434efa9a8ea0",
+    "text": "\t\t\tplayer.sendMessage(\"Admin đã gỡ bỏ tất cả kỹ năng khỏi anh.\");\n"
+  },
+  {
+    "start": 317,
+    "end": 318,
+    "old_sha256": "68dfcbce27cd4f1049cdccd80996858fa860dcdfdaddb0df426dd50d4c5081d0",
+    "text": "\t\tplayer.sendMessage(\"bang hội của anh đã nhận được \" + skills.size() + \" kỹ năng.\");\n"
+  },
+  {
+    "start": 357,
+    "end": 358,
+    "old_sha256": "08cf0330d656e6e675b597813da4ce8ca28d6e47f0eabe009bb2a1bb9cae0433",
+    "text": "\t\treplyMSG.append(\"<html><body><table width=260><tr><td width=40><button value=\\\"Trọng tài\\\" action=\\\"bypass admin_admin\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td><td width=180><center>Menu chọn ký tự</center></td><td width=40><button value=\\\"Quay lại\\\" action=\\\"bypass -h admin_show_skills\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr></table><br><br><center>Chuyển tập <font color=\\\"LEVEL\\\">\" + player.getName() + \"</font></center><br><table width=270><tr><td>Lv: \" + player.getLevel() + \" \" + ClassListData.getInstance().getClass(player.getPlayerClass()).getClassName() + \"</td></tr></table><br><table width=270><tr><td>Ghi chú: Đừng quên rằng thay đổi người chơi kỹ năng có thể</td></tr><tr><td>hủy hoại trò chơi...</td></tr></table><br><center>Nhấn vào kỹ năng mà bạn muốn loại bỏ:</center><br><center><table width=270><tr>\");\n"
+  },
+  {
+    "start": 364,
+    "end": 365,
+    "old_sha256": "7f4739a41cbb9167a8fd4c656670166ec14696de3def3cc73f35981fd3a58927",
+    "text": "\t\treplyMSG.append(\"</tr></table></center><br><table width=270><tr><td width=80>Tên:</td><td width=60>cấp:</td><td width=40>ID:</td></tr>\");\n"
+  },
+  {
+    "start": 370,
+    "end": 371,
+    "old_sha256": "2806337ff20a39b9e2c1d8809a8498302b2c6f802d5fe2fe1b9e3cbb5747fce3",
+    "text": "\t\treplyMSG.append(\"</table><br><center><table>Xoá kỹ năng theo ID:<tr><td>ID: </td><td><edit var=\\\"id_to_remove\\\" width=110></td></tr></table></center><center><button value=\\\"Bỏ kỹ năng\\\" action=\\\"bypass -h admin_remove_skill $id_to_remove\\\" width=110 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></center><br><center><button value=\\\"Quay lại\\\" action=\\\"bypass -h admin_current_player\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></center></body></html>\");\n"
+  },
+  {
+    "start": 633,
+    "end": 634,
+    "old_sha256": "e9fafb722893a56bcd00c9f932d979ad15138ffe3a2689c91f58cb4e02b7d2e3",
+    "text": "\t\t\tplayer.sendMessage(\"[GM]\" + activeChar.getName() + \" Cập nhật kỹ năng của anh.\");\n"
+  },
+  {
+    "start": 680,
+    "end": 681,
+    "old_sha256": "dcd4a3a727cc4f87b26c8c07cda91e1e39f1c24fb2d7d06c481a37219aab6c67",
+    "text": "\t\t\t\tplayer.sendMessage(\"Admin đã cho cậu kỹ năng \" + name + \".\");\n"
+  },
+  {
+    "start": 711,
+    "end": 712,
+    "old_sha256": "e20ceae60cb94be20c204580d8209f79ba39492ff8a04d96bec9048f511d0902",
+    "text": "\t\t\tplayer.sendMessage(\"Người quản lý đã gỡ bỏ kỹ năng \" + skillname + \" từ danh sách kỹ năng của anh.\");\n"
+  }
+]

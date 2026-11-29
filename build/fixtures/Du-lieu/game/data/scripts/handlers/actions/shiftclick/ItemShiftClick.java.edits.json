@@ -1,0 +1,8 @@
+[
+  {
+    "start": 36,
+    "end": 37,
+    "old_sha256": "b8ccbee4a3ff66f9374586dd5484348b0d4be32ded313a8227b0dbd6a5836702",
+    "text": "\t\t\tfinal NpcHtmlMessage html = new NpcHtmlMessage(\"<html><head><title>\" + target.getName() + \"</title></head><body><center><font color=\\\"LEVEL\\\">Thông tin mục</font></center><br><table border=0><tr><td>ID đối tượng: </td><td>\" + target.getObjectId() + \"</td></tr><tr><td>Số ID của mục: </td><td>\" + target.getId() + \"</td></tr><tr><td>Số ID của chủ sở hữu: </td><td>\" + ((Item) target).getOwnerId() + \"</td></tr><tr><td>Địa điểm: </td><td>\" + target.getLocation() + \"</td></tr><tr><td><br></td></tr><tr><td>Nhóm: </td><td>\" + target.getClass().getSimpleName() + \"</td></tr></table></body></html>\");\n"
+  }
+]

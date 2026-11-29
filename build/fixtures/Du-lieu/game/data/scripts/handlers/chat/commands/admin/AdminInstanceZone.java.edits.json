@@ -1,0 +1,20 @@
+[
+  {
+    "start": 58,
+    "end": 59,
+    "old_sha256": "2fc1933ca82a9be86e63c2f2d9033cc92e3a909359816ad21f5ea49f3f70f378",
+    "text": "\t\t\t\tplayer.sendMessage(\"Khu vực thực thể đã được quản trị viên xóa \" + name + \" cho anh\");\n"
+  },
+  {
+    "start": 123,
+    "end": 124,
+    "old_sha256": "ebf8940cf10112d8e7b6df043483b63e1ae148174babbe13fc1714b63c60496b",
+    "text": "\t\thtml.append(\"<html><center><table width=260><tr><td width=40><button value=\\\"Trọng tài\\\" action=\\\"bypass admin_admin\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui94\\\"></td><td width=180><center>Mẫu ký tự</center></td><td width=40><button value=\\\"Quay lại\\\" action=\\\"bypass -h admin_current_player\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui94\\\"></td></tr></table><br><font color=\\\"LEVEL\\\">Thực thể cho \" + player.getName() + \"</font><center><br><table><tr><td width=150>Tên</td><td width=50>Thời gian</td><td width=70>Hành động</td></tr>\");\n"
+  },
+  {
+    "start": 137,
+    "end": 138,
+    "old_sha256": "513c49c9c4f4417b7d20677206b6c9d279c88985671689de9dcd6f57b895b569",
+    "text": "\t\t\thtml.append(\"<tr><td>\" + InstanceManager.getInstance().getInstanceIdName(entry.getKey()) + \"</td><td>\" + hours + \":\" + minutes + \"</td><td><button value=\\\"Rõ ràng\\\" action=\\\"bypass -h admin_instancezone_clear \" + player.getName() + \" \" + entry.getKey() + \"\\\" width=60 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui94\\\"></td></tr>\");\n"
+  }
+]

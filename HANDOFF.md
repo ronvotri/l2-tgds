@@ -1,5 +1,10 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## Mốc hiện tại và build Cloud — 29/11/2026
+
+1.0.4.1 / Living Worlds v0.5.3. Đọc [CLOUD-BUILD.md](docs/CLOUD-BUILD.md) và chạy workflow Build Vietnamese update. Nguồn/delta/fixture trong build/, công cụ trong tools/; không phụ thuộc E: hoặc private model/save. Các mốc latest/pending bên dưới là lịch sử. Giữ full1.0 và artifact cũ; không ghi checksum artifact dựng lại vào release đã phát hành. Các kiểm tra native/script/installer không thay kiểm tra client gameplay.
+
+
 ## Ưu tiên nghiên cứu mới 2026-11-28 — Living Worlds v0.5.0–v0.5.2 [UPSTREAM / NOT RUN]
 Đọc [nghiên cứu + ma trận QA](docs/RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md) và [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14) trước khi tích hợp. Mốc hiện hành xác nhận từ releases/latest.json: **1.0.33 / v0.4.10, revision raid-curse-option-20261123** (metadata 23/11). Giữ baseline 1.0 và patch cũ; chưa phát hành/built 0.5.x.
 - Classic 110 dùng cùng account/character, login 12306, **client riêng và chưa ổn định**; 0.5.1 Clan, 0.5.2 automatic shots. Giữ Interlude Việt hóa, không ép Classic hoặc chép system/locale chéo.

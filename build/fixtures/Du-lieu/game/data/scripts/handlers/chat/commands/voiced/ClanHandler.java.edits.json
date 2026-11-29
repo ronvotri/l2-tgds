@@ -1,0 +1,14 @@
+[
+  {
+    "start": 73,
+    "end": 74,
+    "old_sha256": "3a7cc2dcaf940d264c35d311ad5561aa57cd1fe3903d9805a6eecd40183afd49",
+    "text": "\t\t\tactiveChar.sendMessage(\"Quyền lợi bang hội của anh đã được thiết lập \" + privilegesMask + \" bởi \" + activeChar.getName() + \".\");\n"
+  },
+  {
+    "start": 84,
+    "end": 85,
+    "old_sha256": "cfc30d61645727881530a9fd51cef50ec4337e5b4dcf2a08a20afb33dfca60ae",
+    "text": "\t\t\tplayer.sendMessage(\"Tựa đề của bạn đã được đặt thành \" + newTitle + \" bởi \" + activeChar.getName() + \".\");\n"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "id": "taming",
+  "name": "Beast Collar Taming",
+  "version": "1.0.0",
+  "apiVersion": "1",
+  "entrypoint": "taming.TamingModule",
+  "description": "Thuần hóa thú bằng vòng cổ cá thể; giao diện tiếng Việt, có lệnh .cuahangthu và .thucung.",
+  "author": "HumblePie",
+  "priority": 100,
+  "resources": {
+    "items": [
+      "data/items"
+    ],
+    "skills": [
+      "data/skills"
+    ],
+    "multisell": [
+      "data/multisell"
+    ]
+  },
+  "reserves": {
+    "items": [
+      [
+        9300,
+        9399
+      ]
+    ],
+    "skills": [
+      [
+        19300,
+        19399
+      ]
+    ],
+    "npcs": [
+      [
+        700000,
+        799999
+      ]
+    ]
+  },
+  "database": {
+    "install": "database/install.sql",
+    "remove": "database/remove.sql",
+    "tables": [
+      "tamed_pet",
+      "tamed_pet_skill",
+      "tamed_pet_equipment",
+      "tamed_pet_history",
+      "tamed_pet_bestiary"
+    ]
+  }
+}

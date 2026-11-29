@@ -1,0 +1,32 @@
+[
+  {
+    "start": 216,
+    "end": 217,
+    "old_sha256": "1e02f32eb9f7c7aa7c419ca74990bce57dd0f5a9ed2c8682c366da91032f33a0",
+    "text": "\t\t\t\t\tonlinePlayer.sendMessage(\"Người quản trị đã xuất hiện \" + numval + \" \" + template.getName() + \" trong túi đồ của anh.\");\n"
+  },
+  {
+    "start": 221,
+    "end": 222,
+    "old_sha256": "96e48635fba5dd082f14ce6679946b2bd8016d55a1f9ed1b012d7830df47591e",
+    "text": "\t\t\tactiveChar.sendMessage(counter + \" người chơi được thưởng bằng \" + template.getName());\n"
+  },
+  {
+    "start": 334,
+    "end": 335,
+    "old_sha256": "bb693c987f831d8f3591bfc4d5cc81422bec2eb8f484b2cd094167a28cc513b3",
+    "text": "\t\t\ttarget.sendMessage(\"Người quản trị đã xuất hiện \" + num + \" \" + template.getName() + \" trong túi đồ của anh.\");\n"
+  },
+  {
+    "start": 364,
+    "end": 365,
+    "old_sha256": "d42cd284e962ed1618911430f5e1b91d57bebf5d463e1d9e7750f6de417d7a92",
+    "text": "\t\t\tactiveChar.sendMessage(\"Đồ vật này không có phép thần bí, không có pháp thuật nào được áp dụng.\");\n"
+  },
+  {
+    "start": 369,
+    "end": 370,
+    "old_sha256": "bb693c987f831d8f3591bfc4d5cc81422bec2eb8f484b2cd094167a28cc513b3",
+    "text": "\t\t\ttarget.sendMessage(\"Người quản trị đã xuất hiện \" + num + \" \" + template.getName() + \" trong túi đồ của anh.\");\n"
+  }
+]

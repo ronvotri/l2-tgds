@@ -1,0 +1,14 @@
+[
+  {
+    "start": 122,
+    "end": 123,
+    "old_sha256": "156832bbcfa87183ccad1d0770db004529fe16a79f7c1bc305417ec6441ba06f",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Trò chuyện bị cấm bởi người quản lý \" + activeChar.getName());\n"
+  },
+  {
+    "start": 163,
+    "end": 164,
+    "old_sha256": "f3b336bed074311393a324a66f8aa913d28d839243aaffa9cdcd5b00ddae89c6",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Trò chuyện không bị cấm bởi người điều hành \" + activeChar.getName());\n"
+  }
+]

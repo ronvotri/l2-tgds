@@ -1,0 +1,14 @@
+[
+  {
+    "start": 128,
+    "end": 130,
+    "old_sha256": "9a49c7822fd99b2733c7e2e5e7662b66942a113c4f6f21f573a8c496e9ead332",
+    "text": "\t\t\t\tplayer.sendMessage(\"Tính năng truy cập cấp của anh đã được thay đổi thành \" + acccessLevel.getName() + \" (\" + acccessLevel.getLevel() + \").\");\n\t\t\t\tactiveChar.sendMessage(player.getName() + \"quyền truy cập của cấp đã được thay đổi thành \" + acccessLevel.getName() + \" (\" + acccessLevel.getLevel() + \").\");\n"
+  },
+  {
+    "start": 139,
+    "end": 140,
+    "old_sha256": "5e194ed6a7c9d7624471b3be84a11f710ab32a1c9c235b64d1f09400d053a576",
+    "text": "\t\t\tplayer.sendMessage(\"Nhân vật của anh đã bị cấm. Tạm biệt.\");\n"
+  }
+]

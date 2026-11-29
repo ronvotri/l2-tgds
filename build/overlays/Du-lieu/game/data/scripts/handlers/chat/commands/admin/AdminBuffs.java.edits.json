@@ -1,0 +1,14 @@
+[
+  {
+    "start": 598,
+    "end": 599,
+    "old_sha256": "dbd70b46ecb0f167696148a2d885a8d07cd01f59ff69affb43fb6f619ba4f08d",
+    "text": "\t\t\thtml.append(\"<html><table width=\\\"100%\\\"><tr><td width=45><button value=\\\"Trọng tài\\\" action=\\\"bypass admin_admin\\\" width=45 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td><td width=180><center><font color=\\\"LEVEL\\\">Hiệu ứng bị chặn của \");\n"
+  },
+  {
+    "start": 603,
+    "end": 604,
+    "old_sha256": "16137501e88d74fdb943365d827957af07125132ae0842dde4877464c73bc901",
+    "text": "\t\t\t\thtml.append(\"<br>Vùng tăng cường bị khóa: \");\n"
+  }
+]

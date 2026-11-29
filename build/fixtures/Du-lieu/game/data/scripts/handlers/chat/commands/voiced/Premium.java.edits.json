@@ -1,0 +1,38 @@
+[
+  {
+    "start": 49,
+    "end": 50,
+    "old_sha256": "aa34094ebd675826ecd9023e52e1e09f938b7db7165c18de8e3a2c4508c64dc4",
+    "text": "\t\t\t\thtml.append(\"<html><body><title>Chi tiết tài khoản</title><center>\");\n"
+  },
+  {
+    "start": 51,
+    "end": 58,
+    "old_sha256": "38ae86788eb993fe79ad923aadf17e97374810a3463235b37fa087864ea8009d",
+    "text": "\t\t\t\thtml.append(\"<tr><td><center>Tình trạng tài khoản: <font color=\\\"LEVEL\\\">Bình thường<br></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Điểm XP: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + RatesConfig.RATE_XP + \"<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Đánh giá SP: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + RatesConfig.RATE_SP + \"<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Tỷ lệ rơi: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + RatesConfig.RATE_DEATH_DROP_CHANCE_MULTIPLIER + \"<br1></font></td></tr><br>\");\n\t\t\t\thtml.append(\"<tr><td>Số lượng rơi: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + RatesConfig.RATE_DEATH_DROP_AMOUNT_MULTIPLIER + \"<br1></font></td></tr><br>\");\n\t\t\t\thtml.append(\"<tr><td>Spoil Chance: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + RatesConfig.RATE_SPOIL_DROP_CHANCE_MULTIPLIER + \"<br1></font></td></tr><br>\");\n\t\t\t\thtml.append(\"<tr><td>Spoil Số lượng: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + RatesConfig.RATE_SPOIL_DROP_AMOUNT_MULTIPLIER + \"<br><br></font></td></tr><br>\");\n"
+  },
+  {
+    "start": 59,
+    "end": 68,
+    "old_sha256": "2b4f3c2fe021da0611d662eb84f41ffcedcc0f48ce9990ecd44f01e63927c068",
+    "text": "\t\t\t\thtml.append(\"<tr><td>Điểm XP: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + (RatesConfig.RATE_XP * PremiumSystemConfig.PREMIUM_RATE_XP) + \"<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Đánh giá SP: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + (RatesConfig.RATE_SP * PremiumSystemConfig.PREMIUM_RATE_SP) + \"<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Tỷ lệ rơi: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + (RatesConfig.RATE_DEATH_DROP_CHANCE_MULTIPLIER * PremiumSystemConfig.PREMIUM_RATE_DROP_CHANCE) + \"<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Số lượng rơi: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + (RatesConfig.RATE_DEATH_DROP_AMOUNT_MULTIPLIER * PremiumSystemConfig.PREMIUM_RATE_DROP_AMOUNT) + \"<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Spoil Chance: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + (RatesConfig.RATE_SPOIL_DROP_CHANCE_MULTIPLIER * PremiumSystemConfig.PREMIUM_RATE_SPOIL_CHANCE) + \"<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Spoil Số lượng: <font color=\\\"LEVEL\\\"> 240 x 180 dpi\" + (RatesConfig.RATE_SPOIL_DROP_AMOUNT_MULTIPLIER * PremiumSystemConfig.PREMIUM_RATE_SPOIL_AMOUNT) + \"<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td> <font color=\\\"70FFCA\\\">1. Lợi ích bảo hiểm không thể chuyển nhượng.<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td> <font color=\\\"70FFCA\\\">2. Premium không ảnh hưởng đến các thành viên tổ đội.<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td> <font color=\\\"70FFCA\\\">3. Premium lợi ích ảnh hưởng tất cả các nhân vật trong cùng một tài khoản.</font></td></tr>\");\n"
+  },
+  {
+    "start": 71,
+    "end": 72,
+    "old_sha256": "690a26d08a6f6bf52dc261bbb1174e7eeffb8a14377dd6a2ef567d6e1e66e9c4",
+    "text": "\t\t\t\thtml.append(\"<html><body><title>Chi tiết tài khoản Premium</title><center>\");\n"
+  },
+  {
+    "start": 73,
+    "end": 82,
+    "old_sha256": "3818676b916c32cc7da54711187c52e681a1b8310f53825be5ef5184753ae0eb",
+    "text": "\t\t\t\thtml.append(\"<tr><td><center>Tình trạng tài khoản: <font color=\\\"LEVEL\\\">Tiền cao cấp<br></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Điểm XP: <font color=\\\"LEVEL\\\">240 x 180 dpi\" + (RatesConfig.RATE_XP * PremiumSystemConfig.PREMIUM_RATE_XP) + \" <br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Đánh giá SP: <font color=\\\"LEVEL\\\">240 x 180 dpi\" + (RatesConfig.RATE_SP * PremiumSystemConfig.PREMIUM_RATE_SP) + \"  <br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Tỷ lệ rơi: <font color=\\\"LEVEL\\\">240 x 180 dpi\" + (RatesConfig.RATE_DEATH_DROP_CHANCE_MULTIPLIER * PremiumSystemConfig.PREMIUM_RATE_DROP_CHANCE) + \" <br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Số lượng rơi: <font color=\\\"LEVEL\\\">240 x 180 dpi\" + (RatesConfig.RATE_DEATH_DROP_AMOUNT_MULTIPLIER * PremiumSystemConfig.PREMIUM_RATE_DROP_AMOUNT) + \" <br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Spoil Chance: <font color=\\\"LEVEL\\\">240 x 180 dpi\" + (RatesConfig.RATE_SPOIL_DROP_CHANCE_MULTIPLIER * PremiumSystemConfig.PREMIUM_RATE_SPOIL_CHANCE) + \" <br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Spoil Số lượng: <font color=\\\"LEVEL\\\">240 x 180 dpi\" + (RatesConfig.RATE_SPOIL_DROP_AMOUNT_MULTIPLIER * PremiumSystemConfig.PREMIUM_RATE_SPOIL_AMOUNT) + \" <br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Thời hạn: <font color=\\\"00A5FF\\\">\" + format.format(endDate) + \"</font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td>Ngày hiện tại: <font color=\\\"70FFCA\\\">\" + format.format(System.currentTimeMillis()) + \"<br><br></font></td></tr>\");\n"
+  },
+  {
+    "start": 83,
+    "end": 87,
+    "old_sha256": "5b797f3dd2814ccb871a97c07594daa6ceb8ee59994d16b7736caca04584bf54",
+    "text": "\t\t\t\thtml.append(\"<tr><td><font color=\\\"70FFCA\\\">1. Tài khoản Premium không thể chuyển nhượng.<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td><font color=\\\"70FFCA\\\">2. Premium không ảnh hưởng đến các thành viên tổ đội.<br1></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td><font color=\\\"70FFCA\\\">3. Tài khoản Premium ảnh hưởng tất cả các nhân vật trong cùng tài khoản.<br><br><br></font></td></tr>\");\n\t\t\t\thtml.append(\"<tr><td><center>Cảm ơn vì đã hỗ trợ máy chủ của chúng tôi.</td></tr>\");\n"
+  }
+]

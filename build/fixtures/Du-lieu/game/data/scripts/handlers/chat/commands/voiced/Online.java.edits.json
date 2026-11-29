@@ -1,0 +1,14 @@
+[
+  {
+    "start": 45,
+    "end": 46,
+    "old_sha256": "a1fc7fcc94c3188a02bfe47eb7acbd2fe3b4d922a991b45c469f2c0fef1c4419",
+    "text": "\t\t\t\tplayer.sendMessage(\"Có... \" + count + \" Người chơi đã kết nối!\");\n"
+  },
+  {
+    "start": 49,
+    "end": 50,
+    "old_sha256": "b16f8a7b33feb6b5e1c8010d6d9d90f6249d43879705e32b861f948a11c7846b",
+    "text": "\t\t\t\tplayer.sendMessage(\"Có người chơi 1 trên mạng!\");\n"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "start": 194,
+    "end": 195,
+    "old_sha256": "4bbe7d418da1e63dfdf1803f5c8d69315b2851dc7f850e450fd2d1b6e521f243",
+    "text": "\t\t\thtml.replace(\"%\" + str + \"Reset%\", \"[<a action=\\\"bypass -h Script CastleChamberlain \" + str + \" 0\\\">Tắt</a>]\");\n"
+  },
+  {
+    "start": 1206,
+    "end": 1207,
+    "old_sha256": "ba5188f47d842c3b983ef265db7df90b55ecf419dbe8e70a11a1881eba5f95b1",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Hệ thống Manor bị tắt.\");\n"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "start": 1436,
+    "end": 1437,
+    "old_sha256": "650e80026ddf61943040cab4e6e7e21a855af5a6592d7ce6b83d48180ebe9a62",
+    "text": "\t\t\thtmltext = \"<html><body>Không có gì bên ngoài trường lực ma thuật cả. Quay lại sau.<br>(Bạn không thể vào vì Frintezza không nằm trong Lăng mộ Hoàng gia.)</body></html>\";\n"
+  },
+  {
+    "start": 1456,
+    "end": 1457,
+    "old_sha256": "26663369ea5cad8fe59cdc789e710fde9407a1a4cc776ee65120607902f13262",
+    "text": "\t\t\t\t\thtmltext = \"<html><body>Không có phản ứng. Liên lạc phải được bắt đầu bởi người lãnh đạo kênh chỉ huy.</body></html>\";\n"
+  },
+  {
+    "start": 1460,
+    "end": 1461,
+    "old_sha256": "cd6e60f8475790a28629dbc24f82b67d08dabb807c5adcb2b99a68e7261bc26d",
+    "text": "\t\t\t\t\thtmltext = \"<html><body>Kênh chỉ huy của anh cần có ít nhất 4 và tối đa là 5.</body></html>\";\n"
+  },
+  {
+    "start": 1464,
+    "end": 1465,
+    "old_sha256": "0c7543d29ae3759a95ecf396850b497e6a29d6b7752677798e6b18ba6f415b9e",
+    "text": "\t\t\t\t\thtmltext = \"<html><head><body>Vùng lực ảo hiện tại không thể xâm nhập được. Có điều gì đó khác cần thiết.<br>(Frintezza's Magic Force Field Removal Scroll có thể được nhận bằng cách hoàn thành \\\"Jouney to a Settlement\\\" nhiệm vụ.)</body></html>\";\n"
+  },
+  {
+    "start": 1497,
+    "end": 1498,
+    "old_sha256": "42e5636c5a3aef8d68b3fbc905fcfd2cec0ebeb499f64727be8c41afa5571d9c",
+    "text": "\t\t\t\t\t\t\t\tmember.sendMessage(\"Số lượng thử thách đã đầy, nên không thể vào được.\");\n"
+  },
+  {
+    "start": 1522,
+    "end": 1523,
+    "old_sha256": "9404a47fdcb5fc25c0f08fe4d960e4a57e25395654baa955d21ae5d2ed5236c6",
+    "text": "\t\t\thtmltext = \"<html><body>Ai đó đã ở trong Vùng Lực Ma thuật rồi. Thử lại sau.</body></html>\";\n"
+  }
+]

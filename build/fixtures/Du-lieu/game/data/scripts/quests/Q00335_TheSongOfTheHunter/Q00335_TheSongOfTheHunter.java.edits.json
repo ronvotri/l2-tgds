@@ -1,0 +1,8 @@
+[
+  {
+    "start": 378,
+    "end": 379,
+    "old_sha256": "9e1daeb1aa8a880ab0f52c9d23918a829c13b5154c72981c0d989d44c9ca0a23",
+    "text": "\t\tString result = \"<html><head><body>Thành viên Guild Tor:<br>%reply%<br>%reply%<br>%reply%<br>%reply%<br>%reply%<br></body></html>\";\n"
+  }
+]

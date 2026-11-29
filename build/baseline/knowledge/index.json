@@ -1,0 +1,87 @@
+{
+  "00_general.txt": {
+    "asset": "00_general.txt.gz.b64",
+    "sha256": "42c73f3b1ac34c7bfa70ac7541be9dadb9e08057b7b0a9ac8e32238b931b18d0",
+    "bytes": 2383
+  },
+  "10_locations.txt": {
+    "asset": "10_locations.txt.gz.b64",
+    "sha256": "a48c2fa9f37491433d22aa98fd790e060bc9d2364273183562efcb5317ea3897",
+    "bytes": 2623
+  },
+  "20_buffs.txt": {
+    "asset": "20_buffs.txt.gz.b64",
+    "sha256": "3e9fc9d9593a80ca97b315791f636237a4d4528c418907b30829c03600e9748c",
+    "bytes": 1768
+  },
+  "30_roles.txt": {
+    "asset": "30_roles.txt.gz.b64",
+    "sha256": "3f6c40c0f778dde4cd0808fed1f7895c2216e1f8da1774485f985eae50184a2b",
+    "bytes": 2061
+  },
+  "40_party_combat.txt": {
+    "asset": "40_party_combat.txt.gz.b64",
+    "sha256": "63de0ed600631f82c1e956a00c31c41ffc93194b412ad82a4e60a6ccb5ebf975",
+    "bytes": 1354
+  },
+  "50_items.txt": {
+    "asset": "50_items.txt.gz.b64",
+    "sha256": "da550e4ed42d9eee09bf6684b10976308a24d19aacbed7940ddfd64ef0f65314",
+    "bytes": 1887
+  },
+  "60_zones_generated.txt": {
+    "asset": "60_zones_generated.txt.gz.b64",
+    "sha256": "70f44c9ebbfff7fe2080309a541f7d013120edbf32bde5d7ceb9314ee8e3d7c7",
+    "bytes": 14737
+  },
+  "61_mobs_generated.txt": {
+    "asset": "61_mobs_generated.txt.gz.b64",
+    "sha256": "956725c90d521d35ede2819a1c83813efb47909112f7109d53847445b754f126",
+    "bytes": 144693
+  },
+  "70_teleports_generated.txt": {
+    "asset": "70_teleports_generated.txt.gz.b64",
+    "sha256": "4f9c41815303c51127f58f5bf73c0a5e1250ea86702809b1c3641d6c2a2bd058",
+    "bytes": 8367
+  },
+  "80_raidbosses_generated.txt": {
+    "asset": "80_raidbosses_generated.txt.gz.b64",
+    "sha256": "c162b68ad01bd2d9b5105a2f21e32f2d2ae5f2a61c25924b81c5a07f173d3ab0",
+    "bytes": 17666
+  },
+  "90_items_generated.txt": {
+    "asset": "90_items_generated.txt.gz.b64",
+    "sha256": "3ead9190bde8a06154d12a89856ad98c244c6c8a5e80e2f91a0fc0d906e21373",
+    "bytes": 1812
+  },
+  "95_loot_server_vi.txt": {
+    "asset": "95_loot_server_vi.txt.gz.b64",
+    "sha256": "f5cddd83b71ed5854f1bc3d7c5b94f5537c3ff0bfaaee5cca4def5ae14755617",
+    "bytes": 5444221
+  },
+  "96_taming_status_vi.txt": {
+    "asset": "96_taming_status_vi.txt.gz.b64",
+    "sha256": "75601f1f5c23ebf0394a5df20d2c8a9087db6a670fd9cbc9ab3ffccf3f10ffb8",
+    "bytes": 1206
+  },
+  "97_roles_trade_vi.txt": {
+    "asset": "97_roles_trade_vi.txt.gz.b64",
+    "sha256": "ea84dd04c9f2a2d5d0563086e6a71b801e25f94d25dd897c398c60a69e76f2a9",
+    "bytes": 1330
+  },
+  "player_guide_vi.json": {
+    "asset": "player_guide_vi.json.gz.b64",
+    "sha256": "3fb08742b1718dc79075e70b2954a2f3941f24a35e110557634a08e3e8390586",
+    "bytes": 39793
+  },
+  "README.md": {
+    "asset": "README.md.gz.b64",
+    "sha256": "b99414299abff8b4981fb0b7c705d1a0b48a798aaeacd4f72c2532f935e8e6c3",
+    "bytes": 4272
+  },
+  "wiki_index.json": {
+    "asset": "wiki_index.json.gz.b64",
+    "sha256": "bca62edb33025b932a9fc78c75e06e68746af7d99d3a618d790ed0b4cbad8b22",
+    "bytes": 4874733
+  }
+}

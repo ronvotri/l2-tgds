@@ -4,6 +4,10 @@
 >
 > **Cập nhật tài liệu:** 2026-11-28. **Đây không phải source code chính thức của Living Worlds**, cũng không chứa client game, bản quyền tài nguyên, database hay bản sao save.
 
+## Build patch bằng Codex Cloud
+
+Đã có nguồn Việt hóa/mod và quy trình GitHub Actions dựng patch cộng dồn, tự kiểm tra trước khi xuất ZIP. [Hướng dẫn Cloud/build/tải patch](docs/CLOUD-BUILD.md) · [Chạy và tải artifact](https://github.com/ronvotri/l2-tgds/actions/workflows/build-update.yml). Không cần truy cập máy chủ của chủ dự án. Nền build hiện tại 1.0.4.1 / v0.5.3; đây là quy trình dựng lại, không phải bản gameplay mới.
+
 ## Bản chia sẻ hiện tại
 - **1.0**: ZIP đầy đủ bất biến, nền Living Worlds v0.4.5.
 - **1.0.4.1 mới nhất**: sau 1.0.34, patch cộng dồn lên Living Worlds v0.5.3; sửa quest Clan/Coins of Magic, chợ bot, lệnh mới, sửa tên class GM, buff/Dance/Sing mặc định 2 giờ với bảng chỉnh thời lượng và giữ Việt hóa/AI/save.
@@ -13,7 +17,7 @@
 
 ## Nghiên cứu upstream mới — v0.5.0–v0.5.2 (2026-11-28)
 **[UPSTREAM / chưa tích hợp]** Classic protocol 110 (login 12306) song song Interlude, dùng chung account/character; client riêng còn bất ổn. Market sống, offline bot stalls, buy orders (tối đa 5, 48h), raid yếu hơn 25% mặc định, quest/class gear/support mới, KoboldCPP tùy chọn. v0.5.1 sửa Clan trên Classic, v0.5.2 sửa auto shots/DC. Reset Living Population được khuyên nhưng **không bắt buộc**; không tự reset. [Nghiên cứu và QA](docs/RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md) · [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14).
-**Bản Việt hóa hiện hành theo metadata:** 1.0.33 / LW v0.4.10, revision raid-curse-option-20261123. Không đổi số bản phát hành hoặc artifact chỉ vì nhận changelog.
+**Ghi chú lịch sử:** nghiên cứu trên đã được tích hợp đến 1.0.4.1 / v0.5.3; xem mốc hiện tại ở trên. Không đổi số bản phát hành hoặc artifact chỉ vì nhận changelog.
 
 ## Đọc từ đâu?
 

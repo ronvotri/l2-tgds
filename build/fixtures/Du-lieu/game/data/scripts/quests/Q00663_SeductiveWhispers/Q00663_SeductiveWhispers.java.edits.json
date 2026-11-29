@@ -1,0 +1,8 @@
+[
+  {
+    "start": 80,
+    "end": 90,
+    "old_sha256": "8c1e6caafbd686d147e26a16db88d1cb7b515badad415b8fa668819a6bdc4d00",
+    "text": "\t\tCARDS.put(11, \"<font color=\\\"ff453d\\\"> Card Sun: 1 </font>\");\n\t\tCARDS.put(12, \"<font color=\\\"ff453d\\\"> Card Sun: 2 </font>\");\n\t\tCARDS.put(13, \"<font color=\\\"ff453d\\\"> Card Sun: 3 </font>\");\n\t\tCARDS.put(14, \"<font color=\\\"ff453d\\\"> Card Sun: 4 </font>\");\n\t\tCARDS.put(15, \"<font color=\\\"ff453d\\\"> Card Sun: 5 </font>\");\n\t\tCARDS.put(21, \"<font color=\\\"fff802\\\"> Card Moon: 1 </font>\");\n\t\tCARDS.put(22, \"<font color=\\\"fff802\\\"> Card Moon: 2 </font>\");\n\t\tCARDS.put(23, \"<font color=\\\"fff802\\\"> Card Moon: 3 </font>\");\n\t\tCARDS.put(24, \"<font color=\\\"fff802\\\"> Card Moon: 4 </font>\");\n\t\tCARDS.put(25, \"<font color=\\\"fff802\\\"> Card Moon: 5 </font>\");\n"
+  }
+]

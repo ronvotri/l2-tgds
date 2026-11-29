@@ -1,0 +1,1 @@
+Đã có quy trình build patch Việt hóa trên GitHub. Giữ nền 1.0.4.1 / Living Worlds v0.5.3, buff 2 giờ, lệnh bot, wiki, GM và thú cưng. Đây là bản dựng lại để kiểm tra quy trình, không thêm nội dung game mới. Chỉ cần bản 1.0 + patch mới nhất; không cần cài từng patch. Patch giữ save, AI và cấu hình riêng.

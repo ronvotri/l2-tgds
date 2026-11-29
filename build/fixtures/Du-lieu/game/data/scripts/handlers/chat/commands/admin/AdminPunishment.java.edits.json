@@ -1,0 +1,8 @@
+[
+  {
+    "start": 159,
+    "end": 160,
+    "old_sha256": "8b83576e6903d47d90fb97078dc6320bea9530c8239e94596f2ddbcea4c9a879",
+    "text": "\t\t\t\t\t\t\t\t\t\tsb.append(\"<tr><td><font color=\\\"LEVEL\\\">\" + type + \"</font></td><td>\" + expire + \"</td><td><a action=\\\"bypass -h admin_punishment_remove \" + name + \" \" + affect + \" \" + type + \"\\\">Gỡ</a></td></tr>\");\n"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "start": 95,
+    "end": 95,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "\nif /i \"%~1\"==\"--auto\" if exist \"%~dp0..\\runtime\\python\\python.exe\" (\n    \"%~dp0..\\runtime\\python\\python.exe\" \"%~dp0fpc_brain.py\"\n    exit /b !errorlevel!\n)\n"
+  }
+]

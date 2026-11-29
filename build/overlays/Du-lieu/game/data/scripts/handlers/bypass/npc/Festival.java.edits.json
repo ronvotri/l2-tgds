@@ -1,0 +1,86 @@
+[
+  {
+    "start": 86,
+    "end": 87,
+    "old_sha256": "6f8a05acd629abfcf5034c633704dcfd0fb62ba2d83c0c9b12b88aa3bc4e3ccf",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Bạn không thể đăng ký khi lễ hội đang diễn ra.\");\n"
+  },
+  {
+    "start": 162,
+    "end": 163,
+    "old_sha256": "d039ad92701ddf4aafdb51b195fcb26e3edcd1c9cf2fc8db7c74a95e13a417bf",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Bạn không thể đăng ký điểm số trong khi một lễ hội đang diễn ra.\");\n"
+  },
+  {
+    "start": 194,
+    "end": 195,
+    "old_sha256": "8077501f4005ad5c06ff2b1664a1ca2538feccefa022bb31f3b0b19cb95f2ee0",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Anh không có máu nào để hiến tặng.\");\n"
+  },
+  {
+    "start": 243,
+    "end": 244,
+    "old_sha256": "1334630b73bffdd4bb062566627e735d8574cc2395aa3c979e3d91948eec9ae2",
+    "text": "\t\t\t\t\tstrBuffer.append(\"<html><body>Hướng dẫn lễ hội:<br>Đây là điểm số cao nhất của tuần, cho \");\n"
+  },
+  {
+    "start": 257,
+    "end": 258,
+    "old_sha256": "c6b105949560303107ace0bdc9fb42a00ea3e48de80da7655d7ba764f8561735",
+    "text": "\t\t\t\t\tstrBuffer.append(SevenSignsFestival.getFestivalName(npc.getFestivalType()) + \" Lễ hội.<br>\");\n"
+  },
+  {
+    "start": 260,
+    "end": 261,
+    "old_sha256": "4c137fd9bfa243af7bb0dd665b250e65b86e735014d6f84378477b04302aa088",
+    "text": "\t\t\t\t\t\tstrBuffer.append(\"Dawn: \" + calculateDate(dawnData.getString(\"ngày\")) + \". Điểm \" + dawnScore + \"<br>\" + dawnData.getString(\"thành viên\") + \"<br>\");\n"
+  },
+  {
+    "start": 264,
+    "end": 265,
+    "old_sha256": "3d23b551dc1a1e16aa8fc63e2005505b7bd367f5144eaebeb4d522a14b56d2b8",
+    "text": "\t\t\t\t\t\tstrBuffer.append(\"Dawn: Không có ghi chép nào. Điểm số 0<br>\");\n"
+  },
+  {
+    "start": 269,
+    "end": 270,
+    "old_sha256": "d5f0f19ed6c802137ec80ec5c6e27d476f4684a36e052362b9680f27d7f7ccfc",
+    "text": "\t\t\t\t\t\tstrBuffer.append(\"Dusk: \" + calculateDate(duskData.getString(\"ngày\")) + \". Điểm \" + duskScore + \"<br>\" + duskData.getString(\"thành viên\") + \"<br>\");\n"
+  },
+  {
+    "start": 273,
+    "end": 274,
+    "old_sha256": "b15b48a1d5de01367566555ba88348697dccbaafe217b797122e05712dcdf49f",
+    "text": "\t\t\t\t\t\tstrBuffer.append(\"Dusk: Không có ghi chép nào. Điểm số 0<br>\");\n"
+  },
+  {
+    "start": 288,
+    "end": 289,
+    "old_sha256": "1ee5924c353d67469c444995e6b27d9ce706a0c0979059f314bfbf7762b470d0",
+    "text": "\t\t\t\t\t\tstrBuffer.append(\"Điểm số cao nhất liên tiếp: \" + calculateDate(overallData.getString(\"ngày\")) + \". Điểm \" + overallScore + \"<br>Đối tác: \" + cabalStr + \"<br>\" + overallData.getString(\"thành viên\") + \"<br>\");\n"
+  },
+  {
+    "start": 292,
+    "end": 293,
+    "old_sha256": "3351c2041296412e9a1349dc1f7ff1c33e8dbcd2586d6e8555d57f9bde15a0ba",
+    "text": "\t\t\t\t\t\tstrBuffer.append(\"Điểm số cao nhất liên tiếp: Không có kỷ lục. Điểm số 0<br>\");\n"
+  },
+  {
+    "start": 294,
+    "end": 295,
+    "old_sha256": "596b3bd1c7a0f1d813c9d59bfd04bdede50be30b8b9ab99cc5019611102165d5",
+    "text": "\t\t\t\t\tstrBuffer.append(\"<a action=\\\"bypass -h npc_\" + npc.getObjectId() + \"_Chat 0\\\">Lại đi.</a></body></html>\");\n"
+  },
+  {
+    "start": 349,
+    "end": 350,
+    "old_sha256": "f234970a7a9b995f3b97f45d66a4736b0e565dc8d2eb0a7eec7a7788a33feff4",
+    "text": "\t\t\t\t\t\t\tplayer.sendMessage(\"Chỉ có người lãnh đạo tổ đội có thể rời khỏi một lễ hội khi một tổ đội đã có số lượng thành viên tối thiểu.\");\n"
+  },
+  {
+    "start": 358,
+    "end": 359,
+    "old_sha256": "a8e15e5b3d99c68048c0163a53c65f1a6397fe1193c3b4fc6e8488ec64938562",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Tiền thưởng không thể được trả trong thời gian thi đấu.\");\n"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "start": 149,
+    "end": 150,
+    "old_sha256": "00afd1a7c26d30c2cc6693a39705b894c5ac31f87f6fb5b906184c40442e6e3b",
+    "text": "\t\t\tCommunityBoardHandler.separateAndSend(\"<html><body><br><br><center>Lệnh \" + command + \" cần phát triển.</center><br><br></body></html>\", player);\n"
+  },
+  {
+    "start": 168,
+    "end": 169,
+    "old_sha256": "86d7ef1e086e7cf56555e3737d5a06b4894220e1cb807a896077f5bfda011007",
+    "text": "\t\t\t\thtml.append(\"<html><body><br><table><tr><td FIXWIDTH=15>&nbsp;</td><td width=630 height=30 align=left><a action=\\\"bypass _bbshome\\\">Nhà</a>&nbsp;&gt;<a action=\\\"bypass _bbsclan_clanlist\\\">&nbsp;&amp;$809;</a>&nbsp;&gt;<a action=\\\"bypass _bbsclan_clanhome;\");\n"
+  },
+  {
+    "start": 176,
+    "end": 177,
+    "old_sha256": "b0e2b8d45b64b19ac155f4d223a6e00a5a74c9985e4c4f6148fb50abaef97505",
+    "text": "\t\t\t\thtml.append(\";announce\\\">[bang hội Announcement]</a>&nbsp;&nbsp;\");\n"
+  },
+  {
+    "start": 179,
+    "end": 180,
+    "old_sha256": "42b6e05ef64f074ef55cc2280b39ed8b4157025778f28cdff2b1e612d55ed277",
+    "text": "\t\t\t\thtml.append(\";cbb\\\">[bang hội Bulletin Board]</a>&nbsp;&nbsp;\");\n"
+  },
+  {
+    "start": 182,
+    "end": 185,
+    "old_sha256": "37e792cecbe84df63e992fe6e2e60ecc55a2fea8f0028bc43c1363890b5ac270",
+    "text": "\t\t\t\thtml.append(\";cbb\\\">[bang hội Management]</a>&nbsp;&nbsp;\");\n\t\t\t\thtml.append(\"<a action=\\\"bypass _bbsclan;mail\\\">[bang hội Mail]</a>&nbsp;&nbsp;\");\n\t\t\t\thtml.append(\"[bang hội Notice]</a>&nbsp;&nbsp;\");\n"
+  },
+  {
+    "start": 190,
+    "end": 191,
+    "old_sha256": "2308c13a42187b98efec06ea51066ebedebe9b8c46074442a9b3ba7965e544ca",
+    "text": "\t\t\t\t\thtml.append(\"<br><br><center><table width=610 border=0 cellspacing=0 cellpadding=0><tr><td fixwidth=610><font color=\\\"AAAAAA\\\">Chức năng thông báo bang hội cho phép người lãnh đạo bang hội gửi tin nhắn thông qua một cửa sổ pop-up đến các thành viên bang hội khi đăng nhập.</font> </td></tr><tr><td height=20></td></tr>\");\n"
+  },
+  {
+    "start": 194,
+    "end": 195,
+    "old_sha256": "35fdc0e01a9c97a677bc1f2b0759055e7305a5d2629e39d39a2a2046eda8fdb8",
+    "text": "\t\t\t\t\t\thtml.append(\"<tr><td fixwidth=610> bang hội Thông báo:&nbsp;&nbsp;&$227;&nbsp;&nbsp;&nbsp;/&nbsp;&nbsp;&nbsp;<a action=\\\"bypass _bbsclan_clannotice_disable\\\">&$228;</a>\");\n"
+  },
+  {
+    "start": 198,
+    "end": 199,
+    "old_sha256": "1eea12ad653b9f2776d8ec15fca6fb52558117fc322e31ed03a7755fb316811d",
+    "text": "\t\t\t\t\t\thtml.append(\"<tr><td fixwidth=610> bang hội Thông báo:&nbsp;&nbsp;<a action=\\\"bypass _bbsclan_clannotice_enable\\\">&$227;</a>&nbsp;&nbsp;&nbsp;/&nbsp;&nbsp;&nbsp;&$228;\");\n"
+  },
+  {
+    "start": 201,
+    "end": 202,
+    "old_sha256": "6cd0807bd4e10466c30581a4ec18a2fb2b31eff665b2ad0902111af9f5fb6602",
+    "text": "\t\t\t\t\thtml.append(\"</td></tr></table><img src=\\\"L2UI.Squaregray\\\" width=\\\"610\\\" height=\\\"1\\\"><br> <br><table width=610 border=0 cellspacing=2 cellpadding=0><tr><td>Sửa thông báo: </td></tr><tr><td height=5></td></tr><tr><td><MultiEdit var =\\\"Content\\\" width=610 height=100></td></tr></table><br><table width=610 border=0 cellspacing=0 cellpadding=0><tr><td height=5></td></tr><tr><td align=center FIXWIDTH=65><button value=\\\"&amp;$140;\\\" action=\\\"Write Notice Set _ Content Content Content\\\" back=\\\"l2ui_ch3.smallbutton2_down\\\" width=65 height=20 fore=\\\"l2ui_ch3.smallbutton2\\\" ></td><td align=center FIXWIDTH=45></td><td align=center FIXWIDTH=500></td></tr></table></center></body></html>\");\n"
+  },
+  {
+    "start": 206,
+    "end": 207,
+    "old_sha256": "f773ac2878b5199f303cb20f5c0927c7fb3abbc3a650702488135cc750497e9d",
+    "text": "\t\t\t\t\thtml.append(\"<img src=\\\"L2UI.squareblank\\\" width=\\\"1\\\" height=\\\"10\\\"><center><table border=0 cellspacing=0 cellpadding=0><tr><td>Anh không phải là lãnh đạo của bang hội, vì vậy anh không thể thay đổi thông báo bang hội.</td></tr></table>\");\n"
+  },
+  {
+    "start": 210,
+    "end": 211,
+    "old_sha256": "be102ff5bff49b121c4d22573fafdae78b0417479035fa8864f3c60b9773dd15",
+    "text": "\t\t\t\t\t\thtml.append(\"<table border=0 cellspacing=0 cellpadding=0><tr><td>Thông báo bang hội hiện tại:</td></tr><tr><td fixwidth=5></td><td FIXWIDTH=630 align=left>\" + clan.getNotice() + \"</td><td fixqqwidth=5></td></tr></table>\");\n"
+  },
+  {
+    "start": 228,
+    "end": 229,
+    "old_sha256": "21ffc3628082b64acb05304f6ef3cca8ec7e63bbdf107b5082d290fd7b6f847d",
+    "text": "\t\thtml.append(\"<html><body><br><center><table><tr><td FIXWIDTH=15>&nbsp;</td><td width=630 height=30 align=left><a action=\\\"bypass _bbshome\\\">Nhà</a>&nbsp;&gt;&nbsp;&amp;$809;</td></tr></table>\");\n"
+  },
+  {
+    "start": 237,
+    "end": 238,
+    "old_sha256": "7ff7ea8c95ff5b364a2797a801b747bf002c6bdd0cc3cbd04184fd67a85e12f8",
+    "text": "\t\t\thtml.append(\"\\\">[GO TO MY bang hội]</a>&nbsp;&nbsp;\");\n"
+  },
+  {
+    "start": 248,
+    "end": 250,
+    "old_sha256": "9cbc1611e04d9e52fe23d31b2ad536adc52b777df9d0d4a474883c7427c65a64",
+    "text": "\t\thtml.append(\"<tr><td FIXWIDTH=5></td><td FIXWIDTH=200 align=center>Tên bang hội</td><td FIXWIDTH=200 align=center>bang hội LEADER</td>\");\n\t\thtml.append(\"<td FIXWIDTH=100 align=center>bang hội cấp</td><td FIXWIDTH=100 align=center>Đại biểu bang hội</td><td FIXWIDTH=5></td></tr>\");\n"
+  },
+  {
+    "start": 322,
+    "end": 323,
+    "old_sha256": "25fcea2838028206c37996ee39f02c375e8d9a12379bb89ea25f6f5f81643787",
+    "text": "\t\thtml.append(\"</tr></table><table border=0 cellspacing=0 cellpadding=0><tr><td width=610><img src=\\\"sek.cbui141\\\" width=\\\"610\\\" height=\\\"1\\\"></td></tr></table><table border=0><tr><td><combobox width=75 var=keyword list=\\\"Clan Name;Clan Ruler\\\"></td><td><edit var = \\\"Search\\\" width=130 height=11 length=\\\"16\\\"></td>\" + \"<td><button value=\\\"&amp;$420;\\\" action=\\\"Write Search -1 0 Search keyword keyword\\\" back=\\\"l2ui_ch3.smallbutton2_down\\\" width=65 height=20 fore=\\\"l2ui_ch3.smallbutton2\\\"> </td> </tr></table><br><br></center></body></html>\");\n"
+  },
+  {
+    "start": 344,
+    "end": 345,
+    "old_sha256": "f251c1b20d2d24c688e9e6cc7dedc6f0754627a0e465bbe07ec4151c2a177845",
+    "text": "\t\t\t\thtml.append(\"<html><body><br><table><tr><td FIXWIDTH=15>&nbsp;</td><td width=630 height=30 align=left><a action=\\\"bypass _bbshome\\\">Nhà</a> &nbsp;&gt; <a action=\\\"bypass _bbsclan_clanlist\\\">&nbsp;&amp;$809;</a>&nbsp;&gt;\");\n"
+  },
+  {
+    "start": 357,
+    "end": 358,
+    "old_sha256": "c97a847448fa4afb537923ab5136872c186e2a716dd92eabc6b58e6ece87834d",
+    "text": "\t\t\t\t\thtml.append(\";announce\\\">[bang hội Announcement]</a>&nbsp;&nbsp;\");\n"
+  },
+  {
+    "start": 360,
+    "end": 361,
+    "old_sha256": "5ac151190f71847adfc859033413feb04f578680a4d0e02a26b1d1ab7801098d",
+    "text": "\t\t\t\t\thtml.append(\";cbb\\\">[bang hội Bulletin Board]</a>&nbsp;&nbsp;\");\n"
+  },
+  {
+    "start": 363,
+    "end": 365,
+    "old_sha256": "3cece5ce69bab84cc8829bd7162140437fc06a81ab4184d2c65d30e5fb69b1c2",
+    "text": "\t\t\t\t\thtml.append(\";cbb\\\">[bang hội Management]</a>&nbsp;&nbsp;\");\n\t\t\t\t\thtml.append(\"<a action=\\\"bypass _bbsclan;mail\\\">[bang hội Mail]</a>&nbsp;&nbsp;\");\n"
+  },
+  {
+    "start": 367,
+    "end": 368,
+    "old_sha256": "c4b30e37f6a7507fe0650a1218ac1f31f53a2a987d16537f3b0411958e88881b",
+    "text": "\t\t\t\t\thtml.append(\";cnotice\\\">[bang hội Notice]</a>&nbsp;&nbsp;\");\n"
+  },
+  {
+    "start": 380,
+    "end": 381,
+    "old_sha256": "f15916784e085dd0c1edc7dd02a7cc3df7913c48e7591923ad2cccd2772d49d6",
+    "text": "\t\t\t\thtml.append(\"<tr><td fixWIDTH=100 align=left>Tên bang hội</td><td fixWIDTH=195 align=left>\");\n"
+  },
+  {
+    "start": 384,
+    "end": 385,
+    "old_sha256": "d550df99314daaf36a3f9000757f42f56558946cd88d610e86a2fb2ff3b1efa3",
+    "text": "\t\t\t\thtml.append(\"<tr><td fixWIDTH=100 align=left>bang hội cấp</td><td fixWIDTH=195 align=left height=16>\");\n"
+  },
+  {
+    "start": 388,
+    "end": 389,
+    "old_sha256": "98ad64ee760f2b4d69b5dc539c9c9509390a3c85ef462a7f8e041732a0892b57",
+    "text": "\t\t\t\thtml.append(\"<tr><td fixWIDTH=100 align=left>Đại biểu bang hội</td><td fixWIDTH=195 align=left height=16>\");\n"
+  },
+  {
+    "start": 392,
+    "end": 393,
+    "old_sha256": "0d0ce8d91d3ad5c35496abd02034506e171381835709db34f554113b0225703c",
+    "text": "\t\t\t\thtml.append(\"<tr><td fixWIDTH=100 align=left>bang hội LEADER</td><td fixWIDTH=195 align=left height=16>\");\n"
+  },
+  {
+    "start": 396,
+    "end": 397,
+    "old_sha256": "32d69d59f412eb2de6f48feecafa2d45aedd1412a26e81bc657932a5f4adca38",
+    "text": "\t\t\t\thtml.append(\"<tr><td fixWIDTH=100 align=left>Liên minh</td><td fixWIDTH=195 align=left height=16>\");\n"
+  },
+  {
+    "start": 454,
+    "end": 455,
+    "old_sha256": "d32fa38a8f88808220e2cf99eaa135fee1a44f576770cc4cc017bf1ea7e8a10d",
+    "text": "\t\thtml.append(\"<a action=\\\"bypass _bbshome\\\">Nhà</a> &nbsp;&gt; <a action=\\\"bypass _bbsclan_clanlist\\\">&nbsp;&amp;$809;</a>\");\n"
+  },
+  {
+    "start": 457,
+    "end": 458,
+    "old_sha256": "c90a220c38650bc489d3add248617912c4886fa211c400dceb43bdd1d33c4d4c",
+    "text": "\t\t\thtml.append(\"&nbsp;&gt; <a action=\\\"bypass _bbsclan_clanlist\\\"> Tìm kiếm </a>\");\n"
+  },
+  {
+    "start": 461,
+    "end": 462,
+    "old_sha256": "eaeb61a6e43efdfc0ee399b04ce190371bccc06cd18ad46816f86860fe4a1601",
+    "text": "\t\thtml.append(\"\\\">[GO TO MY bang hội]</a>&nbsp;&nbsp;</td><td fixWIDTH=5></td></tr><tr><td height=10></td></tr></table><br><table border=0 cellspacing=0 cellpadding=2 bgcolor=000000 width=625><tr><td FIXWIDTH=5></td><td FIXWIDTH=200 align=center>Tên bang hội</td><td FIXWIDTH=200 align=center>bang hội LEADER</td><td FIXWIDTH=100 align=center>bang hội cấp</td><td FIXWIDTH=100 align=center>Đại biểu bang hội</td><td FIXWIDTH=5></td></tr></table><img src=\\\"L2UI.Squareblank\\\" width=\\\"1\\\" height=\\\"5\\\">\");\n"
+  },
+  {
+    "start": 482,
+    "end": 483,
+    "old_sha256": "9270cf2a93e1fa85f3c01a3dd348b4ec5cd474e857eaaa806fa75c740530cae9",
+    "text": "\t\t\thtml.append(\"<br><br><font>Không \");\n"
+  },
+  {
+    "start": 484,
+    "end": 485,
+    "old_sha256": "427a19136e074da7873fd68fb79bb03be0a9a7641eb1521b00631f47b98f7267",
+    "text": "\t\t\thtml.append(\" Tìm thấy phù hợp với tên: </font>\");\n"
+  },
+  {
+    "start": 489,
+    "end": 490,
+    "old_sha256": "4c5a24ea4ca0e7c542323f31bb72cb17556dfcaea5bfe7ef8a179e177eef2327",
+    "text": "\t\thtml.append(\"<img src=\\\"L2UI.SquareBlank\\\" width=\\\"610\\\" height=\\\"2\\\"><table cellpadding=0 cellspacing=2 border=0><tr><td><combobox width=75 var=keyword list=\\\"Clan Name;Clan Ruler\\\"></td><td><edit var = \\\"Search\\\" width=130 height=11 length=\\\"16\\\"></td><td><button value=\\\"Tìm kiếm\\\" action=\\\"Write Search -1 0 Search keyword keyword\\\" back=\\\"l2ui_ch3.smallbutton2_down\\\" width=65 height=20 fore=\\\"l2ui_ch3.smallbutton2\\\"> </td></tr></table><br><br></center></body></html>\");\n"
+  },
+  {
+    "start": 502,
+    "end": 504,
+    "old_sha256": "bec63b395284615b983937eddc57d0c11c1302fd5c46af752e4d76b4c31fcf3f",
+    "text": "\t\thtml.append(\"<a action=\\\"bypass _bbshome\\\">Nhà</a>&nbsp;&gt;&nbsp;\");\n\t\thtml.append(\"<a action=\\\"bypass _bbsclan_clanlist\\\">&nbsp;&amp;$809;</a>&nbsp;&gt;&nbsp;\");\n"
+  },
+  {
+    "start": 513,
+    "end": 514,
+    "old_sha256": "c6c880d26c9062375b801911de7a14ae049852392bdfc4c9adff26a2d697da63",
+    "text": "\t\thtml.append(\"<td align=right width=60 height=24>Người nhận:</td>\");\n"
+  },
+  {
+    "start": 516,
+    "end": 517,
+    "old_sha256": "a1c2a3245ad9d572bd47ac2ccbcc39097b774c0d925eca000f56f9ec9b01d884",
+    "text": "\t\thtml.append(\" Các thành viên bang hội</td>\");\n"
+  },
+  {
+    "start": 530,
+    "end": 531,
+    "old_sha256": "2909aef168f11a431f9552e1d3c7838303454e25cd87ffadc43ad31d11d82efb",
+    "text": "\t\thtml.append(\"<button value=\\\"&amp;$1078;\\\" action=\\\"Write CMail mail \" + clanId + \" Title Title Content\\\" back=\\\"l2ui_ch3.smallbutton2_down\\\" width=65 height=20 fore=\\\"l2ui_ch3.smallbutton2\\\"></td>\");\n"
+  },
+  {
+    "start": 532,
+    "end": 533,
+    "old_sha256": "5652879c61120fa5ff29937d22b6e4160921a058e826ec2e32198895524d397a",
+    "text": "\t\thtml.append(\"<button value=\\\"&amp;$141;\\\" action=\\\"bypass _bbsclan_clanlist\\\" back=\\\"l2ui_ch3.smallbutton2_down\\\" width=65 height=20 fore=\\\"l2ui_ch3.smallbutton2\\\"></td>\");\n"
+  }
+]

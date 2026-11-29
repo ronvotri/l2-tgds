@@ -1,0 +1,128 @@
+[
+  {
+    "start": 108,
+    "end": 109,
+    "old_sha256": "a46986b358362f3be77b3ae48e13bc7677a512c04614a555565acd614dd5b142",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Danh sách tăng cường của bạn trống, hãy thêm vài tăng cường trước!\");\n"
+  },
+  {
+    "start": 123,
+    "end": 124,
+    "old_sha256": "b27aa5bd669b80368db3380aa3e63378e81ef65b6f0384fb9076f1a5b53df5d9",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Tiêu đề của bạn không thể dài hơn 29 ký tự. Hãy thử lại đi.\");\n"
+  },
+  {
+    "start": 183,
+    "end": 184,
+    "old_sha256": "19c6b193208753ce6a3e8f94a3c3baf1e987bf32c3e9f93ba02682dd07e459cb",
+    "text": "\t\t\t\t\t\t\tplayer.sendMessage(\"Cái giá quá lớn! Giá tối đa là \" + SellBuffsConfig.SELLBUFF_MAX_PRICE);\n"
+  },
+  {
+    "start": 202,
+    "end": 203,
+    "old_sha256": "e9e0e48f1aaa755f8199ef60f9063fc2f5584afa29516de094e2115eb064e91f",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Giá của \" + player.getKnownSkill(holder.getSkillId()).getName() + \" đã được thay đổi thành \" + price + \"!\");\n"
+  },
+  {
+    "start": 236,
+    "end": 237,
+    "old_sha256": "603e9fd487e5f3b8cd2308f72d826fef0942ab96849c58d39812b7790eb1527a",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"kỹ năng \" + player.getKnownSkill(holder.getSkillId()).getName() + \" đã bị gỡ bỏ!\");\n"
+  },
+  {
+    "start": 264,
+    "end": 265,
+    "old_sha256": "a1e658358fad469e7c741ae4644adb897099602d0f2e0bc197000d97adbd91d0",
+    "text": "\t\t\t\t\t\t\tplayer.sendMessage(\"Cái giá quá lớn! Giá tối đa là \" + SellBuffsConfig.SELLBUFF_MIN_PRICE);\n"
+  },
+  {
+    "start": 281,
+    "end": 282,
+    "old_sha256": "5e1a976d5b64f09f3996913aa14b8dd0257e8b7197c70c77bbf4a51e18f892e3",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Giá quá thấp! Giá thấp nhất là \" + SellBuffsConfig.SELLBUFF_MIN_PRICE);\n"
+  },
+  {
+    "start": 286,
+    "end": 287,
+    "old_sha256": "31ccf5f6ab8738aadc8745e07f9ca5271ecafa892fb441405615a8377d721e4d",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Cái giá quá lớn! Giá tối đa là \" + SellBuffsConfig.SELLBUFF_MAX_PRICE);\n"
+  },
+  {
+    "start": 291,
+    "end": 292,
+    "old_sha256": "574fb98e2ceb3c6f6a2459db6fdd16a05dc3f2d566852d3c23cb77db7be60aa9",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Bạn đã đạt số lượng tăng cường tối đa! Tăng cường tối đa là: \" + SellBuffsConfig.SELLBUFF_MAX_BUFFS);\n"
+  },
+  {
+    "start": 297,
+    "end": 298,
+    "old_sha256": "5cf20a3f9014b5f444f132efefa984975bb387d345767c00b2b64569d3a95ce4",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(skillToAdd.getName() + \" đã được thêm vào!\");\n"
+  },
+  {
+    "start": 377,
+    "end": 378,
+    "old_sha256": "d21523efa4df5f3fbb9d7d0205c1a9689f355e808a56c7fceb51a4c3043d5b94",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(seller.getName() + \" không có đủ Mana để \" + skillToBuy.getName() + \"!\");\n"
+  },
+  {
+    "start": 396,
+    "end": 397,
+    "old_sha256": "2f899c7e6657b2ce06afe4c0d2e78439803a2f491821301ed56cf766a37c4d8e",
+    "text": "\t\t\t\t\t\t\t\tseller.sendMessage(player.getName() + \" đã cố mua \" + skillToBuy.getName() + \" Nhưng anh không có đủ. \" + itemName + \"!\");\n"
+  },
+  {
+    "start": 399,
+    "end": 400,
+    "old_sha256": "090cab1ca1c280332ede8e271ae48f8570ea54753d3b52a5688e5e56c2deeee7",
+    "text": "\t\t\t\t\t\t\tplayer.sendMessage(seller.getName() + \" không đủ \" + itemName + \" to cast \" + skillToBuy.getName() + \"!\");\n"
+  },
+  {
+    "start": 428,
+    "end": 429,
+    "old_sha256": "9a02c14e5998d51ee09906245b436671321796fc5ab488c48406d0518083b318",
+    "text": "\t\t\t\t\t\t\t\tplayer.sendMessage(\"Không đủ. \" + item.getName() + \"!\");\n"
+  },
+  {
+    "start": 432,
+    "end": 433,
+    "old_sha256": "230c526d7285f2af3c770c76dbb677c3afa9ecb11a83380a2d76e7c0c3c1dee9",
+    "text": "\t\t\t\t\t\t\t\tplayer.sendMessage(\"Không đủ đồ!\");\n"
+  },
+  {
+    "start": 484,
+    "end": 485,
+    "old_sha256": "d21523efa4df5f3fbb9d7d0205c1a9689f355e808a56c7fceb51a4c3043d5b94",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(seller.getName() + \" không có đủ Mana để \" + skillToBuy.getName() + \"!\");\n"
+  },
+  {
+    "start": 503,
+    "end": 504,
+    "old_sha256": "2f899c7e6657b2ce06afe4c0d2e78439803a2f491821301ed56cf766a37c4d8e",
+    "text": "\t\t\t\t\t\t\t\tseller.sendMessage(player.getName() + \" đã cố mua \" + skillToBuy.getName() + \" Nhưng anh không có đủ. \" + itemName + \"!\");\n"
+  },
+  {
+    "start": 506,
+    "end": 507,
+    "old_sha256": "090cab1ca1c280332ede8e271ae48f8570ea54753d3b52a5688e5e56c2deeee7",
+    "text": "\t\t\t\t\t\t\tplayer.sendMessage(seller.getName() + \" không đủ \" + itemName + \" to cast \" + skillToBuy.getName() + \"!\");\n"
+  },
+  {
+    "start": 519,
+    "end": 520,
+    "old_sha256": "ebe7cacb5aaf7f7f4d6cc25e43c825bd41279649a7dc755a8744dc3518629d93",
+    "text": "\t\t\t\t\t\t\t\tplayer.sendMessage(\"Con vật của bạn phải được triệu hồi và sống để nhận buff.\");\n"
+  },
+  {
+    "start": 542,
+    "end": 543,
+    "old_sha256": "9a02c14e5998d51ee09906245b436671321796fc5ab488c48406d0518083b318",
+    "text": "\t\t\t\t\t\t\t\tplayer.sendMessage(\"Không đủ. \" + item.getName() + \"!\");\n"
+  },
+  {
+    "start": 546,
+    "end": 547,
+    "old_sha256": "230c526d7285f2af3c770c76dbb677c3afa9ecb11a83380a2d76e7c0c3c1dee9",
+    "text": "\t\t\t\t\t\t\t\tplayer.sendMessage(\"Không đủ đồ!\");\n"
+  }
+]

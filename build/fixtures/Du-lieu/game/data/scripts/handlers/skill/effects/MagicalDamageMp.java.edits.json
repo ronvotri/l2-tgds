@@ -1,0 +1,8 @@
+[
+  {
+    "start": 57,
+    "end": 58,
+    "old_sha256": "7d82e956bae6f9dfb8ccac5daf53b7e499c93fcb9f745d188b864f765893e8e8",
+    "text": "\t\t\t\teffected.sendMessage(effected.getName() + \" Chống lại \" + effector.getName() + \"Đó là phép màu.\");\n"
+  }
+]

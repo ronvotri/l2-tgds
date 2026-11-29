@@ -1,0 +1,44 @@
+[
+  {
+    "start": 46,
+    "end": 48,
+    "old_sha256": "39aa26e571986deed06402196c9dd455fd1e089f1c37af5dfa762291f6ca2d23",
+    "text": "\tprivate static final String FRIENDLIST_DELETE_BUTTON = \"<br>\\n<table><tr><td width=10></td><td>Bạn có chắc muốn xoá tất cả bạn bè khỏi danh sách bạn bè không?</td><td width=20></td><td><button value=\\\"Đồng ý\\\" action=\\\"bypass _friend;delall\\\" back=\\\"l2ui_ch3.smallbutton2_down\\\" width=65 height=20 fore=\\\"l2ui_ch3.smallbutton2\\\"></td><td><button value=\\\"Hủy\\\" action=\\\"bypass _friendlist\\\" back=\\\"l2ui_ch3.smallbutton2_down\\\" width=65 height=20 fore=\\\"l2ui_ch3.smallbutton2\\\"></td></tr></table>\";\n\tprivate static final String BLOCKLIST_DELETE_BUTTON = \"<br>\\n<table><tr><td width=10></td><td>Bạn có chắc muốn xóa tất cả người chơi khỏi danh sách bị chặn không?</td><td width=20></td><td><button value=\\\"Đồng ý\\\" action=\\\"bypass _block;delall\\\" back=\\\"l2ui_ch3.smallbutton2_down\\\" width=65 height=20 fore=\\\"l2ui_ch3.smallbutton2\\\"></td><td><button value=\\\"Hủy\\\" action=\\\"bypass _friendblocklist\\\" back=\\\"l2ui_ch3.smallbutton2_down\\\" width=65 height=20 fore=\\\"l2ui_ch3.smallbutton2\\\"></td></tr></table>\";\n"
+  },
+  {
+    "start": 115,
+    "end": 116,
+    "old_sha256": "4f3c1dd69cf730849f41e7747391572e38e84441e2a5ac7eecb0f4c292bb1a95",
+    "text": "\t\t\t\tplayer.sendMessage(\"Bạn đã xóa danh sách bạn bè.\");\n"
+  },
+  {
+    "start": 167,
+    "end": 168,
+    "old_sha256": "c950ec524351722e4bbfe9b4dc8072a1b740ba6f705c9a0ad9badcb699634d24",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Hãy chọn nhân vật.\");\n"
+  },
+  {
+    "start": 247,
+    "end": 248,
+    "old_sha256": "52ee396e9add201eb1d7473e6343391a5246bf324b1595cc2aeeca7362e7297e",
+    "text": "\t\t\tfriendListHtml.append(\"\\\">[Chọn]</a>&nbsp;\");\n"
+  },
+  {
+    "start": 269,
+    "end": 270,
+    "old_sha256": "8861107e4b013fc5dbf627be9a4a52e3f40df8e2c486ac2b4a4c70fa096eb5bb",
+    "text": "\t\t\tfriendListHtml.append(\"\\\">[Bỏ chọn]</a>&nbsp;\");\n"
+  },
+  {
+    "start": 309,
+    "end": 310,
+    "old_sha256": "805f6a293bcb233e5bb8c115007789f2f07e416ed525ec2b7693b9110b8fbb78",
+    "text": "\t\t\tblockListHtml.append(id).append(\"\\\">[Chọn]</a>&nbsp;\");\n"
+  },
+  {
+    "start": 329,
+    "end": 330,
+    "old_sha256": "ed81f46e4af51e0673a3184928810f57c54b37aea8d0fab06352a8a152f3d68c",
+    "text": "\t\t\tblockListHtml.append(id).append(\"\\\">[Bỏ chọn]</a>&nbsp;\");\n"
+  }
+]

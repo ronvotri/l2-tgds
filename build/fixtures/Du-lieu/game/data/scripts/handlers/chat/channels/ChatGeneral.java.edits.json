@@ -1,0 +1,8 @@
+[
+  {
+    "start": 86,
+    "end": 87,
+    "old_sha256": "bedd0ff1c46fb79614836129475b54c18cae20d3d4975125225e65b10feb2714",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Người chơi có thể sử dụng chat chung sau Lv. \" + GeneralConfig.MINIMUM_CHAT_LEVEL + \".\");\n"
+  }
+]

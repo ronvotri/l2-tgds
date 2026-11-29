@@ -1,0 +1,14 @@
+[
+  {
+    "start": 45,
+    "end": 46,
+    "old_sha256": "0a487eccba89ef396afffcf2b9b2999b2ad5c58ee357112cf22718db61841c12",
+    "text": "\t\t\t\tplayer.sendMessage(\"kinh nghiệm gain bị vô hiệu hóa.\");\n"
+  },
+  {
+    "start": 54,
+    "end": 55,
+    "old_sha256": "67859bfcdf04543d245ee1de34e6203642a897f1c6f65fd88dc4815b93a96ba8",
+    "text": "\t\t\t\tplayer.sendMessage(\"Tăng cường kinh nghiệm đã được kích hoạt.\");\n"
+  }
+]

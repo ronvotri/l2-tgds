@@ -1,0 +1,20 @@
+[
+  {
+    "start": 71,
+    "end": 72,
+    "old_sha256": "131ef46566dfe3480374311313832ce48a17f9fc8485ee2f25ce02b9953386fe",
+    "text": "\t\t\t\tplayer.sendMessage(\"Chỉ huy này chỉ có sẵn cho người chơi cao cấp.\");\n"
+  },
+  {
+    "start": 79,
+    "end": 80,
+    "old_sha256": "067deb861614455cd806380efe0dc9a395201fb0534e5676bbfa079b5108dddd",
+    "text": "\t\t\t\tplayer.sendMessage(\"Bạn cần bật tự động chơi trước khi rời đi.\");\n"
+  },
+  {
+    "start": 95,
+    "end": 96,
+    "old_sha256": "4c5021b5a25e55f407ac2cb52ea89e9b45b924656e793db42ede3d317598345d",
+    "text": "\t\t\t\tplayer.sendMessage(\"Không thể sử dụng lệnh này khi đăng ký vào một sự kiện.\");\n"
+  }
+]

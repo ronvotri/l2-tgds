@@ -1,0 +1,8 @@
+[
+  {
+    "start": 44,
+    "end": 45,
+    "old_sha256": "49c71bc760598022d2eb71ee5b4312b9159d6c7fa649384aa062db8d4e3d7de1",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh không phải là một đồng minh.\");\n"
+  }
+]

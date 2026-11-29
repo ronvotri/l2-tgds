@@ -1,0 +1,4 @@
+# Translation recipes include byte hashes. Preserve original UTF-8/BOM/newlines.
+build/** -text
+tools/** text eol=lf
+.github/workflows/** text eol=lf

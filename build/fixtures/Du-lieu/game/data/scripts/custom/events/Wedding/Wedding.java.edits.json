@@ -1,0 +1,20 @@
+[
+  {
+    "start": 134,
+    "end": 135,
+    "old_sha256": "0f95c823ade6c37d998d8809b8d6f05b2382f209e84358d85e101ad930e28e7f",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Chúc mừng cô kết hôn!\");\n"
+  },
+  {
+    "start": 137,
+    "end": 138,
+    "old_sha256": "8ebd2a09208e99d02e7c77c7a77f3cd55221b9778c42429b9c65eb5b63b80e4d",
+    "text": "\t\t\t\t\tpartner.sendMessage(\"Chúc mừng cô kết hôn!\");\n"
+  },
+  {
+    "start": 165,
+    "end": 167,
+    "old_sha256": "57f124f5ddc42321cd5841f08d14b7e19504d7fb92932b18953222273e3d4c60",
+    "text": "\t\t\t\tplayer.sendMessage(\"Anh đã từ chối lời cầu hôn của bạn gái.\");\n\t\t\t\tpartner.sendMessage(\"Cộng sự của anh đã từ chối yêu cầu kết hôn của anh.\");\n"
+  }
+]

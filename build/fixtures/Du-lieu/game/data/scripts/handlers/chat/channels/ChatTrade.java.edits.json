@@ -1,0 +1,20 @@
+[
+  {
+    "start": 59,
+    "end": 60,
+    "old_sha256": "3d0a9811ea8fdcc3ede4ee6bcd537f4cc137e9b46dccb4d7328577b5ce063980",
+    "text": "\t\t\tactiveChar.sendMessage(\"Người chơi có thể sử dụng Trade chat sau Lv. 20.\");\n"
+  },
+  {
+    "start": 96,
+    "end": 97,
+    "old_sha256": "ea8f97172580690f5a4da9833e8f7be6a373901f102691635cf1d9c25d46dad1",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Đừng spam kênh thương mại.\");\n"
+  },
+  {
+    "start": 127,
+    "end": 128,
+    "old_sha256": "2a0d0710022ab20a81fc22dabef98b514abb7ad72ae614ce476195646f2e24f1",
+    "text": "\t\tFakePlayerChatManager.getInstance().overheardTradeChat(activeChar, VietnameseCommands.trade(text));\n"
+  }
+]

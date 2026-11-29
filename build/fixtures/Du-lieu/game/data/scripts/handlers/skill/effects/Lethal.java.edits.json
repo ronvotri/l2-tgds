@@ -1,0 +1,14 @@
+[
+  {
+    "start": 113,
+    "end": 115,
+    "old_sha256": "b40aec611da2003ed8eef902789477223f6d5795527b32c8d91e4370519b4544",
+    "text": "\t\t\t\teffected.sendMessage(\"Nửa giết!\");\n\t\t\t\teffected.sendMessage(\"CP của cậu đã bị tiêu hao bởi vì cậu bị trúng một viên Half-Kill kỹ năng.\");\n"
+  },
+  {
+    "start": 126,
+    "end": 127,
+    "old_sha256": "5fa21b5a5a74e531a889ebe5077c33b45c19bfcfd3b73dc0628a7c0012f173b2",
+    "text": "\t\t\t\teffector.sendMessage(\"Nửa giết!\");\n"
+  }
+]

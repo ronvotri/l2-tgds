@@ -1,0 +1,8 @@
+[
+  {
+    "start": 180,
+    "end": 181,
+    "old_sha256": "fb1b7c33331a6935fbe158bba550145cacfb0ab6836c7f2ddf72a70a73da5ec3",
+    "text": "\t\t\tplayer.sendMessage(\"Anh bị cấm chat mãi mãi.\");\n"
+  }
+]

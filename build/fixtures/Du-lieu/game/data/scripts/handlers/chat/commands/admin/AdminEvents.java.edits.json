@@ -1,0 +1,8 @@
+[
+  {
+    "start": 160,
+    "end": 161,
+    "old_sha256": "2f5afbaba9d79b592c908a1c544e3d32747c8666561b0bb4bf18471318ec9d3a",
+    "text": "\t\t\t\tcList.append(\"<tr><td><font color=\\\"LEVEL\\\">\" + event.getName() + \":</font></td><br><td><button value=\\\"Bắt đầu\\\" action=\\\"bypass -h admin_event_start_menu \" + event.getName() + \"\\\" width=65 height=21 back=\\\"L2UI_ch3.smallbutton2_over\\\" fore=\\\"L2UI_ch3.smallbutton2\\\"></td><td><button value=\\\"Ngừng đi.\\\" action=\\\"bypass -h admin_event_stop_menu \" + event.getName() + \"\\\" width=65 height=21 back=\\\"L2UI_ch3.smallbutton2_over\\\" fore=\\\"L2UI_ch3.smallbutton2\\\"></td></tr>\");\n"
+  }
+]

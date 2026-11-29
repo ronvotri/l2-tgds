@@ -1,0 +1,8 @@
+[
+  {
+    "start": 0,
+    "end": 21,
+    "old_sha256": "cdcab3fb755d10b3047a2bbfc071745d509f98b709b0058226766295a5b95467",
+    "text": "# Loi goi ho tro, giu nguyen nhom tinh cach va bien player/zone.\nwarm | cứu tui với, {player} đang dí ở {zone}!\nwarm | trời ơi {player} đánh lén tui, có ai gần đây không?\nwarm | {player} đánh đau quá, ai qua {zone} cứu tui với :(\nwarm | ai giúp tui với, {player} sắp hạ tui rồi\nwarm | có ai rảnh qua {zone} phụ tui chút không?\nquiet | cần giúp ở {zone}\nquiet | {player} đang đánh tui\nquiet | cần hỗ trợ, {zone}\nquiet | tui sắp thua rồi, ai ở gần không?\nquiet | {player} đang tấn công tui\nblunt | {player} đang úp tui ở {zone}, qua phụ coi!\nblunt | cần người tiếp viện ở {zone}, gấp!\nblunt | qua phụ tui với, {player} bám hoài\nblunt | đồng bang ơi, qua {zone} ngay!\nblunt | ai kéo {player} ra giùm tui cái\npolite | ai giúp tui ở {zone} được không? {player} đang tấn công\npolite | phiền mọi người chút, tui cần hỗ trợ đánh {player}\npolite | ai ở gần {zone} thì qua giúp tui với\npolite | {player} mạnh quá, mọi người giúp tui nhé\npolite | có người qua {zone} tiếp viện thì tốt quá\n"
+  }
+]

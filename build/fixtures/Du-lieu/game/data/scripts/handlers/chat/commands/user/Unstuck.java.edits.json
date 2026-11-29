@@ -1,0 +1,32 @@
+[
+  {
+    "start": 57,
+    "end": 58,
+    "old_sha256": "5454e07243471eed7f06ce576b5220119d6c5f2eaa48c0a95fe6fddb7c488fe0",
+    "text": "\t\t\tplayer.sendMessage(\"Bạn không thể sử dụng chức năng này khi đang bị giam giữ.\");\n"
+  },
+  {
+    "start": 63,
+    "end": 64,
+    "old_sha256": "c6d9694bb491a47325b3b14dd2cc7e1503f021bb301ce9616fc151400763781c",
+    "text": "\t\t\tplayer.sendMessage(\"Bạn không thể sử dụng chức năng này khi đang trung lập.\");\n"
+  },
+  {
+    "start": 91,
+    "end": 92,
+    "old_sha256": "63578a380da99f1f6f9b068015602ae610fc72f25bdbcd52ea1a7083acd97923",
+    "text": "\t\t\tplayer.sendMessage(\"Anh dùng Escape: 1 second.\");\n"
+  },
+  {
+    "start": 106,
+    "end": 107,
+    "old_sha256": "eb1a9aeec65d9b2835c7f419dd353b82cdf2dce99e7c799fa615948950b7b515",
+    "text": "\t\t\t\tplayer.sendMessage(\"Bạn dùng phím Escape: \" + (unstuckTimer / 60000) + \" 5 phút.\");\n"
+  },
+  {
+    "start": 110,
+    "end": 111,
+    "old_sha256": "0b660baa7a40fea92279ca5adfbc9d35008bd03c6601ae4b67efad9b7a35f75d",
+    "text": "\t\t\t\tplayer.sendMessage(\"Bạn dùng phím Escape: \" + (unstuckTimer / 1000) + \" giây.\");\n"
+  }
+]

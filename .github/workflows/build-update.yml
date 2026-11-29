@@ -1,0 +1,86 @@
+name: Build Vietnamese update
+on:
+  push:
+    branches: [main]
+    paths: ['build/**', 'tools/**', '.github/workflows/build-update.yml']
+  pull_request:
+    paths: ['build/**', 'tools/**', '.github/workflows/build-update.yml']
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish tested patch as a new immutable GitHub Release'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: vietnamese-update-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: .build-cache
+          key: l2-public-inputs-${{ hashFiles('build/sources.lock.json') }}
+      - name: Build from pinned official archives and Vietnamese sources
+        run: python -X utf8 tools/build_update.py build
+      - name: Compile scripts and check locale, commands, installer and rollback
+        run: python -X utf8 tools/validate_update.py
+      - name: Fresh isolated native server, loot and two-hour buffs
+        run: python -X utf8 tools/smoke_update.py
+      - name: Prepare downloadable files and build summary
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Path download | Out-Null
+          Copy-Item dist-update/*.zip,dist-update/SHA256.txt,dist-update/*report.json download/
+          Copy-Item build/announcement.txt download/THONG-BAO.txt
+          $report = Get-Content dist-update/build-report.json -Raw | ConvertFrom-Json
+          @"
+          ## Patch $($report.share_version) / $($report.upstream_version)
+          Download **L2-VietHoa-Update** below. Extract the inner patch ZIP into the folder containing CHOI-NGAY.bat, then run CAP-NHAT.
+          SHA256: ``$($report.sha256)``
+          Source rebuild, full script compile, native loot/buffs, installer rollback passed. Client gameplay and long soak are not automated.
+          "@ >> $env:GITHUB_STEP_SUMMARY
+      - name: Upload tested patch
+        uses: actions/upload-artifact@v4
+        with:
+          name: L2-VietHoa-Update
+          path: download/*
+          if-no-files-found: error
+          retention-days: 90
+      - name: Upload failure diagnostics without world or database
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Build-diagnostics
+          path: |
+            dist-update/*report.json
+            dist-update/work/core/core-compare.json
+            dist-update/smoke-logs/*.txt
+          retention-days: 7
+  publish:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: L2-VietHoa-Update
+          path: download
+      - name: Create a new release without replacing an existing patch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          version=$(python -c "import json;print(json.load(open('download/build-report.json'))['share_version'])")
+          tag="vi-${version}-build-${GITHUB_RUN_NUMBER}"
+          gh release create "$tag" download/*.zip download/SHA256.txt --target "$GITHUB_SHA" --title "L2 Việt hóa ${version}" --notes-file download/THONG-BAO.txt

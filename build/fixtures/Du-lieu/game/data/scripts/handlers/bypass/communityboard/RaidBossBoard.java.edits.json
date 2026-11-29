@@ -1,0 +1,110 @@
+[
+  {
+    "start": 83,
+    "end": 84,
+    "old_sha256": "e129442edcfe99d2fd4602df29ffeb845b666a67075e787b878aeaeff18d17d0",
+    "text": "\t\t\tCommunityBoardHandler.getInstance().addNavigationTab(\"Boss raid\", COMMAND[0]);\n"
+  },
+  {
+    "start": 92,
+    "end": 93,
+    "old_sha256": "19018426c0ee5ef4364a2ee8adae4b80291543852dc714e621117ba15b7efb5a",
+    "text": "\t\t\tplayer.sendMessage(\"Trang boss raid đang tắt.\");\n"
+  },
+  {
+    "start": 147,
+    "end": 148,
+    "old_sha256": "1ac153d1e4f6148543422f5bd6657a96539757b0f5f97d2db2eb5a0f5e602c91",
+    "text": "\t\t\treturn \"<font color=\\\"FF6666\\\">Bạn không có quyền hồi sinh boss raid.</font>\";\n"
+  },
+  {
+    "start": 154,
+    "end": 155,
+    "old_sha256": "985b5afe6ddfba4b3085a856850a8e6533aaf3806bf2584611c7ddc6fe029566",
+    "text": "\t\t\treturn \"<font color=\\\"66CC66\\\">\" + name + \" đã hồi sinh.</font>\";\n"
+  },
+  {
+    "start": 156,
+    "end": 157,
+    "old_sha256": "c15cf2d25b011dadfe6c268cf2088d7c685e5f975c14aea07335caf418c91782",
+    "text": "\t\treturn \"<font color=\\\"FF6666\\\">\" + name + \" chưa chết nên không thể hồi sinh.</font>\";\n"
+  },
+  {
+    "start": 164,
+    "end": 165,
+    "old_sha256": "92df5d65042fb9fc8b112ada951acf082fa8f5a6340dcc5235a4238ec74ea710",
+    "text": "\t\t\treturn \"<font color=\\\"FF6666\\\">Chưa có vị trí xuất hiện của boss này.</font>\";\n"
+  },
+  {
+    "start": 175,
+    "end": 176,
+    "old_sha256": "297de9a6fe75970550f15622b912eaef5768ed86a6cd770b3ff735728da9278c",
+    "text": "\t\treturn \"<font color=\\\"LEVEL\\\">\" + (template != null ? template.getName() : String.valueOf(bossId)) + \" đã được đánh dấu trên bản đồ.</font>\";\n"
+  },
+  {
+    "start": 221,
+    "end": 222,
+    "old_sha256": "c4121483d836cbbf31c4b701ab1c1f028e4af8db96af9392bce002ab63e8770a",
+    "text": "\t\t\t\tsb.append(\"<button value=\\\"Hồi sinh\\\" action=\\\"bypass _bbsraid respawn \").append(row.id).append(' ').append(filter).append(' ').append(current).append(\"\\\" width=100 height=22 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\">\");\n"
+  },
+  {
+    "start": 227,
+    "end": 228,
+    "old_sha256": "d889e2837d28c4ceac46d71283db748c3b21e3cdb81216b0f0ca23d5ea46920e",
+    "text": "\t\t\tsb.append(\"<tr><td width=480 align=center>Không có boss phù hợp với bộ lọc.</td></tr>\");\n"
+  },
+  {
+    "start": 234,
+    "end": 235,
+    "old_sha256": "5804b9f91c6813cf2840527fd8db02391b0869cbc0cf7b880f89e68e2712b49d",
+    "text": "\t\t\tfinal String label = f.equals(\"all\") ? \"Tất cả (\" + all.size() + \")\" : f.equals(\"alive\") ? \"Còn sống (\" + alive + \")\" : \"Đã chết (\" + dead + \")\";\n"
+  },
+  {
+    "start": 244,
+    "end": 245,
+    "old_sha256": "b1620c8f7150c2878879ea4a53747e903a4796af85f5232e97a6b906382ff9f0",
+    "text": "\t\tsb.append(\"<td width=80 align=center>Trang \").append(current).append(\" / \").append(pages).append(\"</td>\");\n"
+  },
+  {
+    "start": 281,
+    "end": 282,
+    "old_sha256": "25a93de80d2ecbfb91f688fde0bba32ffcde756f4e37d7b01994945f002dcfce",
+    "text": "\t\t\t\treturn \"<font color=\\\"66CC66\\\">Còn sống</font>\";\n"
+  },
+  {
+    "start": 288,
+    "end": 289,
+    "old_sha256": "9b0937412f5b5479662600deff0ab9e0b98f994d10da0b3b86ab14540568dd9d",
+    "text": "\t\t\t\t\treturn \"<font color=\\\"FF6666\\\">Đã chết</font>\";\n"
+  },
+  {
+    "start": 290,
+    "end": 291,
+    "old_sha256": "22810eb904e83d3f9d98d0539bf42aff87908862d2d991d096f9cca7d01b3239",
+    "text": "\t\t\t\treturn \"<font color=\\\"FF6666\\\">Đã chết</font> <font color=\\\"A0A0A0\\\">(\" + formatTime(left) + \")</font>\";\n"
+  },
+  {
+    "start": 294,
+    "end": 295,
+    "old_sha256": "9e800cc3cc61e074cecef11d78f49c0a548ff59ac6ed994cc0dcdf0091dc3c84",
+    "text": "\t\t\t\treturn \"<font color=\\\"A0A0A0\\\">Chưa xuất hiện</font>\";\n"
+  },
+  {
+    "start": 305,
+    "end": 306,
+    "old_sha256": "6304197b14ed7f4af39558123e580c7774f529f2f6421dd3e277e122b25223ca",
+    "text": "\t\t\treturn (hours / 24) + \" ngày \" + (hours % 24) + \" giờ\";\n"
+  },
+  {
+    "start": 309,
+    "end": 310,
+    "old_sha256": "a06af6b8ab4b0f4e70b1ce9b761ab88be80a753eafed272b5a25f0f8781381ab",
+    "text": "\t\t\treturn hours + \" giờ \" + (minutes % 60) + \" phút\";\n"
+  },
+  {
+    "start": 311,
+    "end": 312,
+    "old_sha256": "b0265a1ca7c4fa08c7e2845d1fe851a72545ded40daa7dc4658c69109715d35e",
+    "text": "\t\treturn minutes + \" phút\";\n"
+  }
+]

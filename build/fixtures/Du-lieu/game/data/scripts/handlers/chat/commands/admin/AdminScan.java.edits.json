@@ -1,0 +1,14 @@
+[
+  {
+    "start": 109,
+    "end": 110,
+    "old_sha256": "21bfffe6a354792804b54ddcfeac45a8ee4e71a0488d996adb3953ce78fdb579",
+    "text": "\t\t\t\tactiveChar.sendMessage(npc.getName() + \" đã bị xóa.\");\n"
+  },
+  {
+    "start": 159,
+    "end": 160,
+    "old_sha256": "4373b5458cc3d295872d5db414a9f11d0fb2299784bc550232c831e23bb6c0db",
+    "text": "\t\t\tsb.append(\"<td width=\\\"54\\\"><a action=\\\"bypass -h admin_deleteNpcByObjectId objectId=\").append(character.getObjectId()).append(\"\\\"><font color=\\\"LEVEL\\\">Xóa</font></a></td>\");\n"
+  }
+]

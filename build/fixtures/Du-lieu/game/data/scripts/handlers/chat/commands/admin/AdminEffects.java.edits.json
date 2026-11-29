@@ -1,0 +1,32 @@
+[
+  {
+    "start": 424,
+    "end": 425,
+    "old_sha256": "61a9ff36a4675ddf7fffbab3f0c2a52b554f7cdffc103bd0073b66b1670adb74",
+    "text": "\t\t\t\t\t\t\t\tactiveChar.sendMessage(player.getName() + \" đã bị ảnh hưởng bởi yêu cầu của anh.\");\n"
+  },
+  {
+    "start": 433,
+    "end": 434,
+    "old_sha256": "267d95cf6029ae7dc4aa583b90608405a53d6beca2845329cd145bab1b96f6bd",
+    "text": "\t\t\t\t\t\t\t\tactiveChar.sendMessage(radius + \" đơn vị bán kính bị ảnh hưởng bởi yêu cầu của anh.\");\n"
+  },
+  {
+    "start": 452,
+    "end": 453,
+    "old_sha256": "9505b2443c66d88d2e12626901361c1edcda47d3674aaac48ff7abad863ed5f6",
+    "text": "\t\t\t\t\t\tactiveChar.sendMessage(obj.getName() + \" đã bị ảnh hưởng bởi yêu cầu của anh.\");\n"
+  },
+  {
+    "start": 506,
+    "end": 507,
+    "old_sha256": "17f1e23c66a156e9d74967d475ec20f980a7599d24dda0e6605c1f87cb425c9f",
+    "text": "\t\t\t\t\t\tactiveChar.sendMessage(obj.getName() + \" ảnh hưởng bởi \" + param1 + \" hiệu ứng hình ảnh bất thường.\");\n"
+  },
+  {
+    "start": 550,
+    "end": 551,
+    "old_sha256": "6683556db5a4edf73dacad486723a18385df6dbc769fc89074b3068f68ab03e9",
+    "text": "\t\t\t\t\tactiveChar.sendMessage(obj.getName() + \" thực hiện MSU \" + skill + \"/\" + level + \" theo yêu cầu của ngài.\");\n"
+  }
+]

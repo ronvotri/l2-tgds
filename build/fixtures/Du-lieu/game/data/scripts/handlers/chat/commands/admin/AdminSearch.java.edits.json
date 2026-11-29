@@ -1,0 +1,8 @@
+[
+  {
+    "start": 100,
+    "end": 101,
+    "old_sha256": "55e07357e9b67070b98efa006921fbfabae54f7bb868e7cb2a2407927cc6f235",
+    "text": "\t\t\thtml.replace(\"%items%\", \"<tr><td>Không tìm thấy mục có từ \" + text + \".</td></tr>\");\n"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 81,
+    "end": 82,
+    "old_sha256": "d859838fc2f515559336bba1c1600bfc5afc4349fe383bf6186316ea01d89708",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Anh bị giam vĩnh viễn.\");\n"
+  },
+  {
+    "start": 232,
+    "end": 233,
+    "old_sha256": "52091c78ee2b12e8ed701372533482747955a16b6e425a5326db11356a1d7e4e",
+    "text": "\t\t\tmsg.setHtml(\"<html><body>Anh đã bị quản lý đưa vào tù.</body></html>\");\n"
+  },
+  {
+    "start": 251,
+    "end": 252,
+    "old_sha256": "be4da3818be4088cf971d5423033b728bc32550888cf1e6ab003ee18abf5859d",
+    "text": "\t\t\t\tplayer.sendMessage(\"Anh đã bị giam mãi mãi.\");\n"
+  },
+  {
+    "start": 273,
+    "end": 274,
+    "old_sha256": "927bd83d48378739a6dc699ce9e694cf72967ce13b2a7cea865dc8e02f6c09cf",
+    "text": "\t\t\tmsg.setHtml(\"<html><body>Bây giờ anh tự do, tôn trọng luật máy chủ!</body></html>\");\n"
+  }
+]

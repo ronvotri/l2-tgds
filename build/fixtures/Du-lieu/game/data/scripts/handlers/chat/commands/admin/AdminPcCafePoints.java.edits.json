@@ -1,0 +1,38 @@
+[
+  {
+    "start": 90,
+    "end": 91,
+    "old_sha256": "b67abfe0e5a51be1740683cf6db22c3093287cef45cfb45bb6f88acaeb74c972",
+    "text": "\t\t\t\t\t\ttarget.sendMessage(\"Người quản trị đã đặt điểm PC Cafe của bạn là \" + value + \"!\");\n"
+  },
+  {
+    "start": 100,
+    "end": 101,
+    "old_sha256": "cc6a0c661252cef7caa6e3ec489c3423c9000db329ada46a6c6e703f32b31ad9",
+    "text": "\t\t\t\t\t\t\tactiveChar.sendMessage(target.getName() + \" đã có số điểm PC tối đa!\");\n"
+  },
+  {
+    "start": 111,
+    "end": 112,
+    "old_sha256": "1274c91df9c09061e477026e5df9446e295bda458c4226555fdfb365eca9d0e8",
+    "text": "\t\t\t\t\t\ttarget.sendMessage(\"Người quản trị đã tăng điểm PC Cafe của bạn lên \" + value + \"!\");\n"
+  },
+  {
+    "start": 121,
+    "end": 122,
+    "old_sha256": "5e52f29c35d3d27464b24b2409d2de71c1af986b79753beeeee0e240228ab517",
+    "text": "\t\t\t\t\t\t\tactiveChar.sendMessage(target.getName() + \" Tôi đã có điểm PC tối thiểu rồi!\");\n"
+  },
+  {
+    "start": 127,
+    "end": 128,
+    "old_sha256": "3eca94aa15c31322f2144aa96c9897de132b7491cfd385dd9e3b455ac01edec5",
+    "text": "\t\t\t\t\t\ttarget.sendMessage(\"Người quản lý đã giảm điểm PC Cafe của bạn xuống \" + value + \"!\");\n"
+  },
+  {
+    "start": 183,
+    "end": 184,
+    "old_sha256": "70eb4c0996aa19316572a9fa2db0abc8242ddf99f096a22a2157ec5fe930c3ce",
+    "text": "\t\t\t\ttemp.sendMessage(\"Người quản trị đã tăng điểm PC Cafe của bạn lên \" + value + \"!\");\n"
+  }
+]

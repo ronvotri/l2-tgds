@@ -1,0 +1,8 @@
+[
+  {
+    "start": 40,
+    "end": 41,
+    "old_sha256": "7d1e36e002cdc2ff3611780afff0842e6144315adde825bcc3910976c19f0a56",
+    "text": "\t\t\tfinal NpcHtmlMessage html = new NpcHtmlMessage(\"<html><body><center><font color=\\\"LEVEL\\\">Thông tin vật thể tĩnh</font></center><br><table border=0><tr><td>Tọa độ X, Y, Z: </td><td>\" + target.getX() + \", \" + target.getY() + \", \" + target.getZ() + \"</td></tr><tr><td>ID đối tượng: </td><td>\" + target.getObjectId() + \"</td></tr><tr><td>Số ID đối tượng tĩnh: </td><td>\" + target.getId() + \"</td></tr><tr><td>Đường kính: </td><td>\" + ((StaticObject) target).getMeshIndex() + \"</td></tr><tr><td><br></td></tr><tr><td>Nhóm: </td><td>\" + target.getClass().getSimpleName() + \"</td></tr></table></body></html>\");\n"
+  }
+]

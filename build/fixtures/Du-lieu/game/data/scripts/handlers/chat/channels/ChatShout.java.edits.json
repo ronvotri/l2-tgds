@@ -1,0 +1,20 @@
+[
+  {
+    "start": 59,
+    "end": 60,
+    "old_sha256": "e347392a8a89f8644b42394e79715da560a10aa6075b20af1ded2529a3af3f65",
+    "text": "\t\t\tactiveChar.sendMessage(\"Người chơi có thể Shout sau Lv. \" + GeneralConfig.MINIMUM_CHAT_LEVEL + \".\");\n"
+  },
+  {
+    "start": 96,
+    "end": 97,
+    "old_sha256": "36c5464c09092c72cc6e3d1dc8631a7c82f903c9d7205d960b0f2139e6fa99c0",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Đừng spam kênh gọi.\");\n"
+  },
+  {
+    "start": 126,
+    "end": 128,
+    "old_sha256": "3a16c92fc9bb718c455d3714500bd9a60f4f3bc135cebf3f47706dbd2dd0d01d",
+    "text": "\t\t// Let fake players overhear and (maybe) react to shout chat (banter / answer LFM calls / Living Worlds queries).\n\t\tfinal String advert = VietnameseCommands.trade(text);\n\t\tif (org.l2jmobius.gameserver.managers.FakePlayerChatParsing.looksLikeTradeAd(advert))\n\t\t{\n\t\t\tFakePlayerChatManager.getInstance().overheardTradeChat(activeChar, advert);\n\t\t}\n\t\telse\n\t\t{\n\t\t\tFakePlayerChatManager.getInstance().overheardShout(activeChar, VietnameseCommands.livingShout(text));\n\t\t}\n"
+  }
+]

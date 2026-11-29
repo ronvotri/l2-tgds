@@ -1,0 +1,14 @@
+[
+  {
+    "start": 44,
+    "end": 45,
+    "old_sha256": "cd44e9a6d185bf9b04ce93c3931be7bd518e7f5bce67fe7e13ce3dd70fc224a0",
+    "text": "\t\t\tactiveChar.sendMessage(\"Chỉ có Heroes mới có thể vào kênh Hero.\");\n"
+  },
+  {
+    "start": 62,
+    "end": 63,
+    "old_sha256": "5d8ded57c90a06fc18aab8bf87a0daf5d9160b5d9dde9e103424525bdda3d3b6",
+    "text": "\t\t\tactiveChar.sendMessage(\"Hành động thất bại. Anh hùng chỉ có thể nói trong kênh toàn cầu một lần mỗi 10 giây.\");\n"
+  }
+]

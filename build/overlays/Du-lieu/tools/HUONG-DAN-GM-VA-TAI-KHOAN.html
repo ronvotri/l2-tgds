@@ -1,0 +1,37 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>L2 — Tài khoản và quyền GM</title><style>body{background:#171714;color:#eee7d5;font:17px/1.65 system-ui;padding:24px}main{max-width:850px;margin:auto}h1{color:#e2bd68;font-size:28px}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}</style><main><h1>Tạo tài khoản · Quyền GM · Thêm đồ</h1><pre>L2 VIỆT HÓA 1.0.32 — TẠO TÀI KHOẢN, BẬT GM VÀ THÊM ĐỒ
+
+1. CÀI PATCH
+Đã có bản đầy đủ 1.0: giải nén patch 1.0.32 cạnh CHOI-NGAY.bat và Du-lieu, chạy CAP-NHAT-1.0.32.bat. Không cần cài từng patch. Giữ tài khoản, nhân vật, thế giới, AI và cấu hình riêng.
+
+2. TẠO TÀI KHOẢN MỚI
+• Chạy CHOI-NGAY.bat, đợi server/game mở xong.
+• Ngay tại màn hình đăng nhập game, nhập một tên tài khoản CHƯA DÙNG và mật khẩu tự chọn, rồi bấm đăng nhập. Mặc định server tự tạo tài khoản trong lần đăng nhập đầu tiên; không có web đăng ký, không cần email.
+• Nên dùng tên không dấu, viết thường. Ghi nhớ tên và mật khẩu để dùng lại. Nhập tên tài khoản đã có thì phải dùng đúng mật khẩu cũ, không phải tạo tài khoản mới.
+• Chọn server → tạo nhân vật → đặt tên, chọn chủng tộc/nghề → vào game. Tạo thêm nhân vật trong cùng tài khoản không cần đăng ký lại.
+• Mỗi người có một server riêng trên máy họ: tài khoản và tiến trình không tự đồng bộ giữa hai máy.
+• Nếu trước đây chủ máy tự tắt đăng ký: kiểm tra Du-lieu\login\config\Server.ini, AutoCreateAccounts = True, rồi lưu/tắt và mở lại server. Patch giữ cấu hình riêng nên không tự bật lại lựa chọn đã tắt.
+
+3. BẬT GM — KHÔNG CẦN SỬA FILE THỦ CÔNG
+Mở QUAN-LY-GM.bat, hoặc BANG-DIEU-KHIEN.bat → Quyền GM / Tạo đồ.
+Bấm “Bật GM cho server này”. Cấu hình cũ được tự sao lưu trong Du-lieu\config-backups\GM-...\General.ini.
+Thoát game, chạy DUNG-VA-LUU.bat, đợi báo đã lưu/tắt xong, rồi mở CHOI-NGAY.bat. Không chỉ thoát nhân vật rồi đăng nhập lại.
+Đăng nhập nhân vật, gõ //admin. Nếu bảng quản trị mở là đã dùng được GM.
+Tùy chọn này cho MỌI nhân vật trong server riêng quyền GM, áp dụng cả nhân vật cũ. Patch chỉ thêm công cụ; không tự bật GM khi cài và không đổi nhân vật đang chơi.
+
+4. THÊM VẬT PHẨM
+Gõ trong ô chat game, dùng HAI dấu gạch chéo:
+//admin                  mở bảng quản trị
+//itemcreate             mở bảng tạo vật phẩm
+//create_item 57 1000000  thêm 1 triệu Adena
+
+Cú pháp: //create_item ID_VAT_PHAM SO_LUONG
+Dùng ID, không dùng tên vật phẩm. Với vũ khí/giáp không xếp chồng, nên tạo số lượng 1. Không thêm dấu chấm/phẩy ngăn hàng nghìn trong lệnh.
+Nút “Lệnh admin” trong giao diện Hành động chỉ là bảng tra cứu lệnh, không tự cấp quyền GM.
+
+5. TẮT VÀ KHẮC PHỤC LỖI
+Mở bảng GM, bấm “Tắt quyền GM chung”, lưu/tắt server và mở lại. Việc này tắt quyền chung; không tự thu hồi quyền đã cấp/lưu riêng cho nhân vật.
+Nếu //admin chưa chạy: kiểm tra đã khởi động lại server, đúng thư mục game đang dùng và đúng hai dấu //. Không mở hai bộ server cùng lúc.
+Nếu thiếu nút GM: patch chưa được giải nén/cài đúng chỗ. Tìm QUAN-LY-GM.bat ngay cạnh CHOI-NGAY.bat.
+GM có thể được đặt ẩn/bất tử khi đăng nhập theo cấu hình server; đây không phải mất nhân vật.
+Không cần xóa save, tạo lại nhân vật hoặc tải lại model AI. Nếu còn lỗi, gửi ảnh thông báo; không gửi mật khẩu hay database.
+</pre></main></html>

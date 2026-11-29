@@ -1,0 +1,272 @@
+[
+  {
+    "start": 98,
+    "end": 99,
+    "old_sha256": "e08d9deb917e114b205fc2ff99a8262f21744a5e4212303c3e6e6c891027caac",
+    "text": "\t\t\tactiveChar.sendMessage(\"Bây giờ anh đã ly dị.\");\n"
+  },
+  {
+    "start": 104,
+    "end": 105,
+    "old_sha256": "3f6a00bbe30a1c2d245b83800bc0eb6fee2e530d1ef9714a80963df08aae92e8",
+    "text": "\t\t\tactiveChar.sendMessage(\"Hai người đã chia tay như một cặp đôi.\");\n"
+  },
+  {
+    "start": 113,
+    "end": 114,
+    "old_sha256": "0b1b5ad032ed4f3b6ed35db213679d0f0481c8db3bc0f7353f5696df7c79924b",
+    "text": "\t\t\t\tpartner.sendMessage(\"Chồng cô đã quyết định ly dị cô.\");\n"
+  },
+  {
+    "start": 117,
+    "end": 118,
+    "old_sha256": "b9e0a262d486c89123df043f1f8c4f2113a5b0dda8645d857d9689756abf4d2a",
+    "text": "\t\t\t\tpartner.sendMessage(\"Đám cưới của cô đã quyết định phá vỡ cuộc đính hôn với cô.\");\n"
+  },
+  {
+    "start": 135,
+    "end": 136,
+    "old_sha256": "bec807b59680b277d9defd3083684e91da22e2b5e7ce4d786c4de0b5a8dbbd62",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh không có mục tiêu nào cả.\");\n"
+  },
+  {
+    "start": 140,
+    "end": 141,
+    "old_sha256": "775b211d9487844cc4e9bc4305153c1acdc6c537b7c94089d4dfc083d236e581",
+    "text": "\t\t\tactiveChar.sendMessage(\"Bạn chỉ có thể yêu cầu một người chơi khác để đối đầu với bạn.\");\n"
+  },
+  {
+    "start": 145,
+    "end": 146,
+    "old_sha256": "f7111de7e2ab4b836b05951c747237db2177a5e9387bd615450bfef6e0052893",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đã đính hôn rồi.\");\n"
+  },
+  {
+    "start": 182,
+    "end": 183,
+    "old_sha256": "2e5078ca5ef6a4c010ede664749e2b67fcb55b7b7671c9d03d6503c4999253ec",
+    "text": "\t\t\tactiveChar.sendMessage(\"Có chuyện gì không ổn với cậu, cậu đang cố đi chơi một mình à?\");\n"
+  },
+  {
+    "start": 188,
+    "end": 189,
+    "old_sha256": "fdf293e2e7f22dfe2be45f9fa9326d138cc16d8545ee82be7844cfabd485d386",
+    "text": "\t\t\tactiveChar.sendMessage(\"Người chơi đã kết hôn rồi.\");\n"
+  },
+  {
+    "start": 194,
+    "end": 195,
+    "old_sha256": "80cfeb4eeb2f12b1ec6350e3082e5c844e1e087e9108620b2d5f5b1d47d2eb34",
+    "text": "\t\t\tactiveChar.sendMessage(\"Người chơi đã được người khác yêu cầu.\");\n"
+  },
+  {
+    "start": 200,
+    "end": 201,
+    "old_sha256": "f4d2c1174d201411459daaffe386d190ae308ecd1de90ffadb2d934b691c28e1",
+    "text": "\t\t\tactiveChar.sendMessage(\"Người chơi đã kết hôn với người khác.\");\n"
+  },
+  {
+    "start": 206,
+    "end": 207,
+    "old_sha256": "a06580a17a462b0484a0fb028531f98526859ff1ae2d81f88f12ce62032e0e58",
+    "text": "\t\t\tactiveChar.sendMessage(\"Hôn nhân đồng tính không được phép trên máy chủ này!\");\n"
+  },
+  {
+    "start": 236,
+    "end": 237,
+    "old_sha256": "05027e380bbebb28a19f85b4c9cdfb73913c7debb53ac229d96ef36156561422",
+    "text": "\t\t\tactiveChar.sendMessage(\"Người chơi mà bạn muốn hỏi không nằm trong danh sách bạn bè của bạn, trước tiên bạn phải nằm trên danh sách người bạn của nhau trước khi chọn tham gia.\");\n"
+  },
+  {
+    "start": 255,
+    "end": 256,
+    "old_sha256": "fc8331ee6ef1f0006e947907477cd83e9866c5f306ddd2a056d1639cbd040a3e",
+    "text": "\t\t\tactiveChar.sendMessage(\"Tính năng truyền tải 'Go to Love' đã bị tắt.\");\n"
+  },
+  {
+    "start": 261,
+    "end": 262,
+    "old_sha256": "12ad29226c45aed39d8732545e323040f5f77f203ec7bc59450f9c680d6924eb",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh không kết hôn.\");\n"
+  },
+  {
+    "start": 267,
+    "end": 268,
+    "old_sha256": "441520b9b0c5510ffe5105c7959f018810b4ee7b27e11a2b3717e3f12de1e8e3",
+    "text": "\t\t\tactiveChar.sendMessage(\"Không tìm thấy hôn thê của anh trong cơ sở dữ liệu - báo cho Gamemaster.\");\n"
+  },
+  {
+    "start": 274,
+    "end": 275,
+    "old_sha256": "a9ab944f23e4e0e573615e1ab4edc428fc3da327b5566605d4bcefc11d93fc7c",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đang ở trong khu vực của Boss.\");\n"
+  },
+  {
+    "start": 280,
+    "end": 281,
+    "old_sha256": "a71d33b7c5c6805431f391269995cb666ca8cc43b5f90a40b9e43ef183b97414",
+    "text": "\t\t\tactiveChar.sendMessage(\"Trong khi anh đang cầm một vũ khí bị nguyền rủa, anh không thể đến với tình yêu của mình!\");\n"
+  },
+  {
+    "start": 286,
+    "end": 287,
+    "old_sha256": "a9ab944f23e4e0e573615e1ab4edc428fc3da327b5566605d4bcefc11d93fc7c",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đang ở trong khu vực của Boss.\");\n"
+  },
+  {
+    "start": 292,
+    "end": 293,
+    "old_sha256": "a366c29042ac499551b5a87ecead3a6a544ffdd816a764f5f55af3b808a63ac2",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đang ở trong tù!\");\n"
+  },
+  {
+    "start": 298,
+    "end": 299,
+    "old_sha256": "0c476116d2e3e952951df5fd7819b3c9d624b4affc427a9e2b592a361b2ac26d",
+    "text": "\t\t\tactiveChar.sendMessage(\"Giờ anh đang ở Olympic.\");\n"
+  },
+  {
+    "start": 304,
+    "end": 305,
+    "old_sha256": "1a5015e55d41a3efcfef1c97e7bf8803a9f3320984bf1f4d11ee63bb315073f1",
+    "text": "\t\t\tactiveChar.sendMessage(\"Bạn đã đăng ký tham gia một sự kiện.\");\n"
+  },
+  {
+    "start": 310,
+    "end": 311,
+    "old_sha256": "b09d2ad05e02926374372f1fad2cc381c0e41b2a4fae2a8fead86cc4db860bd8",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đang đấu với tôi!\");\n"
+  },
+  {
+    "start": 316,
+    "end": 317,
+    "old_sha256": "d816dc1c77e77e86da641684f8f52540c6a4f25d4a42a61073ac42462d6e29dd",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đang ở trong phòng quan sát.\");\n"
+  },
+  {
+    "start": 322,
+    "end": 323,
+    "old_sha256": "3cf385e8aa005314787b7a878b1e0766f701083752191056cfd79e3a595c32de",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đang trong trạng thái công thành, anh không thể đến gặp đồng nghiệp.\");\n"
+  },
+  {
+    "start": 328,
+    "end": 329,
+    "old_sha256": "ba478d21c5f44848901f930fd7bef4d783f3c4df1126acfe3cc34d0bc2a3a47f",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đang ở trong một lễ hội.\");\n"
+  },
+  {
+    "start": 334,
+    "end": 335,
+    "old_sha256": "1138817a9c2b664c1e700c0c7be841f7587c35743ecd7e18eaaa029a5dfc267f",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đang ở trong khoảng trống không gian.\");\n"
+  },
+  {
+    "start": 340,
+    "end": 341,
+    "old_sha256": "b30adcbae842b30bec934acfd42a2b764607c09777b7dba4ae335e81e173f900",
+    "text": "\t\t\tactiveChar.sendMessage(\"Anh đang ở trong khu vực bị chặn.\");\n"
+  },
+  {
+    "start": 348,
+    "end": 349,
+    "old_sha256": "1191574478a92db9ef7c2f35c24c54eb25c7717caa1a75317399abe42d6be03d",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của anh không trực tuyến.\");\n"
+  },
+  {
+    "start": 354,
+    "end": 355,
+    "old_sha256": "4bcdc3426116c5102bc69a6d42a9751d6a263f4ff554e3958a1678cdddb24690",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của anh đang ở thế giới khác!\");\n"
+  },
+  {
+    "start": 360,
+    "end": 361,
+    "old_sha256": "22eb31cad4efc12bb92407bad82f1e97dd6be0c561fc3410bbc77236a9afe2c5",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của anh đang ở trong tù.\");\n"
+  },
+  {
+    "start": 366,
+    "end": 367,
+    "old_sha256": "13edcf9ca58c0615bb5f65e735727d98c71d31f12073ced0d5a2bdff169cf2de",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của cậu đang cầm một vũ khí bị nguyền rủa và cậu không thể đến với tình yêu của mình!\");\n"
+  },
+  {
+    "start": 372,
+    "end": 373,
+    "old_sha256": "34b63f2e8f644bd42cac7d8f901cae795c3e007f800dfbbded22b9ec8f3041e0",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của cậu đang ở trong khu Boss.\");\n"
+  },
+  {
+    "start": 378,
+    "end": 379,
+    "old_sha256": "87d4d87db6bcf1d139785f374aaaf3ab54144844c867a60dbc6f5e1d63b735ac",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của anh đang tham gia Olympic.\");\n"
+  },
+  {
+    "start": 384,
+    "end": 385,
+    "old_sha256": "b9b5777004f68248ad8f05e1db044b87fd0d357e41b2785eb762d80f24c2cd06",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của anh đã đăng ký tham gia một sự kiện.\");\n"
+  },
+  {
+    "start": 390,
+    "end": 391,
+    "old_sha256": "b8ef834af45614a23684a0e023a7086c4959df3aa169fd7e6776d79362617ef1",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của anh đang đấu súng.\");\n"
+  },
+  {
+    "start": 396,
+    "end": 397,
+    "old_sha256": "df68178780037eb51732bd2bb8595fcd330259547f2b11f86296963c8424ffdb",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của anh đang tham gia một lễ hội.\");\n"
+  },
+  {
+    "start": 402,
+    "end": 403,
+    "old_sha256": "fbbeccb3a26dbaed7f3361256af84cc0675bfd8bb939f6cedb4e090657064d48",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của cậu đang ở trong lỗ hổng chiều.\");\n"
+  },
+  {
+    "start": 408,
+    "end": 409,
+    "old_sha256": "5e093cfad494405491ce6755570bc8a7b0583ae556aff9da2ea90ff35d4ae8d6",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của anh đang được theo dõi.\");\n"
+  },
+  {
+    "start": 414,
+    "end": 415,
+    "old_sha256": "3e653f821a6279fd4b1a141f7d3f700aaef844f394aa77dc0fc21db4fe5e05de",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của cậu đang ở trong công thành, cậu không thể đi đến cộng sự của mình.\");\n"
+  },
+  {
+    "start": 428,
+    "end": 429,
+    "old_sha256": "fa1cabf9d1f61add3880428cd2b92a4148ad0e075aac6377a5e0198c1bb3d66b",
+    "text": "\t\t\t\t\tactiveChar.sendMessage(\"Cộng sự của cậu đang ở trong một hầm mộ bảy dấu hiệu và cậu không phải là người chiến thắng Cabal!\");\n"
+  },
+  {
+    "start": 436,
+    "end": 437,
+    "old_sha256": "c697252e17e4d816279dfd77bb95d55c4d69d3b8252a91f2636a24031599ebdb",
+    "text": "\t\t\t\t\tactiveChar.sendMessage(\"Cộng sự của cậu đang ở trong một hầm mộ bảy dấu hiệu và cậu không được đăng ký!\");\n"
+  },
+  {
+    "start": 444,
+    "end": 445,
+    "old_sha256": "e32674fe6102636a01049b85526e347e7ed758d573ccd2f5b0256b4a6f893d42",
+    "text": "\t\t\tactiveChar.sendMessage(\"Cộng sự của anh đang ở trong khu vực bị chặn.\");\n"
+  },
+  {
+    "start": 454,
+    "end": 455,
+    "old_sha256": "f2c6be75694868076ead2c0706e9de114edca029f39f1a519af1155615cf2f62",
+    "text": "\t\tactiveChar.sendMessage(\"Anh sẽ được chuyển đến người bạn đồng hành của anh trong \" + formattedTime + \".\");\n"
+  },
+  {
+    "start": 498,
+    "end": 499,
+    "old_sha256": "de8f650ec8c653a333c6203fcf656ef452a7159600471419680e0ec93ff8c0d2",
+    "text": "\t\t\t\t_player.sendMessage(\"Cộng sự của cậu đang ở công thành, cậu không thể đến chỗ cộng sự.\");\n"
+  }
+]

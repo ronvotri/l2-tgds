@@ -1,0 +1,8 @@
+[
+  {
+    "start": 71,
+    "end": 72,
+    "old_sha256": "24e9be6ceff844e6efc695938fec1d3775d73f38c460b9ef748deca9be5f76c5",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Sử dụng: //superhaste <Hiệu ứng cấp (0-4)> <Thời gian trong giây>\");\n"
+  }
+]

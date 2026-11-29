@@ -1,0 +1,80 @@
+[
+  {
+    "start": 196,
+    "end": 197,
+    "old_sha256": "66aef65cb675d39c6cc97fca635c2b9268e37012eb29b25b8bf3ceb7e3221f0b",
+    "text": "\t\t\t\t\thtml.append(\"<html><table width=\\\"100%\\\"><tr><td width=45><button value=\\\"Trọng tài\\\" action=\\\"bypass admin_admin\\\" width=45 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td><td width=180><center><font color=\\\"LEVEL\\\">Sự kiện cho \" + instance + \"</font></td><td width=45><button value=\\\"Quay lại\\\" action=\\\"bypass -h admin_current_player\\\" width=45 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr></table><br><table width=\\\"100%\\\"><tr><td width=200>NPCName</td><td width=70>Hành động</td></tr>\");\n"
+  },
+  {
+    "start": 209,
+    "end": 210,
+    "old_sha256": "568ed8cf6ef5f0bbfc37249cabf165f81ff90f9602d65f5a4e8fc77fd9dae825",
+    "text": "\t\t\t\t\t\t\t\t\thtml.append(\"<tr><td>\" + npc.getName() + \"</td><td><a action=\\\"bypass -h admin_move_to \" + npc.getX() + \" \" + npc.getY() + \" \" + npc.getZ() + \"\\\">Đi</a></td></tr>\");\n"
+  },
+  {
+    "start": 219,
+    "end": 220,
+    "old_sha256": "a1e731374800ddab0e9ffdf798de2a6f34974e621da0341d7d5fbdda684c2778",
+    "text": "\t\t\t\t\t\thtml.append(\"<tr><td>Bỏ qua:</td><td>\" + skiped + \"</td></tr></table></body></html>\");\n"
+  },
+  {
+    "start": 633,
+    "end": 634,
+    "old_sha256": "f6c1db6a33b7528d71a7fe80ef3d8d0c591e1c001cf76e3c9a36c5f12c7e12a6",
+    "text": "\t\t\t\t\tactiveChar.sendMessage(\"Không tìm thấy NPC.\");\n"
+  },
+  {
+    "start": 676,
+    "end": 677,
+    "old_sha256": "4c8557faed944999d80e8639292e316d32f3e15d54ef1302b874650f24e73139",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Vòng tròn sinh sản được tạo ra: \" + count + template.getName());\n"
+  },
+  {
+    "start": 772,
+    "end": 773,
+    "old_sha256": "f7f655213c1a817b70eb074fc35bee30f074f0421f97f249b6ab615184801baa",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Sự xuất hiện hiện tại không được lưu.\");\n"
+  },
+  {
+    "start": 776,
+    "end": 777,
+    "old_sha256": "e7c71ca1b65ec2b5393a2b117ca6a1f46273a0942e719623f5e1e8c5381c312b",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Không có mục tiêu truyền tải đã xác định.\");\n"
+  },
+  {
+    "start": 945,
+    "end": 946,
+    "old_sha256": "1fb957897549c4606df96a4c34573398ef4764336e2febfa2a2d2feba2621bee",
+    "text": "\t\ttb.append(\"<html><title>Quái vật sinh ra:</title><body><p> cấp : \" + level + \"<br>Tổng số NPC: \" + mobsCount + \"<br>\");\n"
+  },
+  {
+    "start": 956,
+    "end": 957,
+    "old_sha256": "9c731c30e8f86bbb6678d8902a2b179da63d4712e20dcc8ab95234c9bf02f40b",
+    "text": "\t\t\ttb.append(\"<br><center><button value=\\\"Quay lại\\\" action=\\\"bypass -h admin_show_spawns\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></center></body></html>\");\n"
+  },
+  {
+    "start": 960,
+    "end": 961,
+    "old_sha256": "a3cc5850792f935df7c48d44d2d4d9fd454e9484d9ee6f75a2372e0d800c48a4",
+    "text": "\t\t\ttb.append(\"<br><center><button value=\\\"Tiếp\\\" action=\\\"bypass -h admin_spawn_index \" + level + \" \" + i + \"\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"><button value=\\\"Quay lại\\\" action=\\\"bypass -h admin_show_spawns\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></center></body></html>\");\n"
+  },
+  {
+    "start": 971,
+    "end": 972,
+    "old_sha256": "381195e1ed2b8b7d901f7b8d360a166d9d8ae8383756d52836029d6ac12cfea6",
+    "text": "\t\ttb.append(\"<html><title>Quái vật sinh ra:</title><body><p> Có... \" + mobsCount + \" Npcs tên bắt đầu bằng \" + starting + \":<br>\");\n"
+  },
+  {
+    "start": 982,
+    "end": 983,
+    "old_sha256": "936c988778aa1e20deb69841c7497aaca465282b6f300bb3f3def0c04cbf67b4",
+    "text": "\t\t\ttb.append(\"<br><center><button value=\\\"Quay lại\\\" action=\\\"bypass -h admin_show_npcs\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></center></body></html>\");\n"
+  },
+  {
+    "start": 986,
+    "end": 987,
+    "old_sha256": "c5b01b7485c27b169bcd2e9c352ff4c1361c624ae33cf04bee5554d6f882a34d",
+    "text": "\t\t\ttb.append(\"<br><center><button value=\\\"Tiếp\\\" action=\\\"bypass -h admin_npc_index \" + starting + \" \" + i + \"\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"><button value=\\\"Quay lại\\\" action=\\\"bypass -h admin_show_npcs\\\" width=40 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></center></body></html>\");\n"
+  }
+]

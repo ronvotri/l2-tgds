@@ -1,0 +1,26 @@
+[
+  {
+    "start": 188,
+    "end": 189,
+    "old_sha256": "ba2d0db857946b177dbbd4943aae31a8ecd8b4e91883256bf654e03f3c3ff76d",
+    "text": "\t\t\tsb.append(\"<button value=\\\"Đi\\\" action=\\\"bypass -h admin_gofence \");\n"
+  },
+  {
+    "start": 192,
+    "end": 193,
+    "old_sha256": "53a30f03e6486937d977fb42c1c042fb585f66baff3248dfad9b699b44d5cf10",
+    "text": "\t\t\tsb.append(\"<button value=\\\"Ẩn\\\" action=\\\"bypass -h admin_setfencestate \");\n"
+  },
+  {
+    "start": 197,
+    "end": 198,
+    "old_sha256": "fd51744f5d7263bd56e029cfe69f752fa0449673c620a30057e6abdad8525145",
+    "text": "\t\t\tsb.append(\"<button value=\\\"Tắt\\\" action=\\\"bypass -h admin_setfencestate \");\n"
+  },
+  {
+    "start": 202,
+    "end": 203,
+    "old_sha256": "cbdf16139f0a4c78a06472d418acd9c3c6140ba9756e5072180bc992a49fbc1f",
+    "text": "\t\t\tsb.append(\"<button value=\\\"Bật\\\" action=\\\"bypass -h admin_setfencestate \");\n"
+  }
+]

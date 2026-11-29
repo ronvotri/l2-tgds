@@ -1,0 +1,106 @@
+"""Offline regression gates on an isolated, source-built world. Never uses installed L2."""
+from pathlib import Path
+import argparse,json,zipfile,os,sys,importlib.util,tempfile,contextlib,io,hashlib,re,ast,xml.etree.ElementTree as ET
+import build_update as b
+
+def installer_tests(out):
+ package=next(out.glob('Patch-*'));spec=importlib.util.spec_from_file_location('installer',package/'install.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+ manifest=b.load(package/'manifest.json')
+ class Closed:
+  def __enter__(self):return self
+  def __exit__(self,*args):pass
+  def settimeout(self,*args):pass
+  def connect_ex(self,*args):return 1
+ m.socket.socket=Closed;m.subprocess.run=lambda *a,**k:None
+ def fixture(root,version):
+  data=root/'Du-lieu'
+  for n in manifest['files']:b.write(root/n,(package/'payload'/n).read_bytes())
+  b.write(root/'CHOI-NGAY.bat','@echo off\n')
+  b.js(data/'portable.json',{'share_version':version})
+  b.js(data/'Viethoa/active-patch.json',{'server_version':'v0.5.3','files':{'libs/GameServer.jar':manifest['files']['Du-lieu/libs/GameServer.jar']}})
+  if version!='1.0':b.js(data/'share-release.json',{'release':version})
+  b.write(data/'mariadb/data/save.keep',b'NEVER RESET')
+  b.write(data/'brain/player-address/player.json',b'{"address":"ba"}')
+  b.write(data/'brain/.env',b'PRIVATE-KEEP')
+  for name,key,value in [('Du-lieu/game/config/Custom/FakePlayers.ini','MyCustomOption','keep'),('Du-lieu/game/modules/living-population/config/module.ini','RealPartyMaxSize','5')]:
+   f=root/name;s=f.read_text(encoding='utf-8-sig');s=re.sub(r'(?m)^'+key+r'\s*=.*$','',s);b.write(f,s+'\n'+key+' = '+value+'\n')
+  return data
+ def verify(data):
+  assert (data/'mariadb/data/save.keep').read_bytes()==b'NEVER RESET'
+  assert (data/'brain/.env').read_bytes()==b'PRIVATE-KEEP'
+  assert json.loads((data/'brain/player-address/player.json').read_text())['address']=='ba'
+  assert 'MyCustomOption = keep' in (data/'game/config/Custom/FakePlayers.ini').read_text(encoding='utf-8')
+  assert 'RealPartyMaxSize = 5' in (data/'game/modules/living-population/config/module.ini').read_text(encoding='utf-8')
+  active=b.load(data/'Viethoa/active-patch.json')
+  assert all(b.sha((data/n).read_bytes())==h for n,h in active['files'].items())
+ versions=list(manifest['ini_bases'])
+ try:
+  with tempfile.TemporaryDirectory(prefix='L2 CI installer ') as tmp,contextlib.redirect_stdout(io.StringIO()):
+   for version in versions:
+    root=Path(tmp)/('thử '+version);data=fixture(root,version);m.apply(root,True);m.apply(root);m.apply(root);verify(data)
+   b.js(data/'share-release.json',{'release':'9.0'})
+   try:m.apply(root,True);raise RuntimeError('Downgrade accepted')
+   except AssertionError:pass
+   root=Path(tmp)/'drift';data=fixture(root,'1.0');b.write(data/'libs/GameServer.jar',b'bad')
+   try:m.apply(root,True);raise RuntimeError('Drift accepted')
+   except AssertionError:pass
+   root=Path(tmp)/'rollback';data=fixture(root,'1.0');before={p:p.read_bytes() for p in root.rglob('*') if p.is_file()};replace=m.os.replace;count=[0]
+   def fail(src,dst):
+    count[0]+=1
+    if count[0]==7:raise OSError('CI injected failure')
+    return replace(src,dst)
+   m.os.replace=fail
+   try:
+    try:m.apply(root);raise RuntimeError('Failure not injected')
+    except OSError:pass
+   finally:m.os.replace=replace
+   assert all(p.read_bytes()==v for p,v in before.items())
+ finally:
+  # Restore shared module globals before running Java or other subprocesses.
+  socket.socket=REAL_SOCKET;subprocess.run=REAL_RUN
+ return {'passed':True,'synthetic_upgrade_markers':versions,'repeat':True,'config_save_credentials_gender_preserved':True,'drift_downgrade_rejected':True,'rollback':True,'genuine_full_1_0_archive_not_available_in_ci':True}
+
+def brain_tests(runtime):
+ sys.path.insert(0,str(runtime/'brain'))
+ import guide_support as guide,wiki_support as wiki
+ questions={'buffduration':'tang thoi gian dance sing the nao?','warlock':'tim Warlock trong GM sao?','alt':'tao bot lv1 sao?','petcall':'bat pet roi goi ra sao?','loot':'bot nhat do ve tui sao?','curse':'Raid Curse la gi?','raid':'to chuc raid boss the nao?','mana':'Prophet co Empower khong?','team':'lenh !tim pt dung the nao?','admin':'lam sao bat GM?','account':'tao tai khoan the nao?','save':'lam sao luu va tat server?'}
+ guide.address_vi.address=lambda _:'bà'
+ for topic,q in questions.items():
+  row=guide.lookup(q);assert row and row['id']==topic,(q,topic,row)
+  for mode in ['WHISPER','PARTY','SAY','SHOUT']:
+   reply=guide.answer(q,'CloudTestBot',mode,{'X-Human':'true','X-Player':'CloudTest'})
+   assert reply and len(reply)<=300 and 'ông/bà' not in reply and '[[' not in reply,(q,reply)
+ for q in ['buff mana','tan cong','!tim pt lv 40','hom nay tui buon qua']:assert guide.lookup(q) is None,q
+ assert wiki.question('spoil Varnish o dau?') and wiki.answer('Prophet co Empower khong?')
+ assert not wiki.question('hom nay co tin tuc Viet Nam gi?') and not wiki.question('buff mana')
+
+import socket,subprocess
+REAL_SOCKET=socket.socket;REAL_RUN=subprocess.run
+def validate(out):
+ out=Path(out).resolve();work=out/'work';runtime=work/'runtime';home=b.java_home(runtime);cp=str(runtime/'libs/GameServer.jar')+os.pathsep+str(runtime/'libs/*')
+ classes=work/'qa-classes';classes.mkdir(exist_ok=True)
+ # Reflect only modified classes. The full script compiler checks the native core API.
+ refs=b.load(b.DATA/'core-reference.json')['entries']
+ b.write(work/'core-classes.txt','\n'.join(n[:-6].replace('/','.') for n in refs if n.endswith('.class') and '/custom/' in n))
+ b.java('javac',home,'-encoding','UTF-8','-cp',cp,'-d',classes,b.DATA/'java/CheckMerge.java',runtime/'game/data/scripts/handlers/chat/channels/VietnameseCommands.java',b.DATA/'java/TestHtml.java')
+ b.java('java',home,'-Xmx3g','-cp',str(classes)+os.pathsep+cp,'CheckMerge',work,cwd=runtime/'game')
+ b.java('java',home,'-cp',str(classes)+os.pathsep+cp,'TestHtml',runtime/'game','after',cwd=runtime/'game')
+ # XML and quest navigation: translating labels must not translate bypass/actions.
+ xml=0
+ for f in runtime.rglob('*.xml'):
+  if any(x in f.parts for x in ('jre','mariadb')):continue
+  ET.parse(f);xml+=1
+ actions=0
+ for f in (runtime/'game/data/lang/vi').rglob('*'):
+  if not f.is_file() or f.suffix not in ('.htm','.html'):continue
+  relative=f.relative_to(runtime/'game/data/lang/vi');original=runtime/'game'/relative
+  if 'Q00336_CoinsOfMagic' not in f.parts or not original.exists():continue
+  get=lambda p:re.findall(r'action\s*=\s*[\"\']([^\"\']*)',p.read_text(encoding='utf-8-sig'),re.I)
+  assert get(f)==get(original),str(relative);actions+=1
+ assert actions>=15,actions
+ for f in (runtime/'brain').glob('*.py'):ast.parse(f.read_text(encoding='utf-8-sig'),filename=f.name)
+ brain_tests(runtime)
+ result={'passed':True,'full_script_compile':True,'html_cold_fallback':True,'xml_files':xml,'quest_action_pages':actions,'python_syntax':True,'model_free_handbook_wiki_personality':True,'installer':installer_tests(out),'not_run':['client gameplay','Classic client','AI model inference','long economy soak','native loot/buff runtime (separate smoke job)']}
+ b.js(out/'qa-report.json',result);print(json.dumps(result,indent=2))
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--out',default='dist-update');a=p.parse_args();validate(a.out)

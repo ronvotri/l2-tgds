@@ -1,0 +1,32 @@
+[
+  {
+    "start": 114,
+    "end": 115,
+    "old_sha256": "e44ff6c2d334c7f9ff6fc05a1235a576ef87017b5a3bc4cc385815eaa784190a",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(\"Bạn đã loại bỏ \" + ItemData.getInstance().getTemplate(transmogId).getName() + \" Transmog.\");\n"
+  },
+  {
+    "start": 122,
+    "end": 123,
+    "old_sha256": "568c7323e5f4665b9000e3366b0c17914f9ac3f41bb826820dc5c2753a930ea2",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Không có đồ vật nào được trang bị trong khe này.\");\n"
+  },
+  {
+    "start": 161,
+    "end": 162,
+    "old_sha256": "94701214e6327f415ca122c33865b4f6df50fa5b9ae73d25a0892256b92b2635",
+    "text": "\t\t\t\t\t\t\tplayer.sendMessage(\"Bạn đã đặt mục biến đổi của mình lên \" + itemTemplate.getName() + \".\");\n"
+  },
+  {
+    "start": 170,
+    "end": 171,
+    "old_sha256": "568c7323e5f4665b9000e3366b0c17914f9ac3f41bb826820dc5c2753a930ea2",
+    "text": "\t\t\t\t\tplayer.sendMessage(\"Không có đồ vật nào được trang bị trong khe này.\");\n"
+  },
+  {
+    "start": 218,
+    "end": 221,
+    "old_sha256": "c770d2b26e716a95ee25a07dfe210e31030cc9e6d25610e32290278e7393163d",
+    "text": "\t\t\tcontent = content.replace(\"%previous%\", \"<a action=\\\"bypass Script Transmog \" + slot + \"!\" + Math.max(1, (page - 1)) + \"\\\">Trước</a>\");\n\t\t\tcontent = content.replace(\"%next%\", \"<a action=\\\"bypass Script Transmog \" + slot + \"!\" + Math.min(pages, (page + 1)) + \"\\\">Tiếp</a>\");\n\t\t\tcontent = content.replace(\"%remove%\", \"<a action=\\\"bypass Script Transmog rem!\" + slot + \"!\" + page + \"\\\">Bỏ Transmog</a>\");\n"
+  }
+]

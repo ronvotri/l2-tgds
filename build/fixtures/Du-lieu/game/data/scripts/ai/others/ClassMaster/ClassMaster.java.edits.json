@@ -1,0 +1,44 @@
+[
+  {
+    "start": 375,
+    "end": 376,
+    "old_sha256": "26d45afe2b1885fb93833b7ae7daa12c8329807683292ca55d27c4243158f599",
+    "text": "\t\t\t\t\t\t\t\t\tplayer.sendMessage(\"Bạn không có đủ vật phẩm.\");\n"
+  },
+  {
+    "start": 755,
+    "end": 756,
+    "old_sha256": "99e347eb8250c5633cae11ed0e4b915b5bc60f39f79db40cc97acf44bd12b1f7",
+    "text": "\t\t\t\t\t\t\tplayer.sendMessage(\"Bạn không có đủ vật phẩm.\");\n"
+  },
+  {
+    "start": 933,
+    "end": 934,
+    "old_sha256": "030771191c8044d534489af24501ca656d894f616842541e3cfc7b2f73523fc9",
+    "text": "\t\t\tsb.append(\"<tr><td>Yêu cầu:<br1></td></tr>\");\n"
+  },
+  {
+    "start": 936,
+    "end": 937,
+    "old_sha256": "22686db6c49d97f3ba6b3652b3bccfd49af67beae035ee247bfa70f783f55946",
+    "text": "\t\t\t\tsb.append(\"<tr><td><font color=\\\"LEVEL\\\">Miễn phí</font></td></tr>\");\n"
+  },
+  {
+    "start": 947,
+    "end": 948,
+    "old_sha256": "74df1fb3a3c689bf42b63d04a7b0bc582451211efb744bbbd916855ec1acfa55",
+    "text": "\t\t\tsb.append(\"<tr><td>Giải thưởng:<br1></td></tr>\");\n"
+  },
+  {
+    "start": 957,
+    "end": 958,
+    "old_sha256": "c362ecab544fe20b4e49c30c4e53eef00bca02253d94ac73e901ca8f2cff0c85",
+    "text": "\t\t\t\t\tsb.append(\"<tr><td><font color=\\\"LEVEL\\\">Tình trạng quý tộc.</font></td></tr>\");\n"
+  },
+  {
+    "start": 962,
+    "end": 963,
+    "old_sha256": "554cf87af3ddd7b04ae44d0b8aaab4cd98c0bc85eb20cb3147341cc46f235c61",
+    "text": "\t\t\t\t\tsb.append(\"<tr><td><font color=\\\"LEVEL\\\">Tình trạng anh hùng.</font></td></tr>\");\n"
+  }
+]

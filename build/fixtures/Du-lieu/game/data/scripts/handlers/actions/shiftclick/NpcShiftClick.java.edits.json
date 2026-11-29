@@ -1,0 +1,20 @@
+[
+  {
+    "start": 151,
+    "end": 152,
+    "old_sha256": "ede0fb45ebbdb1fd441c9749b9e0c6393cbeec776d86d14c70df6e8f61d610af",
+    "text": "\t\t\t\thtml.replace(\"%ai_intention%\", \"<tr><td><table width=270 border=0 bgcolor=000000><tr><td width=100><font color=FFAA00>Mục đích:</font></td><td align=right width=170>\" + target.asNpc().getAI().getIntention().name() + \"</td></tr></table></td></tr>\");\n"
+  },
+  {
+    "start": 154,
+    "end": 156,
+    "old_sha256": "f8ca7dfded256bcb475d4ee08c92e590fe5a76d14b4767946fb04fbe463928c2",
+    "text": "\t\t\t\thtml.replace(\"%ai_clan%\", \"<tr><td><table width=270 border=0><tr><td width=100><font color=FFAA00>bang hội & Diện tích:</font></td><td align=right width=170>\" + clansString + \" \" + target.asNpc().getTemplate().getClanHelpRange() + \"</td></tr></table></td></tr>\");\n\t\t\t\thtml.replace(\"%ai_enemy_clan%\", \"<tr><td><table width=270 border=0 bgcolor=000000><tr><td width=100><font color=FFAA00>Phóng & khoảng:</font></td><td align=right width=170>\" + ignoreClanNpcIdsString + \" \" + target.asNpc().getTemplate().getAggroRange() + \"</td></tr></table></td></tr>\");\n"
+  },
+  {
+    "start": 169,
+    "end": 170,
+    "old_sha256": "0bc13161c158cc7fc56c6548384f8548e9d0c1344d8d249b99fc5f43b71bc553",
+    "text": "\t\t\t\thtml.replace(\"%route%\", \"<tr><td><table width=270 border=0><tr><td width=100><font color=LEVEL>Đường dẫn:</font></td><td align=right width=170>\" + routeName + \"</td></tr></table></td></tr>\");\n"
+  }
+]

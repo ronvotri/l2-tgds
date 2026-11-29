@@ -1,0 +1,32 @@
+[
+  {
+    "start": 47,
+    "end": 48,
+    "old_sha256": "d936fd9ff7d9d70d5fc27d282fbdccfb769662463118ed9c7cb6e2f134ef449b",
+    "text": "\t\t\t\t\tactiveChar.sendMessage(\"Chỉ có cửa thành mới được mở.\");\n"
+  },
+  {
+    "start": 67,
+    "end": 68,
+    "old_sha256": "b8f6e4cfae25e02a80d4a433d8a82762861b6d033461cac223c69a89b955b34c",
+    "text": "\t\t\t\t\tactiveChar.sendMessage(\"bang hội của anh không sở hữu thành.\");\n"
+  },
+  {
+    "start": 88,
+    "end": 89,
+    "old_sha256": "01c6812786f8478426ad05ae31407d42828639afdd502f534cbc4883e2f07e19",
+    "text": "\t\t\t\t\tactiveChar.sendMessage(\"Chỉ có cửa thành mới có thể đóng.\");\n"
+  },
+  {
+    "start": 108,
+    "end": 109,
+    "old_sha256": "b8f6e4cfae25e02a80d4a433d8a82762861b6d033461cac223c69a89b955b34c",
+    "text": "\t\t\t\t\tactiveChar.sendMessage(\"bang hội của anh không sở hữu thành.\");\n"
+  },
+  {
+    "start": 120,
+    "end": 121,
+    "old_sha256": "ae5f53aefd53e3bf2a1977b5c37dad14813bbb41ee6a40d739b4518f19e8302d",
+    "text": "\t\t\t\t\tactiveChar.sendMessage(\"Cổng đang đóng lại.\");\n"
+  }
+]

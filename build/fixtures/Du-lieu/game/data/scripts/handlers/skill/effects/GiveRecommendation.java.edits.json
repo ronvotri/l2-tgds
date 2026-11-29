@@ -1,0 +1,8 @@
+[
+  {
+    "start": 66,
+    "end": 67,
+    "old_sha256": "7b9d723c4f885878622ec88b703828356057916e7f80cfcbea32500a49511ed3",
+    "text": "\t\t\t\ttarget.sendMessage(\"Anh đã có được \" + recommendationsGiven + \" Recommendation(s).\");\n"
+  }
+]

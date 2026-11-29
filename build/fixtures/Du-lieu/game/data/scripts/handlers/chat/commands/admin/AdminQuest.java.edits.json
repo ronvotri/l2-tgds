@@ -1,0 +1,38 @@
+[
+  {
+    "start": 246,
+    "end": 247,
+    "old_sha256": "f6ec9dd5236175bf7329a91261cd338855423f51d85bd6c39b6d232603a53d02",
+    "text": "\t\t\t\t\ttimers += \"<tr><td colspan=\\\"4\\\"><table width=270 border=0 bgcolor=000000><tr><td width=270><font color=\\\"LEVEL\\\">\" + timer.toString() + \":</font> <font color=00FF00>Chạy: \" + timer.isActive() + \" Lặp lại: \" + timer.isRepeating() + \" Người chơi: \" + timer.getPlayer() + \" NPC: \" + timer.getNpc() + \"</font></td></tr></table></td></tr>\";\n"
+  },
+  {
+    "start": 256,
+    "end": 261,
+    "old_sha256": "c85a058ab63ca24fadba75a629cf52a75a2456cfcc99a7f8cd2e51eaeba71f8f",
+    "text": "\t\t\tsb.append(\"<tr><td colspan=\\\"4\\\"><table width=270 border=0 bgcolor=000000><tr><td width=270><font color=\\\"LEVEL\\\">Đơn vị nhận dạng:</font> <font color=00FF00>\" + quest.getId() + \"</font></td></tr></table></td></tr>\");\n\t\t\tsb.append(\"<tr><td colspan=\\\"4\\\"><table width=270 border=0 bgcolor=000000><tr><td width=270><font color=\\\"LEVEL\\\">Tên:</font> <font color=00FF00>\" + quest.getName() + \"</font></td></tr></table></td></tr>\");\n\t\t\tsb.append(\"<tr><td colspan=\\\"4\\\"><table width=270 border=0 bgcolor=000000><tr><td width=270><font color=\\\"LEVEL\\\">Mô tả:</font> <font color=00FF00>\" + quest.getPath() + \"</font></td></tr></table></td></tr>\");\n\t\t\tsb.append(\"<tr><td colspan=\\\"4\\\"><table width=270 border=0 bgcolor=000000><tr><td width=270><font color=\\\"LEVEL\\\">Đường dẫn:</font> <font color=00FF00>\" + quest.getClass().getName().substring(0, quest.getClass().getName().lastIndexOf('.')).replaceAll(\"\\\\.\", \"/\") + \"</font></td></tr></table></td></tr>\");\n\t\t\tsb.append(\"<tr><td colspan=\\\"4\\\"><table width=270 border=0 bgcolor=000000><tr><td width=270><font color=\\\"LEVEL\\\">Sự kiện:</font> <font color=00FF00>\" + events + \"</font></td></tr></table></td></tr>\");\n"
+  },
+  {
+    "start": 263,
+    "end": 264,
+    "old_sha256": "cefa8aecb850baf03a3dbad5a744d449cdede9004e617c2d31efaf2c7f784d6d",
+    "text": "\t\t\t\tsb.append(\"<tr><td colspan=\\\"4\\\"><table width=270 border=0 bgcolor=000000><tr><td width=270><font color=\\\"LEVEL\\\">NPC:</font> <font color=00FF00>\" + npcs + \"</font></td></tr></table></td></tr>\");\n"
+  },
+  {
+    "start": 268,
+    "end": 269,
+    "old_sha256": "35b0ebfb5ee2e25b5c246dc853b6c26e32a8f4abe8ce37a7c75ad55decd308b4",
+    "text": "\t\t\t\tsb.append(\"<tr><td colspan=\\\"4\\\"><table width=270 border=0 bgcolor=000000><tr><td width=270><font color=\\\"LEVEL\\\">Mục:</font> <font color=00FF00>\" + items + \"</font></td></tr></table></td></tr>\");\n"
+  },
+  {
+    "start": 273,
+    "end": 274,
+    "old_sha256": "b73b61831b7e34963b434c795f6e52a8248a76ed0c8d637e15b4102ee20a61e1",
+    "text": "\t\t\t\tsb.append(\"<tr><td colspan=\\\"4\\\"><table width=270 border=0 bgcolor=000000><tr><td width=270><font color=\\\"LEVEL\\\">Thời gian:</font> <font color=00FF00></font></td></tr></table></td></tr>\");\n"
+  },
+  {
+    "start": 280,
+    "end": 281,
+    "old_sha256": "6bc8a4f2de4afec9826cd4c496dcf57c89886bad0428c56c22eb3f7b8d0a0ba1",
+    "text": "\t\t\tmsg.replace(\"%questName%\", \"<table><tr><td width=\\\"50\\\" align=\\\"left\\\"><a action=\\\"bypass -h admin_quest_reload \" + quest.getName() + \"\\\">Load lại</a></td> <td width=\\\"150\\\"  align=\\\"center\\\"><a action=\\\"bypass -h admin_quest_info \" + quest.getName() + \"\\\">\" + quest.getName() + \"</a></td> <td width=\\\"50\\\" align=\\\"right\\\"><a action=\\\"bypass -h admin_script_unload \" + quest.getName() + \"\\\">Tải xuống</a></td></tr></table>\");\n"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "start": 158,
+    "end": 159,
+    "old_sha256": "2abd8ffc0a714572de1cfc0bc402ac141ce40b9064486c3c2c5116a01dad2f62",
+    "text": "\t\tfinal StringBuilder replyMSG = new StringBuilder(\"<html><body><table width=270><tr><td width=45><button value=\\\"Trọng tài\\\" action=\\\"bypass admin_admin\\\" width=45 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td><td width=180><center>Người chơi: \" + target.getName() + \"</center></td><td width=45><button value=\\\"Quay lại\\\" action=\\\"bypass admin_admin6\\\" width=45 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr></table>\");\n"
+  },
+  {
+    "start": 161,
+    "end": 168,
+    "old_sha256": "762a83c8beaa5992075beb5391f84a7978a70e3ddc69d1f15ce505dd11f523cf",
+    "text": "\t\treplyMSG.append(\"nhiệm vụ Trình đơn cho <font color=\\\"LEVEL\\\">\" + target.getName() + \"</font> (ID:\" + ID + \")<br><center>\");\n\t\treplyMSG.append(\"<table width=250><tr><td><button value=\\\"ĐƯỢC THIẾT BỊ\\\" action=\\\"bypass -h admin_charquestmenu \" + target.getName() + \" 0\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td></tr>\");\n\t\treplyMSG.append(\"<tr><td><button value=\\\"Bắt đầu\\\" action=\\\"bypass -h admin_charquestmenu \" + target.getName() + \" 1\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td></tr>\");\n\t\treplyMSG.append(\"<tr><td><button value=\\\"ĐĂNG KÝ\\\" action=\\\"bypass -h admin_charquestmenu \" + target.getName() + \" 2\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td></tr>\");\n\t\treplyMSG.append(\"<tr><td><br><button value=\\\"Tất cả\\\" action=\\\"bypass -h admin_charquestmenu \" + target.getName() + \" 3\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td></tr>\");\n\t\treplyMSG.append(\"<tr><td><br><br>Sửa chữa thủ công theo số nhiệm vụ:<br></td></tr>\");\n\t\treplyMSG.append(\"<tr><td><edit var=\\\"qn\\\" width=65 height=12><br><button value=\\\"Chỉnh sửa\\\" action=\\\"bypass -h admin_charquestmenu \" + target.getName() + \" $qn custom\\\" width=65 height=21 back=\\\"L2UI_ch3.smallbutton2_over\\\" fore=\\\"L2UI_ch3.smallbutton2\\\"></td></tr>\");\n"
+  },
+  {
+    "start": 187,
+    "end": 188,
+    "old_sha256": "be4f83461477607177815f1474b60b6652e4efda75f610baa82c53a83ea60ea6",
+    "text": "\t\t\t\t\treplyMSG.append(\"<table width=250><tr><td>Toàn bộ nhiệm vụ Danh sách cho <font color=\\\"LEVEL\\\">\" + target.getName() + \"</font> (ID:\" + ID + \")</td></tr>\");\n"
+  },
+  {
+    "start": 205,
+    "end": 207,
+    "old_sha256": "359a3d10d14c6e0ae2025f9d32f458cce61feacc8642a0159ad3d233787a02ca",
+    "text": "\t\t\t\t\treplyMSG.append(\"Nhân vật: <font color=\\\"LEVEL\\\">\" + target.getName() + \"</font><br>nhiệm vụ: <font color=\\\"LEVEL\\\">\" + val[1] + \"</font><br>Tình trạng: <font color=\\\"LEVEL\\\">\" + state + \"</font><br><br>\");\n\t\t\t\t\treplyMSG.append(\"<center><table width=250><tr><td width=70>Có.</td><td width=40>Giá trị</td><td>Giá trị mới</td><td>&nbsp;</td></tr>\");\n"
+  },
+  {
+    "start": 220,
+    "end": 221,
+    "old_sha256": "1a45db5307b2217787b81b341e7c35244d6d56776ca0c9cac46d619e06e1b763",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"<tr><td>\" + var_name + \"</td><td>\" + rs.getString(2) + \"</td><td><edit var=\\\"var\" + var_name + \"\\\" width=80 height=15></td><td><button value=\\\"Set\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + val[1] + \" \" + var_name + \" $var\" + var_name + \"\\\" width=30 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td><td><button value=\\\"Phần\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + val[1] + \" \" + var_name + \" delete\\\" width=30 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr>\");\n"
+  },
+  {
+    "start": 225,
+    "end": 229,
+    "old_sha256": "253db2c6c96e3a4c1eea4d4989a4f71c7d2c458a8053e054271906032daf9f8d",
+    "text": "\t\t\t\t\treplyMSG.append(\"</table><br><br><table width=250><tr><td>Lặp lại nhiệm vụ:</td><td>Không thể lặp lại nhiệm vụ:</td></tr>\");\n\t\t\t\t\treplyMSG.append(\"<tr><td><button value=\\\"nhiệm vụ hoàn tất\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + val[1] + \" state COMPLETED 1\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td>\");\n\t\t\t\t\treplyMSG.append(\"<td><button value=\\\"nhiệm vụ hoàn tất\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + val[1] + \" state COMPLETED 0\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td></tr>\");\n\t\t\t\t\treplyMSG.append(\"</table><br><br><font color=\\\"ff0000\\\">Xoá nhiệm vụ từ DB:</font><br><button value=\\\"nhiệm vụ Xoá\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + val[1] + \" state DELETE\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\">\");\n"
+  },
+  {
+    "start": 234,
+    "end": 235,
+    "old_sha256": "dea8662ac33bc93dc8aa9ea5d619c8f920c876c3b0e3c13a21c9e9d3e1fd778b",
+    "text": "\t\t\t\t\treplyMSG.append(\"Nhân vật: <font color=\\\"LEVEL\\\">\" + target.getName() + \"</font><br>nhiệm vụ với trạng thái: <font color=\\\"LEVEL\\\">\" + val[1] + \"</font><br>\");\n"
+  },
+  {
+    "start": 285,
+    "end": 287,
+    "old_sha256": "71a4e683ea86af54736a6afc4ff3a91dcc235f495a69601b82eb277703f56744",
+    "text": "\t\t\t\t\t\t\treplyMSG.append(\"Nhân vật: <font color=\\\"LEVEL\\\">\" + target.getName() + \"</font><br>nhiệm vụ: <font color=\\\"LEVEL\\\">\" + qname + \"</font><br>Tình trạng: <font color=\\\"LEVEL\\\">\" + state + \"</font><br><br>\");\n\t\t\t\t\t\t\treplyMSG.append(\"<center><table width=250><tr><td width=70>Có.</td><td width=40>Giá trị</td><td>Giá trị mới</td><td>&nbsp;</td></tr>\");\n"
+  },
+  {
+    "start": 300,
+    "end": 301,
+    "old_sha256": "bb6081b84286233770d2d0271a2447d6c3560a0f8842046bebf8cb19ab82e09e",
+    "text": "\t\t\t\t\t\t\t\treplyMSG.append(\"<tr><td>\" + var_name + \"</td><td>\" + rs.getString(2) + \"</td><td><edit var=\\\"var\" + var_name + \"\\\" width=80 height=15></td><td><button value=\\\"Set\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + qname + \" \" + var_name + \" $var\" + var_name + \"\\\" width=30 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td><td><button value=\\\"Phần\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + qname + \" \" + var_name + \" delete\\\" width=30 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr>\");\n"
+  },
+  {
+    "start": 302,
+    "end": 306,
+    "old_sha256": "7f32419f4b5a2a22310639c88055dfdff2db8fbd4ae13bd09ed156041f859292",
+    "text": "\t\t\t\t\t\t\treplyMSG.append(\"</table><br><br><table width=250><tr><td>Lặp lại nhiệm vụ:</td><td>Không thể lặp lại nhiệm vụ:</td></tr>\");\n\t\t\t\t\t\t\treplyMSG.append(\"<tr><td><button value=\\\"nhiệm vụ hoàn tất\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + qname + \" state COMPLETED 1\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td>\");\n\t\t\t\t\t\t\treplyMSG.append(\"<td><button value=\\\"nhiệm vụ hoàn tất\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + qname + \" state COMPLETED 0\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td></tr>\");\n\t\t\t\t\t\t\treplyMSG.append(\"</table><br><br><font color=\\\"ff0000\\\">Xoá nhiệm vụ từ DB:</font><br><button value=\\\"nhiệm vụ Xoá\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + qname + \" state DELETE\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\">\");\n"
+  },
+  {
+    "start": 310,
+    "end": 315,
+    "old_sha256": "4b67c3144146280ba650948c9321e23d1f9b3a7b25689d2529f6d00bbaa9f516",
+    "text": "\t\t\t\t\t\t\treplyMSG.append(\"Nhân vật: <font color=\\\"LEVEL\\\">\" + target.getName() + \"</font><br>nhiệm vụ: <font color=\\\"LEVEL\\\">\" + qname + \"</font><br>Tình trạng: <font color=\\\"LEVEL\\\">\" + state + \"</font><br><br>\");\n\t\t\t\t\t\t\treplyMSG.append(\"<center>Bắt đầu nhiệm vụ này cho người chơi:<br>\");\n\t\t\t\t\t\t\treplyMSG.append(\"<button value=\\\"Tạo nhiệm vụ\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + qnumber + \" state CREATE\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"><br><br>\");\n\t\t\t\t\t\t\treplyMSG.append(\"<font color=\\\"ee0000\\\">Chỉ dành cho Unrepeateble nhiệm vụ:</font><br>\");\n\t\t\t\t\t\t\treplyMSG.append(\"<button value=\\\"Tạo &amp; hoàn thành\\\" action=\\\"bypass -h admin_setcharquest \" + target.getName() + \" \" + qnumber + \" state CC\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"><br><br>\");\n"
+  },
+  {
+    "start": 320,
+    "end": 321,
+    "old_sha256": "00286c4d78d4245b5d8c67f7445dd1e5fcdd59ad6990faf220cfceef2d52f25a",
+    "text": "\t\t\t\t\t\treplyMSG.append(\"<center><font color=\\\"ee0000\\\">nhiệm vụ với số </font><font color=\\\"LEVEL\\\">\" + qnumber + \"</font><font color=\\\"ee0000\\\"> không tồn tại!</font></center></body></html>\");\n"
+  },
+  {
+    "start": 331,
+    "end": 332,
+    "old_sha256": "86e0cd7a02fe37d002b5dae42f158f543fbc702d7eaba28368706aa46d0cad20",
+    "text": "\t\t\tactor.sendMessage(\"Có lỗi rồi.\");\n"
+  }
+]

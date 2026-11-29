@@ -1,0 +1,23 @@
+{
+  "Buy orders are not open on this server.": "Server chưa bật đơn thu mua.",
+  "Post a buy order from inside a town: the goods are brought there.": "Đứng trong thành để đặt mua; hàng sẽ được giao tại thành đó.",
+  "Give a count (1 to 1000000) and a price for one.": "Nhập số lượng (1–1000000) và giá mỗi món.",
+  "The order could not be posted.": "Chưa đặt được đơn mua.",
+  "That order is gone already.": "Đơn này không còn tồn tại.",
+  "Collect in the town the goods were brought to.": "Đến đúng thành đã giao hàng để nhận.",
+  "Your bag is too full or heavy to take what waits for you.": "Túi quá đầy hoặc quá nặng để nhận hàng.",
+  "Collected what fits. More waits for you here.": "Đã nhận phần túi còn chứa được; vẫn còn hàng chờ tại đây.",
+  "No tradeable item is called \"\u0001\". Use the exact name as the game shows it, or the item id.": "Không có vật phẩm giao dịch tên \"\u0001\". Nhập đúng tên tiếng Anh hoặc ID vật phẩm.",
+  "An NPC shop sells \u0001: buy it there.": "Cửa hàng NPC có bán \u0001; hãy mua tại đó.",
+  "You have \u0001 open orders already. Cancel one first.": "Đang có \u0001 đơn mua; hãy hủy bớt trước.",
+  "That order is too big: it would hold more than \u0001 adena.": "Đơn quá lớn: sẽ giữ hơn \u0001 Adena.",
+  "You need \u0001 adena on you for that order.": "Cần mang theo \u0001 Adena để đặt đơn này.",
+  "Posted in \u0001: \u0001 \u0001 at \u0001 each, \u0001 adena held. Hunters bring it here; collect it on this tab.": "Đã đặt tại \u0001: \u0001 \u0001, giá \u0001/món, giữ \u0001 Adena. Bot giao về đây; nhận tại tab này.",
+  "Order cancelled: \u0001 adena came back.": "Đã hủy đơn và hoàn \u0001 Adena.",
+  "Nothing is waiting for you in \u0001.": "Chưa có hàng chờ nhận tại \u0001.",
+  "Collected everything waiting for you in \u0001.": "Đã nhận hết hàng tại \u0001.",
+  "k, all on the boss": "Được, cả đội tập trung đánh boss.",
+  "k, boss first when we pull": "Được, vào trận sẽ ưu tiên boss.",
+  "k, \u0001 back on in fights": "Được, bật lại \u0001 trong giao chiến.",
+  "k, no \u0001 in fights unless you ask": "Được, không dùng \u0001 trong trận trừ khi được yêu cầu."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "start": 47,
+    "end": 48,
+    "old_sha256": "fcfbd257d33aa358d998a7b80b81011d141d79d399c633464cc510f53f9494d1",
+    "text": "\t\thtmlContent.append(\"<html><body><center><table width=270 border=0 bgcolor=111111><tr><td width=170>Hình phạt</td><td width=100 align=center>Ngày hết hạn</td></tr></table><table width=270 border=0><tr>\");\n"
+  },
+  {
+    "start": 50,
+    "end": 51,
+    "old_sha256": "01eb0e07a3bd04b9269a49ac23380c29340c7d37aeca23c55ff666c80a5f5ee5",
+    "text": "\t\t\thtmlContent.append(\"<td width=170>Không thể tham gia bang hội.</td><td width=100 align=center>\");\n"
+  },
+  {
+    "start": 58,
+    "end": 59,
+    "old_sha256": "3fd36b993c1c8123ff881193ccd6206d19cfcb907fbb3fd309de0424e0c793da",
+    "text": "\t\t\thtmlContent.append(\"<td width=170>Không thể tạo bang hội.</td><td width=100 align=center>\");\n"
+  },
+  {
+    "start": 67,
+    "end": 68,
+    "old_sha256": "8d2c289f177e89054f1d0c1983ef347c209367ff42fd3786f7d3520c68b57a5d",
+    "text": "\t\t\thtmlContent.append(\"<td width=170>Không thể mời thành viên bang hội.</td><td width=100 align=center>\");\n"
+  },
+  {
+    "start": 75,
+    "end": 76,
+    "old_sha256": "24b29ef8011b16d1abe24b944750a1b7803123a7975bc62997d6f60a002fef9b",
+    "text": "\t\t\thtmlContent.append(\"<td width=170>Không có hình phạt nào được áp dụng.</td><td width=100 align=center></td>\");\n"
+  }
+]

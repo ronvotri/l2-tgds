@@ -1,0 +1,56 @@
+[
+  {
+    "start": 125,
+    "end": 126,
+    "old_sha256": "1ad04223f93933b65e2a066f86266993783d82755cbbead435c7925962b0531d",
+    "text": "\t\t\tsb.append(\"<html><title>Thời kỳ Olympic</title><body>\");\n"
+  },
+  {
+    "start": 127,
+    "end": 130,
+    "old_sha256": "bfa8587c30c373b04ca320d67da9c1c0192218aee5e67ea58569958a6a5a5ca1",
+    "text": "\t\t\tsb.append(\"<tr><td width=60><button value=\\\"Trọng tài\\\" action=\\\"bypass admin_admin\\\" width=60 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td>\");\n\t\t\tsb.append(\"<td width=150><center>Thông tin Olympic</center></td>\");\n\t\t\tsb.append(\"<td width=60><button value=\\\"Quay lại\\\" action=\\\"bypass admin_admin2\\\" width=60 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr>\");\n"
+  },
+  {
+    "start": 134,
+    "end": 135,
+    "old_sha256": "11c94068f1394459d1a45c38c3cc07ab75125710f33c8ad7b1853cee1129ef3f",
+    "text": "\t\t\tsb.append(\"<tr><td width=120>Thời gian hiện tại:</td><td width=140><font color=\\\"LEVEL\\\">\");\n"
+  },
+  {
+    "start": 140,
+    "end": 141,
+    "old_sha256": "f8a5b94a930114ee532898501a4e22c28f1d658952b86d0f486a4030e0c8b976",
+    "text": "\t\t\tsb.append(\"<tr><td width=120>Thời kỳ Olympic kết thúc:</td><td width=120><font color=\\\"LEVEL\\\">\");\n"
+  },
+  {
+    "start": 143,
+    "end": 144,
+    "old_sha256": "326c8a1d45013a3fcefd40dad7a69ce7ed0f201f97d8d42becd395289f94872d",
+    "text": "\t\t\tsb.append(\"<tr><td width=120>Thời gian còn lại:</td><td width=120><font color=\\\"LEVEL\\\">\");\n"
+  },
+  {
+    "start": 149,
+    "end": 150,
+    "old_sha256": "7047f411a8ddd7e22874b054f544b78ee1637c8d19080c00e10e1fd1f9218f88",
+    "text": "\t\t\tsb.append(\"<tr><td width=120>Thay đổi tuần tới:</td><td width=120><font color=\\\"LEVEL\\\">\");\n"
+  },
+  {
+    "start": 152,
+    "end": 153,
+    "old_sha256": "326c8a1d45013a3fcefd40dad7a69ce7ed0f201f97d8d42becd395289f94872d",
+    "text": "\t\t\tsb.append(\"<tr><td width=120>Thời gian còn lại:</td><td width=120><font color=\\\"LEVEL\\\">\");\n"
+  },
+  {
+    "start": 408,
+    "end": 410,
+    "old_sha256": "fe596ea99dada4bc2bd6c6cc317d420d10c25b032081c5f93fe8b2b2c3b101ca",
+    "text": "\t\tfinal StringBuilder replyMSG = new StringBuilder(\"<html><title>L2Cấu hình J</title><body>\");\n\t\treplyMSG.append(\"<center><table width=270><tr><td width=60><button value=\\\"Trọng tài\\\" action=\\\"bypass admin_admin\\\" width=60 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td><td width=150><center>Bảng cấu hình máy phục vụ</center></td><td width=60><button value=\\\"Quay lại\\\" action=\\\"bypass admin_admin4\\\" width=60 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr></table></center><br>\");\n"
+  },
+  {
+    "start": 411,
+    "end": 415,
+    "old_sha256": "946041f10497d9a3ec274bb6fe79b163e75abb0615aa1c568be2d0e37917f680",
+    "text": "\t\treplyMSG.append(\"<tr><td><font color=\\\"00AA00\\\">Bỏ xuống:</font></td><td></td><td></td></tr>\");\n\t\treplyMSG.append(\"<tr><td><font color=\\\"LEVEL\\\">Độ EXP</font> = \" + RatesConfig.RATE_XP + \"</td><td><edit var=\\\"param1\\\" width=40 height=12></td><td><button value=\\\"Set\\\" action=\\\"bypass -h admin_setconfig RateXp $param1\\\" width=30 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr>\");\n\t\treplyMSG.append(\"<tr><td><font color=\\\"LEVEL\\\">Đánh giá SP</font> = \" + RatesConfig.RATE_SP + \"</td><td><edit var=\\\"param2\\\" width=40 height=12></td><td><button value=\\\"Set\\\" action=\\\"bypass -h admin_setconfig RateSp $param2\\\" width=30 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr>\");\n\t\treplyMSG.append(\"<tr><td><font color=\\\"LEVEL\\\">Tốc độ giảm Spoil</font> = \" + RatesConfig.RATE_SPOIL_DROP_CHANCE_MULTIPLIER + \"</td><td><edit var=\\\"param4\\\" width=40 height=12></td><td><button value=\\\"Set\\\" action=\\\"bypass -h admin_setconfig RateDropSpoil $param4\\\" width=30 height=15 back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td></tr>\");\n"
+  }
+]

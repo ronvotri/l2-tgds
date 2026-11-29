@@ -1,0 +1,8 @@
+[
+  {
+    "start": 107,
+    "end": 108,
+    "old_sha256": "b4c0511c73f2a45dc45069a8b90b80fa2b1ae6565e1eda80a507402fccfcde9a",
+    "text": "\t\t\t\t\t\tnearby.sendMessage(\"Santa Trainee đã tặng cho cậu những điểm mạnh!\");\n"
+  }
+]

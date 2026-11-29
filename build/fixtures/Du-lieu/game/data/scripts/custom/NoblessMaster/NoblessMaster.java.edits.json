@@ -1,0 +1,8 @@
+[
+  {
+    "start": 70,
+    "end": 71,
+    "old_sha256": "d2149028189d1a00eb3840e125356653c11fc557ff83fc6a806f46c163d1a9a3",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(NoblessMasterConfig.NOBLESS_MASTER_ITEM_COUNT + \" unit( s) of the item \" + ItemData.getInstance().getTemplate(NoblessMasterConfig.NOBLESS_MASTER_ITEM_ID).getName() + \" cần thiết.\");\n"
+  }
+]

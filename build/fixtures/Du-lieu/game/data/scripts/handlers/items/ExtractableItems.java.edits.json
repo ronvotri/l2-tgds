@@ -1,0 +1,8 @@
+[
+  {
+    "start": 69,
+    "end": 70,
+    "old_sha256": "d409d6b9af144c1e359a8bef50b4aeead7d62c98ef56096c6663afc85f526bf0",
+    "text": "\t\t\tplayer.sendMessage(\"Bạn đã vượt quá giới hạn và không thể lấy lại mục đó. Xin hãy kiểm tra giới hạn của bạn trong túi đồ.\");\n"
+  }
+]

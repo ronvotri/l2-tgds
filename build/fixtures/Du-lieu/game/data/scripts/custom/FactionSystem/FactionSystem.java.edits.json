@@ -1,0 +1,14 @@
+[
+  {
+    "start": 89,
+    "end": 90,
+    "old_sha256": "8bd89ad639a3656e99d5cf6f56c7e6de789a81b323541851920affa89b202a7f",
+    "text": "\t\t\t\tplayer.sendMessage(\"Bây giờ anh đang chiến đấu vì \" + FactionSystemConfig.FACTION_GOOD_TEAM_NAME + \" phe.\");\n"
+  },
+  {
+    "start": 119,
+    "end": 120,
+    "old_sha256": "72733116c5aa288694dd06a8559ecee51166b08da792f84379d821773ebe7123",
+    "text": "\t\t\t\tplayer.sendMessage(\"Bây giờ anh đang chiến đấu vì \" + FactionSystemConfig.FACTION_EVIL_TEAM_NAME + \" phe.\");\n"
+  }
+]

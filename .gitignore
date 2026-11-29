@@ -25,3 +25,7 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+.build-cache/
+dist-update/
+review-update/
+download/

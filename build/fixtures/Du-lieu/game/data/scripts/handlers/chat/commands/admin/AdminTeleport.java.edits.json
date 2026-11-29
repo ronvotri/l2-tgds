@@ -1,0 +1,14 @@
+[
+  {
+    "start": 400,
+    "end": 401,
+    "old_sha256": "038cfca73a46aaa4613b6367b58560c6d31e1af3cdd289d24378f374498a38f7",
+    "text": "\t\tfinal String replyMSG = \"<html><title>Dịch chuyển nhân vật</title><body>Nhân vật bạn muốn dịch chuyển là \" + player.getName() + \".<br>Tọa độ x<edit var=\\\"char_cord_x\\\" width=110>Tọa độ y<edit var=\\\"char_cord_y\\\" width=110>Tọa độ z<edit var=\\\"char_cord_z\\\" width=110><button value=\\\"Dịch chuyển\\\" action=\\\"bypass -h admin_teleport_character $char_cord_x $char_cord_y $char_cord_z\\\" width=65 height=21 back=\\\"L2UI_ch3.smallbutton2_over\\\" fore=\\\"L2UI_ch3.smallbutton2\\\"><button value=\\\"Đi tới gần bạn\\\" action=\\\"bypass -h admin_teleport_character \" + activeChar.getX() + \" \" + activeChar.getY() + \" \" + activeChar.getZ() + \"\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"><center><button value=\\\"Quay lại\\\" action=\\\"bypass -h admin_current_player\\\" width=65 height=21 back=\\\"L2UI_ch3.smallbutton2_over\\\" fore=\\\"L2UI_ch3.smallbutton2\\\"></center></body></html>\";\n"
+  },
+  {
+    "start": 470,
+    "end": 471,
+    "old_sha256": "9499c2630202a531e3807c69488157cf679cae3a415b8a6b658ff0a411f17c8a",
+    "text": "\t\t\t\tplayer.sendMessage(\"Quản trị viên đang dịch chuyển bạn.\");\n"
+  }
+]

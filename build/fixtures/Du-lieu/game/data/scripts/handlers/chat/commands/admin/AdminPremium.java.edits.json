@@ -1,0 +1,50 @@
+[
+  {
+    "start": 122,
+    "end": 123,
+    "old_sha256": "50cc006a001c264cd3fcd4d11631c4fd7f96451f800f51e0e03d89e94a76eee2",
+    "text": "\t\t\tadmin.sendMessage(\"Hệ thống Premium bị tắt.\");\n"
+  },
+  {
+    "start": 128,
+    "end": 129,
+    "old_sha256": "ff04a57458574acd4754c501f6bfa9f2630e0fd69cf7937f1f92497df341205a",
+    "text": "\t\tadmin.sendMessage(\"Tài khoản \" + accountName + \" sẽ được cấp bậc cao hơn cho đến khi \" + new SimpleDateFormat(\"dd.MM.yyyy HH:mm\").format(PremiumManager.getInstance().getPremiumExpiration(accountName)) + \".\");\n"
+  },
+  {
+    "start": 146,
+    "end": 147,
+    "old_sha256": "50cc006a001c264cd3fcd4d11631c4fd7f96451f800f51e0e03d89e94a76eee2",
+    "text": "\t\t\tadmin.sendMessage(\"Hệ thống Premium bị tắt.\");\n"
+  },
+  {
+    "start": 152,
+    "end": 153,
+    "old_sha256": "5841f3f94fb9b901c4f24a6a5dafbdbe6f45e590f860cf91cc98bb975ed56f14",
+    "text": "\t\t\tadmin.sendMessage(\"Tài khoản \" + accountName + \" có trạng thái cao cấp cho đến khi \" + new SimpleDateFormat(\"dd.MM.yyyy HH:mm\").format(PremiumManager.getInstance().getPremiumExpiration(accountName)) + \".\");\n"
+  },
+  {
+    "start": 156,
+    "end": 157,
+    "old_sha256": "28bd8823d4052e7268c6ae2baad6a6b956ed6c6ffae61afa1fdba94088185a36",
+    "text": "\t\t\tadmin.sendMessage(\"Tài khoản \" + accountName + \" không có trạng thái cao cấp.\");\n"
+  },
+  {
+    "start": 164,
+    "end": 165,
+    "old_sha256": "50cc006a001c264cd3fcd4d11631c4fd7f96451f800f51e0e03d89e94a76eee2",
+    "text": "\t\t\tadmin.sendMessage(\"Hệ thống Premium bị tắt.\");\n"
+  },
+  {
+    "start": 171,
+    "end": 172,
+    "old_sha256": "95324645385f76fb14e948426dc77e49a7c300251fca1a192aae348de2f173c1",
+    "text": "\t\t\tadmin.sendMessage(\"Tài khoản \" + accountName + \" đã không còn là người cao cấp nữa.\");\n"
+  },
+  {
+    "start": 175,
+    "end": 176,
+    "old_sha256": "28bd8823d4052e7268c6ae2baad6a6b956ed6c6ffae61afa1fdba94088185a36",
+    "text": "\t\t\tadmin.sendMessage(\"Tài khoản \" + accountName + \" không có trạng thái cao cấp.\");\n"
+  }
+]

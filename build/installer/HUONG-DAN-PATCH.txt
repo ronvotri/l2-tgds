@@ -1,0 +1,5 @@
+﻿L2 VIỆT HÓA 1.0.4.1 — LIVING WORLDS v0.5.3
+Patch cộng dồn từ bản 1.0. Có 1.0–1.0.4 chỉ cài patch này, không cần từng bản trung gian.
+Giải nén cạnh CHOI-NGAY.bat và Du-lieu, chạy CAP-NHAT-1.0.4.1.bat, chờ báo xong rồi mở lại game.
+Mới: sửa quest Proof of Clan Alliance/Coins of Magic; sửa Classic clan hall và cửa hàng offline. Việt hóa trang đổi xu/phần thưởng mới, giữ bypass gốc.
+Giữ buff/Dance/Sing 2 giờ và bảng chỉnh thời lượng, sửa Warlock/class GM, AI/model/wiki, cấu hình riêng và save. Không reset bot, không ép chuyển sang Classic.

@@ -1,0 +1,68 @@
+[
+  {
+    "start": 117,
+    "end": 118,
+    "old_sha256": "f5341fa0edadfdc44c6bb2c3ba74c95cd6c471b14d0f2e6aefdadbe18b811a3a",
+    "text": "\t\t\tplayer.sendMessage(\"Anh không thể dùng Hội đồng Cộng đồng lúc này.\");\n"
+  },
+  {
+    "start": 123,
+    "end": 124,
+    "old_sha256": "5a48ceb4f56c81ba9b19380fc9e1ece356913d66d9352de3e59739b26fe60f56",
+    "text": "\t\t\tplayer.sendMessage(\"Người chơi với Karma không thể sử dụng Community Board.\");\n"
+  },
+  {
+    "start": 129,
+    "end": 130,
+    "old_sha256": "dbde7be60ca008482fa69c12a303fcce977bc290ccd4bbedc753a9de86f7d4b2",
+    "text": "\t\t\tplayer.sendMessage(\"Bảng cộng đồng không thể được sử dụng ngoài khu vực hòa bình.\");\n"
+  },
+  {
+    "start": 191,
+    "end": 192,
+    "old_sha256": "5af81421df417d40269e6d257994599a05945f6bae192e7bb8ca83c0b9752e84",
+    "text": "\t\t\t\tplayer.sendMessage(\"Không đủ tiền!\");\n"
+  },
+  {
+    "start": 212,
+    "end": 213,
+    "old_sha256": "5af81421df417d40269e6d257994599a05945f6bae192e7bb8ca83c0b9752e84",
+    "text": "\t\t\t\tplayer.sendMessage(\"Không đủ tiền!\");\n"
+  },
+  {
+    "start": 254,
+    "end": 255,
+    "old_sha256": "5af81421df417d40269e6d257994599a05945f6bae192e7bb8ca83c0b9752e84",
+    "text": "\t\t\t\tplayer.sendMessage(\"Không đủ tiền!\");\n"
+  },
+  {
+    "start": 270,
+    "end": 271,
+    "old_sha256": "879f7f0bc29f3d027d23415d7cc4dd6071eb6958ab5d0269cd2e4069ba2ccd53",
+    "text": "\t\t\t\tplayer.sendMessage(\"Anh đã dùng chữa trị!\");\n"
+  },
+  {
+    "start": 279,
+    "end": 280,
+    "old_sha256": "5af81421df417d40269e6d257994599a05945f6bae192e7bb8ca83c0b9752e84",
+    "text": "\t\t\t\tplayer.sendMessage(\"Không đủ tiền!\");\n"
+  },
+  {
+    "start": 283,
+    "end": 284,
+    "old_sha256": "7e4bc0631faa273f3acca4658aa95ba7098a99e2ecaa3ef1963a559e3fd568f0",
+    "text": "\t\t\t\tplayer.sendMessage(\"Anh là cấp!\");\n"
+  },
+  {
+    "start": 305,
+    "end": 306,
+    "old_sha256": "5af81421df417d40269e6d257994599a05945f6bae192e7bb8ca83c0b9752e84",
+    "text": "\t\t\t\tplayer.sendMessage(\"Không đủ tiền!\");\n"
+  },
+  {
+    "start": 311,
+    "end": 312,
+    "old_sha256": "cb4341b2cf8c956f025f10e56f39f92140070c5982401604c00773da0ed631d0",
+    "text": "\t\t\t\tplayer.sendMessage(\"Tài khoản của anh sẽ có trạng thái cao cấp cho đến khi \" + new SimpleDateFormat(\"dd.MM.yyyy HH:mm\").format(PremiumManager.getInstance().getPremiumExpiration(player.getAccountName())) + \".\");\n"
+  }
+]

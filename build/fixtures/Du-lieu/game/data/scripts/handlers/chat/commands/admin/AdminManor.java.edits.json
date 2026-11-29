@@ -1,0 +1,8 @@
+[
+  {
+    "start": 52,
+    "end": 55,
+    "old_sha256": "11ab9214467462657ade046db7400fddbef847c190ce5ce5b1afbebd5daf7449",
+    "text": "\t\t\tsb.append(\"<tr><td>Tên:</td><td><font color=008000>\" + c.getName() + \"</font></td></tr>\");\n\t\t\tsb.append(\"<tr><td>Giá trị hiện tại:</td><td><font color=FF9900>\" + FormatUtil.formatAdena(manor.getManorCost(c.getResidenceId(), false)) + \" Adena</font></td></tr>\");\n\t\t\tsb.append(\"<tr><td>Chi phí giai đoạn tiếp theo:</td><td><font color=FF9900>\" + FormatUtil.formatAdena(manor.getManorCost(c.getResidenceId(), true)) + \" Adena</font></td></tr>\");\n"
+  }
+]

@@ -1,0 +1,1200 @@
+{
+  "game/data/scripts/ai/bosses/Antharas/Antharas.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/ai/bosses/Antharas/Antharas.java",
+    "base_sha256": "54bb0c277e41f50fec9e37e45da46e49f458a69724280941288e754fef3acd04",
+    "edits": "fixtures/Du-lieu/game/data/scripts/ai/bosses/Antharas/Antharas.java.edits.json",
+    "newline": "crlf",
+    "sha256": "da7c1534c191cc432b7665e79c3bd7ed9d378027665da43c27dcd71444424257"
+  },
+  "game/data/scripts/ai/bosses/Baium/Baium.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/ai/bosses/Baium/Baium.java",
+    "base_sha256": "2952df3f70bad478e2133b3f3c5bd2182e2a90321769de9ad0cb18bbe58d4a12",
+    "edits": "fixtures/Du-lieu/game/data/scripts/ai/bosses/Baium/Baium.java.edits.json",
+    "newline": "crlf",
+    "sha256": "636318b6d54dd74bd8ec6962fd457e08d279265c435b2b4a2e45bbf6527dc97c"
+  },
+  "game/data/scripts/ai/bosses/DrChaos/DrChaos.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/ai/bosses/DrChaos/DrChaos.java",
+    "base_sha256": "ef6a09bfa7346fe144b3b2f87f18bbea98d96d07ccdd33c98c274a10d42ee289",
+    "edits": "fixtures/Du-lieu/game/data/scripts/ai/bosses/DrChaos/DrChaos.java.edits.json",
+    "newline": "crlf",
+    "sha256": "8203bf2581dc4735ee835457181959f562db00e4e083c86b57a830742033e8d0"
+  },
+  "game/data/scripts/ai/others/ClassMaster/ClassMaster.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/ai/others/ClassMaster/ClassMaster.java",
+    "base_sha256": "4ea79d4524d7a0b69d34325f0d0ef7b0e252d27712751fcb326ddf25102c9704",
+    "edits": "fixtures/Du-lieu/game/data/scripts/ai/others/ClassMaster/ClassMaster.java.edits.json",
+    "newline": "crlf",
+    "sha256": "5b75b917ed09ac11d13fe17d48296bb2d295aa2263c6284b54e747df375666bf"
+  },
+  "game/data/scripts/ai/others/HealerTrainer/HealerTrainer.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/ai/others/HealerTrainer/HealerTrainer.java",
+    "base_sha256": "084f00c4364b19d41c10840733a6951ee1dc6db41687683c2a1febe693f8f0f5",
+    "edits": "fixtures/Du-lieu/game/data/scripts/ai/others/HealerTrainer/HealerTrainer.java.edits.json",
+    "newline": "crlf",
+    "sha256": "2e70a123ef5ab80f9360d6af1cb3b388e3a41568dfa01c8068fca3958515432e"
+  },
+  "game/data/scripts/ai/others/WyvernManager/WyvernManager.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/ai/others/WyvernManager/WyvernManager.java",
+    "base_sha256": "bc2695412158ab3aef4ca9d2ddce4a5350d9d4ea9351cce3409d38b73f80b83d",
+    "edits": "fixtures/Du-lieu/game/data/scripts/ai/others/WyvernManager/WyvernManager.java.edits.json",
+    "newline": "crlf",
+    "sha256": "54b6784c4d9bcebda7bcb8a7ff0173fd64235c6510090189f21be1e0cc04ec34"
+  },
+  "game/data/scripts/custom/AdminHandbook/AdminHandbook.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/data/scripts/custom/AdminHandbook/AdminHandbook.java",
+    "sha256": "891246340148adc156c0922522b67876761cc65051fe0a62dd1f35de9a7046af"
+  },
+  "game/data/scripts/custom/FactionSystem/FactionSystem.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/FactionSystem/FactionSystem.java",
+    "base_sha256": "ad592e47570b11748cc433e5feddf6413eca67b366dc5be74eaeed9de82f4bb0",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/FactionSystem/FactionSystem.java.edits.json",
+    "newline": "crlf",
+    "sha256": "6a29d1b0940da4c4a67a90ac2eb3a8841cf8a017588c73f8f9e008e584883b0b"
+  },
+  "game/data/scripts/custom/NewsOnLogin/NewsOnLogin.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/data/scripts/custom/NewsOnLogin/NewsOnLogin.java",
+    "sha256": "e3dfb49e81e0509db2d51c2d107e7700623aaf704fa9b513f323b85dc3775722"
+  },
+  "game/data/scripts/custom/NoblessMaster/NoblessMaster.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/NoblessMaster/NoblessMaster.java",
+    "base_sha256": "cbf69023b43e45ff3959a65e8c37b0333f34f3e472fc02a629f063a379db1c1c",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/NoblessMaster/NoblessMaster.java.edits.json",
+    "newline": "crlf",
+    "sha256": "4c670113b2fa6233637bd7dd5d35ff8a73595440b1bed9035a2780d416a2ba7b"
+  },
+  "game/data/scripts/custom/PersonalCarry/PersonalCarry.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/data/scripts/custom/PersonalCarry/PersonalCarry.java",
+    "sha256": "3669916866e6489fa5e6db5c31cea1b1bf2f62352a997256889091978975fc0d"
+  },
+  "game/data/scripts/custom/SellBuff/SellBuffBypassHandler.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/SellBuff/SellBuffBypassHandler.java",
+    "base_sha256": "99077276be17a774bd9ed5ee382ae435e23209b6efbba40db304029517126feb",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/SellBuff/SellBuffBypassHandler.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c715db5d6066dcbea6f6c5bb24cbd1a15866379d7ffbe51508543732797673eb"
+  },
+  "game/data/scripts/custom/TownMarketCheck/TownMarketCheck.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/data/scripts/custom/TownMarketCheck/TownMarketCheck.java",
+    "sha256": "92141b77faa495fc1b679a49da28333e884b51593170bf64f9dfd5c138022197"
+  },
+  "game/data/scripts/custom/Transmog/Transmog.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/Transmog/Transmog.java",
+    "base_sha256": "8e5afa7b350602e2d4e171542c346f8d9aac1ce257b7e507d23e78547a350305",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/Transmog/Transmog.java.edits.json",
+    "newline": "crlf",
+    "sha256": "2ecc83d91f61b7a9e837968104277d4280a8c4fc3bc93f8dca2bbe44b3fc81bb"
+  },
+  "game/data/scripts/custom/VietnameseChat/VietnameseChat.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/data/scripts/custom/VietnameseChat/VietnameseChat.java",
+    "sha256": "054c83323335c617628811364ad3f2f65b9eff935c24d317a6a29cacc00916d3"
+  },
+  "game/data/scripts/custom/VietnameseClan/VietnameseClan.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/data/scripts/custom/VietnameseClan/VietnameseClan.java",
+    "sha256": "7e5f248082fb4c5d97433600cbf8c0cc2fe5187ec1aaec0e6eb7481da711387b"
+  },
+  "game/data/scripts/custom/events/CaptureTheFlag/CtF.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/events/CaptureTheFlag/CtF.java",
+    "base_sha256": "26cedbda8ccc9d10575dca25c246fe3b78ae37c60b5e4e45f81b6a9163c83189",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/events/CaptureTheFlag/CtF.java.edits.json",
+    "newline": "crlf",
+    "sha256": "81771db1af12d22cf6400cddd67558876940c9ff27d207bfdb6e1eac551dae2c"
+  },
+  "game/data/scripts/custom/events/Deathmatch/Deathmatch.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/events/Deathmatch/Deathmatch.java",
+    "base_sha256": "43b4275e84451bbe03fb5c7eac744612cefb498c75bee566d0f0a014097a6347",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/events/Deathmatch/Deathmatch.java.edits.json",
+    "newline": "crlf",
+    "sha256": "8641afe44abb9af6d76a3273f96abe4370f052ec955b2f10bb6f4ba807ad2cdc"
+  },
+  "game/data/scripts/custom/events/Elpies/Elpies.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/events/Elpies/Elpies.java",
+    "base_sha256": "d909c2690bfc53ed6f0470536eaa2ce5c8fbe8a9cbf221290ad8da748e68f007",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/events/Elpies/Elpies.java.edits.json",
+    "newline": "crlf",
+    "sha256": "2f78a4d0f103784c225b197370e81ef8b0afcaf59b5e28b6a4ab913b15c91599"
+  },
+  "game/data/scripts/custom/events/Race/Race.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/events/Race/Race.java",
+    "base_sha256": "cb79abad5e58ed3c1994c1d61c64797ac7833ca674d4de0767ec581c3bffc85d",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/events/Race/Race.java.edits.json",
+    "newline": "crlf",
+    "sha256": "228dfc1290cd4f02b392bf5bdd16221fcfbbe0ceab34f4256ddb2078bc29f7d8"
+  },
+  "game/data/scripts/custom/events/TeamVsTeam/TvT.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/events/TeamVsTeam/TvT.java",
+    "base_sha256": "574416a33f0a23d4522f474bf73c9bdf8791a5eb94babc5ff64595ad4a7c247b",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/events/TeamVsTeam/TvT.java.edits.json",
+    "newline": "crlf",
+    "sha256": "4c649d75e933e88e50536ab00eee5082440fd1a7c88439e1334ce24464334468"
+  },
+  "game/data/scripts/custom/events/Wedding/Wedding.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/custom/events/Wedding/Wedding.java",
+    "base_sha256": "fb09e2afd642b03482062012bac6010bee7ed38b94c500d04b515ef51189a14c",
+    "edits": "fixtures/Du-lieu/game/data/scripts/custom/events/Wedding/Wedding.java.edits.json",
+    "newline": "crlf",
+    "sha256": "ea73004665fe59caecbad89422fe502d97e05285b11e9ed0412ded711843a091"
+  },
+  "game/data/scripts/events/Christmas/Christmas.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/events/Christmas/Christmas.java",
+    "base_sha256": "b00c95310e7c41c2754085d463ffc02c8713ead8a93685a0bbb3fed005b0968f",
+    "edits": "fixtures/Du-lieu/game/data/scripts/events/Christmas/Christmas.java.edits.json",
+    "newline": "crlf",
+    "sha256": "f9acaa5fa4192e2698570cbe48c53caf8cd69a8ed9b744dfe408ee52dab95761"
+  },
+  "game/data/scripts/handlers/items/Book.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/items/Book.java",
+    "base_sha256": "7852e2eec9036c6c7edbf4a05be31707bc2d89a2de90f87f0d8e57deed47de45",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/items/Book.java.edits.json",
+    "newline": "crlf",
+    "sha256": "81dcba096a573b6b23b1fe40ca7fc8d4953cea920989528f6f80578d476f2363"
+  },
+  "game/data/scripts/handlers/items/EnchantScrolls.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/items/EnchantScrolls.java",
+    "base_sha256": "293cd43adcbe8450cb1cc2041b4ec9a33d399acd0c44b1ec07ec5cce886d9db6",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/items/EnchantScrolls.java.edits.json",
+    "newline": "crlf",
+    "sha256": "aadb0de739ddc87aef18bafa0ee5b9fdd4a27f68e7f69e9b3e9eb33820168992"
+  },
+  "game/data/scripts/handlers/items/ExtractableItems.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/items/ExtractableItems.java",
+    "base_sha256": "4b1df62741d6f5901e4633283bbea972ec212e2a95cc6a14743e7243b4105b20",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/items/ExtractableItems.java.edits.json",
+    "newline": "crlf",
+    "sha256": "6e0016722573cc16461366ab3889c825f3355efd13c6afa5561e74b79f56487d"
+  },
+  "game/data/scripts/handlers/items/Recipes.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/items/Recipes.java",
+    "base_sha256": "5f1d929564c661f42d18279e8df6fc3f45274813b596fc3a62fbbda71067f41b",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/items/Recipes.java.edits.json",
+    "newline": "crlf",
+    "sha256": "ee71fff724174a19cdd00d59e327856be6ca27eba5edb348d33ae3ea5dd589c1"
+  },
+  "game/data/scripts/handlers/punishments/ChatBanHandler.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/punishments/ChatBanHandler.java",
+    "base_sha256": "7ec5a8014866ae71f4a2b8c9618e99fa2e0790af1ac69ec2011377a858c4b9bf",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/punishments/ChatBanHandler.java.edits.json",
+    "newline": "crlf",
+    "sha256": "f3065f75d47ffa1290a6909eb92218a1d22b5c3951d6d8e36dddee09f527acc3"
+  },
+  "game/data/scripts/handlers/punishments/JailHandler.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/punishments/JailHandler.java",
+    "base_sha256": "cadcb5a46f4fc64375c9a4f2c3244dfe854686705323848b301f43e52bc13a1d",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/punishments/JailHandler.java.edits.json",
+    "newline": "crlf",
+    "sha256": "0538d9982a16b9ba8104e909ca4ddcb41185a9c881308f2bcec163d7e561294e"
+  },
+  "game/data/scripts/handlers/actions/click/ItemClick.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/actions/click/ItemClick.java",
+    "base_sha256": "da218710e73bbf0b201969a23458acddc23c91ee673647a9b6355476fe292115",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/actions/click/ItemClick.java.edits.json",
+    "newline": "crlf",
+    "sha256": "16dd62cd73718c4b2953a4b0a7112a1e2386f40fecd0b8aee958b2adf0f2eff1"
+  },
+  "game/data/scripts/handlers/actions/click/StaticObjectClick.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/actions/click/StaticObjectClick.java",
+    "base_sha256": "89652ecb2e5de7efa62a1dcca707c43f557b61840b53d7a7083906faa2bba844",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/actions/click/StaticObjectClick.java.edits.json",
+    "newline": "crlf",
+    "sha256": "e1291ac81ced88166785b66d7fb36917f54f9d9855c1ba7e8aba56c617a6831d"
+  },
+  "game/data/scripts/handlers/actions/shiftclick/DoorShiftClick.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/actions/shiftclick/DoorShiftClick.java",
+    "base_sha256": "8f16ea16421333db3498216393002adb90f371b37a0e62000067f90bf0937ba6",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/actions/shiftclick/DoorShiftClick.java.edits.json",
+    "newline": "crlf",
+    "sha256": "91b5e1011f5f5519e5533c655f0c209961ead15bd3eb7175c952735eff7bf9f4"
+  },
+  "game/data/scripts/handlers/actions/shiftclick/ItemShiftClick.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/actions/shiftclick/ItemShiftClick.java",
+    "base_sha256": "a6889a7b8b5e973d3f427d932004bae9ce217c30aa7c871f80238a9e6fd864f8",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/actions/shiftclick/ItemShiftClick.java.edits.json",
+    "newline": "crlf",
+    "sha256": "5167570be14d7cb5c29b5d1c2e7560ffd855e2c8da650f52f00b657b8fff97ff"
+  },
+  "game/data/scripts/handlers/actions/shiftclick/NpcShiftClick.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/actions/shiftclick/NpcShiftClick.java",
+    "base_sha256": "d69dfa51d24c778b2e28da89c67512f577d1040580a179b4d277ab22aa8f5662",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/actions/shiftclick/NpcShiftClick.java.edits.json",
+    "newline": "crlf",
+    "sha256": "1b5222786bff7d25b36f488e10c1e6acfa1c23446082a47b107a00ec6bdd90d0"
+  },
+  "game/data/scripts/handlers/actions/shiftclick/StaticObjectShiftClick.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/actions/shiftclick/StaticObjectShiftClick.java",
+    "base_sha256": "e176b03c2bcfb8e7d64ec8c72dc25008478c9c234cd1711c2862222dad278355",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/actions/shiftclick/StaticObjectShiftClick.java.edits.json",
+    "newline": "crlf",
+    "sha256": "ea0c7c3e32f3d9ed6417bc8d3fe36b20a6ce3e6d5d0e1229dc380d023179dcf3"
+  },
+  "game/data/scripts/handlers/bypass/communityboard/ClanBoard.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/bypass/communityboard/ClanBoard.java",
+    "base_sha256": "8cc690b95f3818aef5d6c950256fb57aa5384045d7a2051e3198902d62d884a7",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/communityboard/ClanBoard.java.edits.json",
+    "newline": "crlf",
+    "sha256": "149236352bd4ee5013a33aa60e5d9719d7a102f4303d316fecfb6e83500106a4"
+  },
+  "game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java",
+    "base_sha256": "789afd578e24274d417859cb125d4b4fac6d866ad58ebc30f7fa61cc3e539b9e",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java.edits.json",
+    "newline": "crlf",
+    "sha256": "ca6c2c42f5caa014db25e8a097e86ec5df14a8f5feb07f62c49afa9692a7e6d8"
+  },
+  "game/data/scripts/handlers/bypass/communityboard/FriendsBoard.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/bypass/communityboard/FriendsBoard.java",
+    "base_sha256": "eb878eee2baa3a8c55bfe9d76137c8f5a5b741878c086dc9194b0b91eece1cfd",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/communityboard/FriendsBoard.java.edits.json",
+    "newline": "crlf",
+    "sha256": "d7ea641bdb780670428f7bf4de7215c9e19925bc602c3fb38c25f91a0c393628"
+  },
+  "game/data/scripts/handlers/bypass/communityboard/HomeBoard.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/bypass/communityboard/HomeBoard.java",
+    "base_sha256": "66b55f8f018e3b5a4bd34b282c6871ec8a91fe2393a38dcdba6be69af9a0e138",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/communityboard/HomeBoard.java.edits.json",
+    "newline": "crlf",
+    "sha256": "eb48e9e8cb62dc0bc6485aa36dfc4638270a0cb16d854636413b5e2146a3f795"
+  },
+  "game/data/scripts/handlers/bypass/communityboard/RaidBossBoard.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/bypass/communityboard/RaidBossBoard.java",
+    "base_sha256": "4efc37bc189954d4b6ffd10ef4da20b326369a402fd53b26aba19f1d7812e93e",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/communityboard/RaidBossBoard.java.edits.json",
+    "newline": "lf",
+    "sha256": "46007c02ebeb7410f250327e941159033bd1b1d56f1920e0a63f63918efc948c"
+  },
+  "game/data/scripts/handlers/bypass/npc/NpcViewMod.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/bypass/npc/NpcViewMod.java",
+    "base_sha256": "1f5238bd01b4976e03f057c82001afd6f0d2963cea7d6abd839734767da3669f",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/npc/NpcViewMod.java.edits.json",
+    "newline": "crlf",
+    "sha256": "b52a64286b1d80b9c38ae5480650adfa9564024d46b5c506107966ccc8f338d2"
+  },
+  "game/data/scripts/handlers/bypass/npc/Observation.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/bypass/npc/Observation.java",
+    "base_sha256": "ebe88cbd84fede96103f50f85b4ff7025a8312fe59c7ec754fd9256a97c62b89",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/npc/Observation.java.edits.json",
+    "newline": "crlf",
+    "sha256": "64c8408d11f0fbefe90336ad3ed4d7e88e7296bd93d247443b0bdbf5a342a835"
+  },
+  "game/data/scripts/handlers/bypass/npc/SkillList.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/bypass/npc/SkillList.java",
+    "base_sha256": "97452ad3c6ada15df346b620554abeec99bc40112e1af845e7db8ac1b993d6f1",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/npc/SkillList.java.edits.json",
+    "newline": "crlf",
+    "sha256": "fd912c80287854e8a8a234764ea43e4b02b5538da429b0ac583549b2317483fa"
+  },
+  "game/data/scripts/handlers/bypass/npc/SupportMagic.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/bypass/npc/SupportMagic.java",
+    "base_sha256": "b24aee8535854916b6035c73841ae172a7fc5cde713bf590239acf5ce7bdc96e",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/npc/SupportMagic.java.edits.json",
+    "newline": "crlf",
+    "sha256": "f2217f1eb3310189d3942cf2b6f777962df5dac1f986a32669e450a0fabbe427"
+  },
+  "game/data/scripts/handlers/chat/channels/ChatAlliance.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/channels/ChatAlliance.java",
+    "base_sha256": "ce394d195896edf1ca28ea821e789df01e997d0699bc3aacc2a3b60efb7d5d85",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/ChatAlliance.java.edits.json",
+    "newline": "crlf",
+    "sha256": "8412c051f08388d0e4e836c5091552ed513eb6c31d3262bfcdb249f3c528acd6"
+  },
+  "game/data/scripts/handlers/chat/channels/ChatClan.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/channels/ChatClan.java",
+    "base_sha256": "46cc5355f684f938a60624293d106e25831641b44a1015c57a72e080c9a8620b",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/ChatClan.java.edits.json",
+    "newline": "crlf",
+    "sha256": "41abe9681ed8b97867b1b5262b94d244876c663f04fac7011b79ecbb0037f760"
+  },
+  "game/data/scripts/handlers/chat/channels/ChatGeneral.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/channels/ChatGeneral.java",
+    "base_sha256": "40fcf6336fb7b09ca00d1caad5cf4ae71a85455b4c837f6274abcd9047fab213",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/ChatGeneral.java.edits.json",
+    "newline": "crlf",
+    "sha256": "16ec0483c2627374dc962300264616e79c1a4b7836ef9c3a6b01c17d3ac2b9e1"
+  },
+  "game/data/scripts/handlers/chat/channels/ChatHeroVoice.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/channels/ChatHeroVoice.java",
+    "base_sha256": "f2cf24175a798d19ee937fb49d764220a5a5ec30f610430d4f16bdfea7c61d21",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/ChatHeroVoice.java.edits.json",
+    "newline": "crlf",
+    "sha256": "06d59b8a2add7b3dbedcfd3496681a16b8363b08731c4c3c8cc59c90ccb5e4d3"
+  },
+  "game/data/scripts/handlers/chat/channels/ChatParty.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/ChatParty.java",
+    "sha256": "9b73234389ac390f643182c40a841cca2a45311264b24a947aaec923cb346dd6"
+  },
+  "game/data/scripts/handlers/chat/channels/ChatShout.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/channels/ChatShout.java",
+    "base_sha256": "b3f05043daf09c64f73f1073bf62cf0bf92dce9d9d1d42f9ec346745c641b7c5",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/ChatShout.java.edits.json",
+    "newline": "lf",
+    "sha256": "8c2cfc2bc49e1f1d92f0910ce77ccae418c3c2ddf923ff29ff1daec9301d724e"
+  },
+  "game/data/scripts/handlers/chat/channels/ChatTrade.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/channels/ChatTrade.java",
+    "base_sha256": "da03c5d75b99a730c1a4d2a48d2578bc597f55faacd623ebc9d953d053cb7ad3",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/ChatTrade.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c614f9e498ddb1159d03191be0693db469839b718b5ab358c7b6b8ab047ce9f8"
+  },
+  "game/data/scripts/handlers/chat/channels/ChatWhisper.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/channels/ChatWhisper.java",
+    "base_sha256": "80b2d63b4b6bda6935ebeffb3e3c5a47dbfe15df6dd8dcf471c47ee3f57ab4a2",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/ChatWhisper.java.edits.json",
+    "newline": "lf",
+    "sha256": "9eed27fe8b73dbc0b6ff6ae0e71fbd1330e6b946903fafc12e6a758ed7a1838a"
+  },
+  "game/data/scripts/handlers/chat/channels/VietnameseCommands.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java",
+    "sha256": "7fd08f12de6d011db4cdc712f589f32cba5310f5d571b1c7435e51a98ea85e00"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminAdmin.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminAdmin.java",
+    "base_sha256": "a65c32a0714a240eaf592bc203ca81603ea5ed923c76d296cc911bdf418fffa9",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminAdmin.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c17bdf47ac59fa5b45f3da6f17046a07425e474c4d357f30012241f5c2f09bc4"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminChangeAccessLevel.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminChangeAccessLevel.java",
+    "base_sha256": "ec2eca76a02c1d95ec9fab6f411e371d489440e55c0f5d602f8472db4248729f",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminChangeAccessLevel.java.edits.json",
+    "newline": "crlf",
+    "sha256": "6fe4ffe6717cba98f07bf782c0bd2b3e7b73f5784394147f1eb622c7dd1c4843"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminCHSiege.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminCHSiege.java",
+    "base_sha256": "775ca04f245ecbef96ecc8b866e9d6ecd3173353841acb3b2824c518ef4c27a1",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminCHSiege.java.edits.json",
+    "newline": "crlf",
+    "sha256": "50ddbad4e07478741b54cac28817633f2eacd974cdb57ba29e7a9651ed75ec8f"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminCreateItem.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminCreateItem.java",
+    "base_sha256": "a807cf79531f81dd2474fc9f444619a59311f5518ca9e6d136f694dfa769d400",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminCreateItem.java.edits.json",
+    "newline": "crlf",
+    "sha256": "ac7075835afab252242c2399762edd3e70c2f28fa040ba7c03b10da9dce91142"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminCursedWeapons.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminCursedWeapons.java",
+    "base_sha256": "6657769cbf011761de7040888e0be3b771a82261ff290e60c60d6df46c6cbb6f",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminCursedWeapons.java.edits.json",
+    "newline": "crlf",
+    "sha256": "ac79f148aeab856761312edafc005e6776feec669ddf3e75c8cb05617d00fcdf"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminEffects.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminEffects.java",
+    "base_sha256": "8f615c38f2e74be19af55e60844b8b1a90095fd17f577a945d1b7f1d5c453cbc",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminEffects.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c2b90110b0a332c55e38d67a4ae2482c61baf6ab0668b660f84f4dc9a21704b9"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminEnchant.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminEnchant.java",
+    "base_sha256": "164a6a32738e5365cbd77ffbe2e9bf0525fcaf75e6d6bea9453db7b2a72b6cf3",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminEnchant.java.edits.json",
+    "newline": "crlf",
+    "sha256": "6e818d11ede270eb15a86d73f531e03fa3a262b1fdaeb22358cd2b60f1e9e41d"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminEvents.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminEvents.java",
+    "base_sha256": "2e02db1d782bb6b5f8bf5f03c430dea7f48114aa848d8e4f0cc40bb5e93a4b4d",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminEvents.java.edits.json",
+    "newline": "crlf",
+    "sha256": "977a5eec9f6fe354c624a31f43bc7a0057c11ef0bc9ac99c159468640c3defbf"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminExpSp.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminExpSp.java",
+    "base_sha256": "968345028d745e244e5d34d780517c2c2379fef2aeae9a544de6bf26cc8ed2cc",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminExpSp.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c3db93bb1771b12ba1b18e4de1edf7b5a9c9aec8638464a48d94414056ab1f85"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminFence.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminFence.java",
+    "base_sha256": "b3130156ca8d680cfafa4e277ba7227aa3e9c8fde692e7b670e4cca4547670ad",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminFence.java.edits.json",
+    "newline": "crlf",
+    "sha256": "605f4c969fb312c0af3742d5499c67ce0c823cdd9a97108449d5e94e247aefeb"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminFightCalculator.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminFightCalculator.java",
+    "base_sha256": "23a5a87426fe6a78dbe9bb7224a50e31657febc2b0426796cd5f2634c26a2df9",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminFightCalculator.java.edits.json",
+    "newline": "crlf",
+    "sha256": "6015e65c9346cbc5f6b6a419ea157615350fb419a2260fde921122e9fe2ad85c"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminFpcRoute.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminFpcRoute.java",
+    "base_sha256": "ffee29b16a4861d08cc6e4c8781a8759e82d46d9ad988fd2bbd42f007b6552b3",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminFpcRoute.java.edits.json",
+    "newline": "crlf",
+    "sha256": "475e24cf6733fe79fb259f98d589adf75da551e175598b3542ba218f73214f22"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminGamePoints.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminGamePoints.java",
+    "base_sha256": "7912b1fc4bf6e64fa5105024b34406d1ee4b48ba3d5bd6ce07e224edc743f9e4",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminGamePoints.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c3b715658fcf562557d7e915c3326d1b0859d94a193d67eaaee76414a0fcf11a"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminGoto.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminGoto.java",
+    "base_sha256": "ec69eaa713744af31d3dfe7c6adc7fd29b0d9ad1f24266c1ef8c2a1332656ed5",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminGoto.java.edits.json",
+    "newline": "crlf",
+    "sha256": "4dd675e5717392c69be9f36b25d8012db53846a3bf2f6c64845a7109c1b841cb"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminHtml.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminHtml.java",
+    "base_sha256": "d79e664b7f1950bbf9c87d0d12c2461c8efdeb2a6bbf0289adc2e52861f8340f",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminHtml.java.edits.json",
+    "newline": "crlf",
+    "sha256": "d9231efa5012354e3fe4281d40434a66bbe7480b23632526e6e4fd1efdeb2fab"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminInstance.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminInstance.java",
+    "base_sha256": "893a16a5f25b6ac86b1c9135b636d6cfaddba99ca96aa278aac308d2c32a015a",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminInstance.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c1b6e7b90d857ebba644f2e69bb751e9ec893df18f2a6dc787c000aab5341986"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminInstanceZone.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminInstanceZone.java",
+    "base_sha256": "f70217e1012293f359340bf729727f1c4e81e6d1c110bf6fd661f713297c9a15",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminInstanceZone.java.edits.json",
+    "newline": "crlf",
+    "sha256": "4f8e2afdf9303d4acf15c8c67af9073cd6578b6aca128db0330a9061b65ce699"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminManor.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminManor.java",
+    "base_sha256": "7a996d0e0c961e7925831e2f9a5a555939022aa04df9777ff7dc4e7fe99984c4",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminManor.java.edits.json",
+    "newline": "crlf",
+    "sha256": "1dc080b74cc228d822b8ecc64d40edd64e1647f39f4e6626693b606ff05a2fba"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminPcCafePoints.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminPcCafePoints.java",
+    "base_sha256": "6c96262df563c875ec14bfc7caca464be6da58d8f392157ba28d310f4538c78b",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminPcCafePoints.java.edits.json",
+    "newline": "crlf",
+    "sha256": "1bdd9f891ead901e12762cf539b702f1a7aa2b2983096e08404b35daa55a7a1c"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminPremium.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminPremium.java",
+    "base_sha256": "b2f0b255d57fd5ccdc9e6c9894c53680cb3b236517de06f9c1c546c01970e88d",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminPremium.java.edits.json",
+    "newline": "crlf",
+    "sha256": "eaa0728bf41f3088ca631bd5df38c04be25831ce6ecf5d9254d0207d6d4d4782"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminPunishment.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminPunishment.java",
+    "base_sha256": "b89406b541b18996f65f2590b5ee5b1aba64d2d1bc06338a0e0c95e47f82d58c",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminPunishment.java.edits.json",
+    "newline": "crlf",
+    "sha256": "149c9b11428ed894c70c7732aca5b8f484bc777aa01056b7feee11e671c8963d"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminQuest.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminQuest.java",
+    "base_sha256": "1c4575bee8b7d2fe5f9700929740f4dea6bb6713bdbb9d9b2b71081ab2fe2b1f",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminQuest.java.edits.json",
+    "newline": "crlf",
+    "sha256": "a736a92dd5688d2acf5c6c8b90ec5b60c57b6e3ae3a4e02a4029cbbcdca02843"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminScan.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminScan.java",
+    "base_sha256": "20e3869f6bd9a25724101e0d7d1a245496a9f61e397c11e6c57d37ffa79129bc",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminScan.java.edits.json",
+    "newline": "crlf",
+    "sha256": "1dccc30162fa2491c79cc30e8bd6bea8deaa0305475fe922ca9a38f5b3b4fe81"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminSearch.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminSearch.java",
+    "base_sha256": "c199571af4d45a6b6022aa0ad7d52158173da566198972a4b66ad16737b25c88",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminSearch.java.edits.json",
+    "newline": "crlf",
+    "sha256": "101ba629f229ca61cd7d6e350c3c7f9089c7bb08eab08942f54f78131d9cea3e"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminSevenSigns.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminSevenSigns.java",
+    "base_sha256": "725cf3247b5b4103784e6e2139bc3056f8a10776e6ef84bac9e751070c9686d0",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminSevenSigns.java.edits.json",
+    "newline": "crlf",
+    "sha256": "3de15db26fe9b2b000a860c64ce726d76cd618d45ed08c37c3b08e6006e2fae7"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminSkill.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminSkill.java",
+    "base_sha256": "3746160fe89c13e43e2dd56d007b5f27983873f73f954ecbcbd85dda72fa7bcd",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminSkill.java.edits.json",
+    "newline": "crlf",
+    "sha256": "9e8fe5a0a7a2d47479f151c341761c46e21b312eea21639705ce4b1f3560e0e1"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminSuperHaste.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminSuperHaste.java",
+    "base_sha256": "c0c65a3ca2afd5e172f2a149de12b3d59d71c25745c311f4cffc388898f4b644",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminSuperHaste.java.edits.json",
+    "newline": "crlf",
+    "sha256": "adeecc76db8d43028793cbf8a3934c2debc0ec0b3ff2b40f70b02c72af10f9b5"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminTeleport.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminTeleport.java",
+    "base_sha256": "0b92c516bef6455828c92b251bdce818868e0951678e28f3fbf05fdd34306aab",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminTeleport.java.edits.json",
+    "newline": "lf",
+    "sha256": "9d0a11cf080cb25df092f8130add0373b5cb94c67e1461c4f80be17ed0862bc1"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminVitality.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminVitality.java",
+    "base_sha256": "a1cf5c48e3662bd7cc321b16544d89621cf117d8820810c4a7bd24a208bd65ad",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminVitality.java.edits.json",
+    "newline": "crlf",
+    "sha256": "2a7aacfcfbc756d851c6fb6ca41a4b4435a2ddcf3a90b682356d7fe75d8d1e64"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminZone.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminZone.java",
+    "base_sha256": "0423621955f2a3e7fa62e848ebc115a820659fca04b2aee40e462a656554ef1f",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminZone.java.edits.json",
+    "newline": "crlf",
+    "sha256": "cc73f7684e758da50383daa974f0299424a377451e44a1e109e69d26f506bd58"
+  },
+  "game/data/scripts/handlers/chat/commands/admin/AdminZoneBuild.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminZoneBuild.java",
+    "base_sha256": "7b8d7401b320b3f747d1a1da11cf6c08ab7eedc9742c7d5ba5168c48a5b2f138",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminZoneBuild.java.edits.json",
+    "newline": "crlf",
+    "sha256": "f72b73d39bb02ca35406515aa03a4ea44e20db808f38feddfdbddc13ee4852ae"
+  },
+  "game/data/scripts/handlers/chat/commands/user/ClanPenalty.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/user/ClanPenalty.java",
+    "base_sha256": "8166742507b108cadee3a433b5ec149a1c5e48fe96d1aa20ebdc05e8fc6d0296",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/user/ClanPenalty.java.edits.json",
+    "newline": "crlf",
+    "sha256": "84c49d599759537a10a8498356c77d29dba4b4f62e47e2c2138cb59fc968cc6e"
+  },
+  "game/data/scripts/handlers/chat/commands/user/Loc.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/user/Loc.java",
+    "base_sha256": "362730259fe49b815299dda8316c666ab9818be9fa76de754a739165dca1bbdd",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/user/Loc.java.edits.json",
+    "newline": "crlf",
+    "sha256": "5891bb6e94395dad4c1097f9fe6eebdddb5bf5a08f3359b9078f78cdeef67654"
+  },
+  "game/data/scripts/handlers/chat/commands/user/PartyInfo.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/user/PartyInfo.java",
+    "base_sha256": "58b6b35c1989203f31b847daaad4e41d7346638f83e8ef5dad96f3325f4f948d",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/user/PartyInfo.java.edits.json",
+    "newline": "crlf",
+    "sha256": "b9668cdd565bcdb43b58b4bbcc8a2e251da06291dd67abf56786b67dacb77c41"
+  },
+  "game/data/scripts/handlers/chat/commands/user/Time.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/user/Time.java",
+    "base_sha256": "942e46b2112664f27b65a0373a818e38d20b4b0c6cc4498a3ffe176c6be5b29d",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/user/Time.java.edits.json",
+    "newline": "crlf",
+    "sha256": "acd08e4c6837b74bc867e639e2c0fa3c4361b4a7724a90f3b278b12742d93c97"
+  },
+  "game/data/scripts/handlers/chat/commands/user/Unstuck.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/user/Unstuck.java",
+    "base_sha256": "bf80cd5a34a518856d976587a42e84309b3c838db8975081912b6081483abfcc",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/user/Unstuck.java.edits.json",
+    "newline": "crlf",
+    "sha256": "2bbc8994a52707c53ebb4b13cfa8db22f3a22f57312f7fcdb96771bde45917a1"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/AutoPlay.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/AutoPlay.java",
+    "base_sha256": "cc3369f64e0506bb4bf2741b5ea30f623bb919d400475fe3aa3f529df6dee79f",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/AutoPlay.java.edits.json",
+    "newline": "crlf",
+    "sha256": "aa660cfa184275eae00be33ab831955bbac2cb7c846f01173c3b45923343b67d"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/AutoPotion.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/AutoPotion.java",
+    "base_sha256": "ba06c569f28c2c3b71b3a77a05eb2c5a0700acd158c493c590cab9b2cf597028",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/AutoPotion.java.edits.json",
+    "newline": "crlf",
+    "sha256": "ad4d1e94d98f433d7f266c528724c904a71f908c7e1e83ffb550f7a48456d0fa"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/Banking.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/Banking.java",
+    "base_sha256": "9bb656f7a8af376a3dc03a9bfb1e3ec8d60a9fc3bbb0a06e36c940382ded602b",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/Banking.java.edits.json",
+    "newline": "crlf",
+    "sha256": "f1d7923ffd28c4f00aa18b6ee4b4a75f95b16d3f8139e68b4f6ed6959911431b"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/CastleHandler.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/CastleHandler.java",
+    "base_sha256": "23c1b5e26416f56edfdf1ce873c30a0861c3f55e0f4989000a2ab33899a6bf86",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/CastleHandler.java.edits.json",
+    "newline": "crlf",
+    "sha256": "ef2732be0fe11e225f0b38e2099f103910542dc4d86232a24a94d073ed3c9555"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/ChangePassword.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/ChangePassword.java",
+    "base_sha256": "eadcd013f1cae334da03daa5b9ec8ebd8c25a78f9384c053c35d90fe6d457e0b",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/ChangePassword.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c875adf49516f54031f8c22d536e0c5e778682facfb074a511208cb80f9416e9"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/ChatAdmin.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/ChatAdmin.java",
+    "base_sha256": "d19d216e239423fd0fbe0adcc37407bb38bc405dc522e56ab91ba7c2c1fb3d1c",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/ChatAdmin.java.edits.json",
+    "newline": "crlf",
+    "sha256": "2a8092131d1cef5dfd355d6f8753401ac53c1bdae9c85f7d705ca29417736029"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/ClanHandler.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/ClanHandler.java",
+    "base_sha256": "7a55961785a5a5a83ff8808cc9dbf99037c57c206c3ba0ce59860232fc028466",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/ClanHandler.java.edits.json",
+    "newline": "crlf",
+    "sha256": "1bb3e71d8ca2028ae8b960abbb47ed33d386185080aed427f22a5781ac81ff52"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/ExperienceGain.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/ExperienceGain.java",
+    "base_sha256": "99eb8c389cdeb0a96ef70c6c9869b8dda127e0fa788d8864b9c36193fb5435d3",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/ExperienceGain.java.edits.json",
+    "newline": "crlf",
+    "sha256": "7fbbdb72be35f046ddc668bddd61c39b91149f90795eaa450ff4764dfbbf5039"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/OfflinePlay.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/OfflinePlay.java",
+    "base_sha256": "29e2e0dc493b3f47050f5cc1af36b18e2b6ca1790d00df5907ed93850784c8ad",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/OfflinePlay.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c4d96e83ff0ae2936c8be85e08c208605bbb5fe982ce2a9af297cd6a8403dc8b"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/Online.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/Online.java",
+    "base_sha256": "47cc255771a6102500bd39514b1addb94465295de462d1b2de8b889cf6ecee62",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/Online.java.edits.json",
+    "newline": "crlf",
+    "sha256": "aac049f5be8b818816b85fb89c1999f55e806fc4b7e68b1bb3ae28a2328f0686"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/Premium.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/Premium.java",
+    "base_sha256": "c59980416e97de75ac85fa8727c20d3149a1ec4f60e8c91222fe838807f52b35",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/Premium.java.edits.json",
+    "newline": "crlf",
+    "sha256": "68a2e9eeba35dec5a12e177da015efff648db71acb05ee9060b7fb8d6860baf2"
+  },
+  "game/data/scripts/handlers/chat/commands/voiced/Wedding.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/voiced/Wedding.java",
+    "base_sha256": "457873912fc1b991274070b72033c7688cde06f23af538bcadf7bf98d055e68a",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/chat/commands/voiced/Wedding.java.edits.json",
+    "newline": "crlf",
+    "sha256": "fbb392eb6469561d44964bab5448be64d9adb08a647122c6c0f2dc18e251c8a6"
+  },
+  "game/data/scripts/handlers/skill/effects/Fishing.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/skill/effects/Fishing.java",
+    "base_sha256": "3de48e0d90d30c5cf5fafaaaea5af1abc97781d795025b4ada8658771045b899",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/skill/effects/Fishing.java.edits.json",
+    "newline": "crlf",
+    "sha256": "2b21ed94fc72af8f5609f811b88bef4ee01dba15affc79d8b8b542ecf4b0f186"
+  },
+  "game/data/scripts/handlers/skill/effects/GiveRecommendation.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/skill/effects/GiveRecommendation.java",
+    "base_sha256": "796ced0a3c3d736c7e06509627fa3d5c37e67c69f4c2bbdcbd9aeba359aa7f13",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/skill/effects/GiveRecommendation.java.edits.json",
+    "newline": "crlf",
+    "sha256": "243e0282ea000dc7b2b5f70bc165675e181d2c013394ffb6eebff5ddb2f02e72"
+  },
+  "game/data/scripts/handlers/skill/effects/Lethal.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/skill/effects/Lethal.java",
+    "base_sha256": "680103e1a63497a0bd1a35ec43b5f4367197e1fa04c05aeb492449c4fb8793d3",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/skill/effects/Lethal.java.edits.json",
+    "newline": "crlf",
+    "sha256": "c882e522314d2b188aafc32f64b91faf9b256a75c1e1d7409e7f3ea479e94c0c"
+  },
+  "game/data/scripts/handlers/skill/effects/MagicalDamageMp.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/skill/effects/MagicalDamageMp.java",
+    "base_sha256": "12c8dbec7510b598262cd3e2475a60458caf9ea9718678bb9eb4bc4299fe1170",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/skill/effects/MagicalDamageMp.java.edits.json",
+    "newline": "crlf",
+    "sha256": "2880ca4cd9ad1406dd7964c6abe5e46a626dacddbede2df606694b82e6201f97"
+  },
+  "game/data/scripts/handlers/skill/targets/PcBody.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/skill/targets/PcBody.java",
+    "base_sha256": "16fbb255b552cfd743eb7229da6c847e58e790f716c6887a1834a13f5a481a33",
+    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/skill/targets/PcBody.java.edits.json",
+    "newline": "crlf",
+    "sha256": "def2b38cc698df77117505872d35ec537278b775b3a24e8198daf0fba041cab4"
+  },
+  "game/data/scripts/quests/Q00259_RequestFromTheFarmOwner/Q00259_RequestFromTheFarmOwner.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/quests/Q00259_RequestFromTheFarmOwner/Q00259_RequestFromTheFarmOwner.java",
+    "base_sha256": "1c4e4f4f30f25db2f378903acf06cc5fc06a46431cc10b93cbe4c2a3d0c711d9",
+    "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00259_RequestFromTheFarmOwner/Q00259_RequestFromTheFarmOwner.java.edits.json",
+    "newline": "crlf",
+    "sha256": "8740da96513c18bf4d6d8a1c46a0c529e7db95f9c481d7f9d846d3375a7e7e2c"
+  },
+  "game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java",
+    "base_sha256": "3952173670dba490e35a781ce9d368128ec284a6955e8d10b86243f65ec8a5e8",
+    "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java.edits.json",
+    "newline": "crlf",
+    "sha256": "5d5cbf00835efb61e198b858d3ce6b878893e7fdf212d316bb5160bc1500e7d7"
+  },
+  "game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java",
+    "base_sha256": "d355d0ca42c49ff102acb9fd15f44a8d12b95f86bafe2b58cdcdda09f9667758",
+    "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java.edits.json",
+    "newline": "crlf",
+    "sha256": "8fd4d0bda0e7610db04705dc7cac34ba9fdc1fe3e3d3c7cb6f69425a960c54cc"
+  },
+  "game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java",
+    "base_sha256": "f75cf2f0325915bad86aa4b2d435e4534c808d31e01886394ad0be61a32ea7fe",
+    "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java.edits.json",
+    "newline": "crlf",
+    "sha256": "2d22c24800e7dc7391df793651d7c3ca82fcc8c1edae57d870fd23c32e89111a"
+  },
+  "game/modules/taming/config/module.ini": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/config/module.ini",
+    "sha256": "a8894d886741a311859f45829e589760e147949d874b0216d2727d00267a046f"
+  },
+  "game/modules/taming/database/install.sql": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/database/install.sql",
+    "sha256": "a2d353c3cca83511b206f11fc037261d28363851599ced436876800e27266371"
+  },
+  "game/modules/taming/database/remove.sql": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/database/remove.sql",
+    "sha256": "50b2fbf0b9ccd1003b89abaf52e11d92abae642a5fdb8206b7c68d667c59fe86"
+  },
+  "game/modules/taming/data/items/9300-9399.xml": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/data/items/9300-9399.xml",
+    "sha256": "54e5a43a7d9bd2b98acc5c7d3fe7e21cd8fda059b3dfba5df96f291820ae36c3"
+  },
+  "game/modules/taming/data/multisell/9300.xml": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/data/multisell/9300.xml",
+    "sha256": "5545c6dbec09a837a7c55fe0782f23976cc57b563243f1c7b02c6e784bd9585a"
+  },
+  "game/modules/taming/data/skills/custom.xml": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/data/skills/custom.xml",
+    "sha256": "850667ac47e7fca44e4e5b9bac339386a9bb7bf4380c88d3818a592701c1ea6d"
+  },
+  "game/modules/taming/scripts/taming/DynamicPetSummon.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/DynamicPetSummon.java",
+    "sha256": "9f50d471d3d7a4a58f45ef2e25cac1a98175cf8d60c702b98afe308b896c0d65"
+  },
+  "game/modules/taming/scripts/taming/PetProfileGenerator.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/PetProfileGenerator.java",
+    "sha256": "d85679008378938c857d18649f86c09318b7786c932b256389081f1b8b98ed96"
+  },
+  "game/modules/taming/scripts/taming/PetRoster.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/PetRoster.java",
+    "sha256": "56ce8248dc1196966ea44d12701063c90f8cc44045cf088d2de03532406bca6b"
+  },
+  "game/modules/taming/scripts/taming/ResummonPet.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/ResummonPet.java",
+    "sha256": "76f38bd4a3d2148e982468bb42aa9e2be8d67d18a1b198bb61dbdbb3039f895d"
+  },
+  "game/modules/taming/scripts/taming/TameAuraLab.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameAuraLab.java",
+    "sha256": "f9c7d9c7c0fbc81986809508c4bf71d2ae4269404be3e3690e8579806be69104"
+  },
+  "game/modules/taming/scripts/taming/TameAutoCast.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameAutoCast.java",
+    "sha256": "a041dce3de7e4bc07b623ad436ea056427594a9eebd53dde04d740cca1d3c729"
+  },
+  "game/modules/taming/scripts/taming/TameAwakenedProc.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameAwakenedProc.java",
+    "sha256": "22a7433d2e1b4591b3705fc318bdde2989917ba005be276838a4ba8457ddbea3"
+  },
+  "game/modules/taming/scripts/taming/TameCollarSummon.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameCollarSummon.java",
+    "sha256": "9227cbf9513978a6a2d3ae7c4a4536e6bf9965639c710e069dede8bd5e296130"
+  },
+  "game/modules/taming/scripts/taming/TameCollarView.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameCollarView.java",
+    "sha256": "b435631992e7c2858d4d3a21c31f80920b37461817d2469f28a12d14fcb0ece9"
+  },
+  "game/modules/taming/scripts/taming/TameCommandManager.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameCommandManager.java",
+    "sha256": "ba5cb2587f406d766a66b5ba4ea782a6b7f0ba92b046ad785756b1008555b5cb"
+  },
+  "game/modules/taming/scripts/taming/TameDiagCommand.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameDiagCommand.java",
+    "sha256": "dc2818a3fb6430f858b4c029517a51d96090002abc3190d55cd31cd80a8c5180"
+  },
+  "game/modules/taming/scripts/taming/TameEquipmentCatalog.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameEquipmentCatalog.java",
+    "sha256": "7d033c0598a91c30041186467dfe2eb4337f37494d8f9665585ff7adba29d23e"
+  },
+  "game/modules/taming/scripts/taming/TameEquipmentManager.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameEquipmentManager.java",
+    "sha256": "0b0ee0ba464baa2c2b084e0d34de6a352a21cc098f7015819df5f444fe61aef0"
+  },
+  "game/modules/taming/scripts/taming/TameExperienceShare.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameExperienceShare.java",
+    "sha256": "a464963f20923a5caf6acc9c2ca0f61b071886aaa58ac2a1d1169bac222fd0aa"
+  },
+  "game/modules/taming/scripts/taming/TameFood.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameFood.java",
+    "sha256": "3b8665fd3d7d71b7a2901403083a64666b3bc78b199376b19b285f51b32b877f"
+  },
+  "game/modules/taming/scripts/taming/TameForge.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameForge.java",
+    "sha256": "de747370ab060037f3e68ea9bc605f3c260bb8e95b75e4e947a56adcb97218f4"
+  },
+  "game/modules/taming/scripts/taming/TameGearVault.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameGearVault.java",
+    "sha256": "2822ae80863cebf53532ad7438533d8744b184af4a2d22d39f11cf056beed546"
+  },
+  "game/modules/taming/scripts/taming/TameIdentity.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameIdentity.java",
+    "sha256": "0db118cfe61e25472cf645a13405b7f3aa964d915eb5b04295aa17fbb988bfb6"
+  },
+  "game/modules/taming/scripts/taming/TameLegacyShortcutGrant.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameLegacyShortcutGrant.java",
+    "sha256": "97d179729289a10e7f17c31de64a0d19cc146680db45f09f677994d441daccf1"
+  },
+  "game/modules/taming/scripts/taming/TameLevelCap.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameLevelCap.java",
+    "sha256": "bdf3a6969542c44c3396b7114a317cbc0926a73580d08fd0ece159795056fcf2"
+  },
+  "game/modules/taming/scripts/taming/TameMonster.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameMonster.java",
+    "sha256": "40f388b466f5ea10a6b709992ba42e16743f1a5c97955a9e12e75ea6e8fc582f"
+  },
+  "game/modules/taming/scripts/taming/TamePetDataRegistry.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TamePetDataRegistry.java",
+    "sha256": "dd524e86693200ec95304bcdf04f51839ce8e8c0fe1b566b3b5da2b6773d6b48"
+  },
+  "game/modules/taming/scripts/taming/TamePlayerDamageSkills.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TamePlayerDamageSkills.java",
+    "sha256": "9a1ab8c1f9e63281fc3ee2d0c9af8a067a465ea6e8caef83a701fa7679fffea6"
+  },
+  "game/modules/taming/scripts/taming/TameProfile.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameProfile.java",
+    "sha256": "c3edb8fc3e102c78101ebd668c615bfe51b6090d45f368e1b6413760f7e28241"
+  },
+  "game/modules/taming/scripts/taming/TameProfileCommand.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameProfileCommand.java",
+    "sha256": "89d6763b90c7f3a4e2dbf6ac5c496cecebab9ebc99022ba13874d989cf297dff"
+  },
+  "game/modules/taming/scripts/taming/TameProfileFactory.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameProfileFactory.java",
+    "sha256": "9ef27f31ce5ce1899de8f49f4d8ab852db12cc019dd385209108f5de52c0300b"
+  },
+  "game/modules/taming/scripts/taming/TameProfileRepository.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameProfileRepository.java",
+    "sha256": "0d28de16a2f5fcf1c9715c9983cabdde1f7117e9b1673a1f9b46623227ff77b8"
+  },
+  "game/modules/taming/scripts/taming/TameRaceAffinity.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameRaceAffinity.java",
+    "sha256": "f42de6d3e74d1b4bb7c0993a0eca91367a12756caf560041a4b93690ccc60d7d"
+  },
+  "game/modules/taming/scripts/taming/TameReagentShop.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameReagentShop.java",
+    "sha256": "e5080206e3d84ebfd92a31f5e80bdf07de805cfb6e4196b2872f2ccad413c838"
+  },
+  "game/modules/taming/scripts/taming/TameSkillAura.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameSkillAura.java",
+    "sha256": "2523856ce0458a88915f7fd474a2cb40b9909ad58d9fa3e7b14666a2193efdb7"
+  },
+  "game/modules/taming/scripts/taming/TameSkillBar.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameSkillBar.java",
+    "sha256": "5b71277e6e99f7dbd34ec2ca49f480f575d2fe5486321c73d459df453891703c"
+  },
+  "game/modules/taming/scripts/taming/TameSkillPolicy.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameSkillPolicy.java",
+    "sha256": "0e0a05948fd4ee899172cfe090845502d14499ed10e4bf6c38d548562e887eb5"
+  },
+  "game/modules/taming/scripts/taming/TameStoreCatalogue.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameStoreCatalogue.java",
+    "sha256": "62c40d290d7a218dff44e62b7058c7d706125b3cbf1ebed5c7554cc80e72cc52"
+  },
+  "game/modules/taming/scripts/taming/TameVietnamese.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameVietnamese.java",
+    "sha256": "dd91a7a0b846f1ab10da9fdda8086862bec05d452c218df5a2cca3f9163b0873"
+  },
+  "game/modules/taming/scripts/taming/TameVisual.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TameVisual.java",
+    "sha256": "e4a1a9e8fa0acbea41362da8eb1db6f47dedafe72673c8c55059307a23317636"
+  },
+  "game/modules/taming/scripts/taming/TamingData.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TamingData.java",
+    "sha256": "cebbf98b9ddc16eb6c54a54bc9d4c0e2f2eeb633ca718cd683d5a3fd613e8edd"
+  },
+  "game/modules/taming/scripts/taming/TamingEntry.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TamingEntry.java",
+    "sha256": "4b70c2f68ba7298293f6dbabfddaf534748225dddf35eec588dc5bd9b73f762c"
+  },
+  "game/modules/taming/scripts/taming/TamingManager.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TamingManager.java",
+    "sha256": "2b7bdb973e345f7862cf542a293c463e45344159e35657637b8026d502f0ec6f"
+  },
+  "game/modules/taming/scripts/taming/TamingModule.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/scripts/taming/TamingModule.java",
+    "sha256": "1943f89a45fdf0d65b3c8c41b811a3f2f8b8cda6bb0e8d5a965c1edaf4a4ce47"
+  },
+  "game/modules/taming/module.json": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/modules/taming/module.json",
+    "sha256": "07bfc9dae2354f37b1be95359a6d914392f6ca82be97a7859c3142452ca1a3d6"
+  },
+  "game/modules/hello-world/config/module.ini": {
+    "kind": "text",
+    "asset": "fixtures/game/modules/hello-world/config/module.ini",
+    "sha256": "0c7961403b7068130b8267b16e17e9de4a6a7b09247bbd3ec6ede4037b94c50a"
+  },
+  "game/modules/custom-item/config/module.ini": {
+    "kind": "text",
+    "asset": "fixtures/game/modules/custom-item/config/module.ini",
+    "sha256": "bdbb784982d5c2790b527efaf58ea50e1f7de179e97a58860bb006194da2bd98"
+  }
+}

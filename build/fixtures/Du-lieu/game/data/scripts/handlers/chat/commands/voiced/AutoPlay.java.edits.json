@@ -1,0 +1,140 @@
+[
+  {
+    "start": 173,
+    "end": 174,
+    "old_sha256": "10c367530f1cabf2261658a753bfac7b488e9dbc27d8c99c9d9bcb3fb187dada",
+    "text": "\t\t\tplayer.sendMessage(\"Chỉ huy này chỉ có sẵn cho người chơi cao cấp.\");\n"
+  },
+  {
+    "start": 270,
+    "end": 271,
+    "old_sha256": "f971b1b85e1a5a4f3567403c45f33191c9ac30587e84018ca7230b02cb7f0221",
+    "text": "\t\t\t\tcontent = content.replace(\"%skill_button%\", AutoPlayConfig.ENABLE_AUTO_SKILL ? \"<br><table width=295><tr><td height=31><center><button action=\\\"bypass voice .playskills\\\" value=\\\"Kỹ năng\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></center></td></tr></table>\" : \"\");\n"
+  },
+  {
+    "start": 272,
+    "end": 273,
+    "old_sha256": "9b0786b43831ca107e562219e326e0442388e390631f371dcfc405762fbe217c",
+    "text": "\t\t\t\tcontent = content.replace(\"%potion_button%\", AutoPlayConfig.ENABLE_AUTO_POTION ? \"<br><table><tr><td height=31><center><button action=\\\"bypass voice .playpotion\\\" value=\\\"Healing Potion\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></center></td></tr></table><table width=295><tr><td height=31><center><table width=150><tr><td width=120><font color=\\\"CDB67F\\\">HP Phần trăm (%percent%)</font></td><td><edit var=\\\"percentbox\\\" width=30 height=13></td><td><button value=\\\"Áp dụng\\\" action=\\\"bypass voice .play percent $percentbox\\\" width=65 height=21 back=\\\"L2UI_ch3.smallbutton2_over\\\" fore=\\\"L2UI_ch3.smallbutton2\\\"></td></tr></table></center></td></tr></table>\" : \"\");\n"
+  },
+  {
+    "start": 277,
+    "end": 278,
+    "old_sha256": "b12eb7f8b1904fd436067cd796c3460684e38c8824e6d581efb3cc236e6f1cfa",
+    "text": "\t\t\t\t\tcontent = content.replace(\"%status_button%\", \"<table width=295><tr><td height=31><center><button action=\\\"bypass voice .play stop\\\" value=\\\"Ngừng đi.\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></center></td></tr></table>\");\n"
+  },
+  {
+    "start": 281,
+    "end": 282,
+    "old_sha256": "b4450441ab4a1872785231c8968be76558136a683d0fab97585c13efd6babcd4",
+    "text": "\t\t\t\t\tcontent = content.replace(\"%status_button%\", \"<table width=295><tr><td height=31><center><button action=\\\"bypass voice .play start\\\" value=\\\"Bắt đầu\\\" width=95 height=21 back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></center></td></tr></table>\");\n"
+  },
+  {
+    "start": 430,
+    "end": 431,
+    "old_sha256": "a2ff8f4a4b302140a55d12387687e748529e2ba895d60e131eaa174ac9e151db",
+    "text": "\t\t\t\t\tsb.append(\"<center><br>Không tìm thấy kỹ năng.<br></center>\");\n"
+  },
+  {
+    "start": 454,
+    "end": 455,
+    "old_sha256": "4f5c93613ced193ad41a5805529078ec881d1905cafff330fec08b25f89b4700",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=left width=70><a action=\\\"bypass voice .playskills \" + (page - 1) + \"\\\"><font color=\\\"CDB67F\\\">Trước</font></a></td>\");\n"
+  },
+  {
+    "start": 458,
+    "end": 459,
+    "old_sha256": "3712b2bd2622085c6e831be61363a32a0ee7508973e26c3b3d2d64614f3d7857",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=left width=70><font color=\\\"B09878\\\">Trước</font></td>\");\n"
+  },
+  {
+    "start": 460,
+    "end": 461,
+    "old_sha256": "6d8c9092b45faa7ec53bacf0f304beb5b62cbf00c0f684e4983edc84093f8f28",
+    "text": "\t\t\t\t\tsb.append(\"<td align=center width=100>Page \" + page + \" của \" + max + \"</td>\");\n"
+  },
+  {
+    "start": 463,
+    "end": 464,
+    "old_sha256": "528474df21231353c5b8bda7ed091c7354b6394ff482c3971c93c9e78f6f09ea",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=right width=70><a action=\\\"bypass voice .playskills \" + (page + 1) + \"\\\"><font color=\\\"CDB67F\\\">Tiếp</font></a></td>\");\n"
+  },
+  {
+    "start": 467,
+    "end": 468,
+    "old_sha256": "d35f058e11eab4c18502116cba7d20c257d5eba2b8e379f3a81f3a12182d5d59",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=right width=70><font color=\\\"B09878\\\">Tiếp</font></td>\");\n"
+  },
+  {
+    "start": 532,
+    "end": 533,
+    "old_sha256": "664952143bbde83e3b7fa26ff6af9ae39b1ac228d41310b7baac504ca185dacc",
+    "text": "\t\t\t\t\tsb.append(\"<center><br>Không tìm thấy mục nào.<br></center>\");\n"
+  },
+  {
+    "start": 556,
+    "end": 557,
+    "old_sha256": "ef3888fb305be9eb827d8e7d23a9f33c88fd3755649eabed70e8e3f584ba3eef",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=left width=70><a action=\\\"bypass voice .playitems \" + (page - 1) + \"\\\"><font color=\\\"CDB67F\\\">Trước</font></a></td>\");\n"
+  },
+  {
+    "start": 560,
+    "end": 561,
+    "old_sha256": "3712b2bd2622085c6e831be61363a32a0ee7508973e26c3b3d2d64614f3d7857",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=left width=70><font color=\\\"B09878\\\">Trước</font></td>\");\n"
+  },
+  {
+    "start": 562,
+    "end": 563,
+    "old_sha256": "6d8c9092b45faa7ec53bacf0f304beb5b62cbf00c0f684e4983edc84093f8f28",
+    "text": "\t\t\t\t\tsb.append(\"<td align=center width=100>Page \" + page + \" của \" + max + \"</td>\");\n"
+  },
+  {
+    "start": 565,
+    "end": 566,
+    "old_sha256": "c8de3d91faea538ffe4ab7c30a68f3f14ceadfd6b1bd0fbe7011aa0f22d8d1cb",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=right width=70><a action=\\\"bypass voice .playitems \" + (page + 1) + \"\\\"><font color=\\\"CDB67F\\\">Tiếp</font></a></td>\");\n"
+  },
+  {
+    "start": 569,
+    "end": 570,
+    "old_sha256": "d35f058e11eab4c18502116cba7d20c257d5eba2b8e379f3a81f3a12182d5d59",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=right width=70><font color=\\\"B09878\\\">Tiếp</font></td>\");\n"
+  },
+  {
+    "start": 634,
+    "end": 635,
+    "old_sha256": "c8c4089e722e8b328fa586be79a6066fd0ae28ba231e31f7711253995edc0037",
+    "text": "\t\t\t\t\tsb.append(\"<center><br>Không tìm thấy thuốc.<br></center>\");\n"
+  },
+  {
+    "start": 658,
+    "end": 659,
+    "old_sha256": "b2d919bbbc54b56936439789c315acae64f5a9cbd415de05cb34fd3f186cdbab",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=left width=70><a action=\\\"bypass voice .playpotion \" + (page - 1) + \"\\\"><font color=\\\"CDB67F\\\">Trước</font></a></td>\");\n"
+  },
+  {
+    "start": 662,
+    "end": 663,
+    "old_sha256": "3712b2bd2622085c6e831be61363a32a0ee7508973e26c3b3d2d64614f3d7857",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=left width=70><font color=\\\"B09878\\\">Trước</font></td>\");\n"
+  },
+  {
+    "start": 664,
+    "end": 665,
+    "old_sha256": "6d8c9092b45faa7ec53bacf0f304beb5b62cbf00c0f684e4983edc84093f8f28",
+    "text": "\t\t\t\t\tsb.append(\"<td align=center width=100>Page \" + page + \" của \" + max + \"</td>\");\n"
+  },
+  {
+    "start": 667,
+    "end": 668,
+    "old_sha256": "fc814c31a133f7c387dadefe19b87aa91de0bb0c15247bf28a09bc502aa71346",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=right width=70><a action=\\\"bypass voice .playpotion \" + (page + 1) + \"\\\"><font color=\\\"CDB67F\\\">Tiếp</font></a></td>\");\n"
+  },
+  {
+    "start": 671,
+    "end": 672,
+    "old_sha256": "d35f058e11eab4c18502116cba7d20c257d5eba2b8e379f3a81f3a12182d5d59",
+    "text": "\t\t\t\t\t\tsb.append(\"<td align=right width=70><font color=\\\"B09878\\\">Tiếp</font></td>\");\n"
+  }
+]

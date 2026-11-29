@@ -1,0 +1,26 @@
+[
+  {
+    "start": 55,
+    "end": 56,
+    "old_sha256": "904d84ec5b453dcc6a981c8ce3ed99941398e4631ecf0d93f5b0ad3cad97ce07",
+    "text": "\t\t\t\tplayer.sendMessage(\"Sử dụng: //record_route <name>  (ví dụ: //record_route gludio_market)\");\n"
+  },
+  {
+    "start": 65,
+    "end": 67,
+    "old_sha256": "5f4f3b1cbabdf37be14abf6f020583ddb02cd4ea20df1b926fb4385e3e9e14e3",
+    "text": "\t\t\tplayer.sendMessage(\"Đang ghi '\" + name + \"'. Đi theo con đường, sau đó gõ //stop_route.\");\n\t\t\tplayer.sendMessage(\"Một điểm đi được lưu mỗi 150 đơn vị. Điểm đầu tiên: \" + player.getX() + \", \" + player.getY() + \", \" + player.getZ());\n"
+  },
+  {
+    "start": 82,
+    "end": 83,
+    "old_sha256": "c98511beb9882a74931d5fb19d901f2e654858027e558d626579bf0e711aa9cf",
+    "text": "\t\t\t\tplayer.sendMessage(\"Vẫn chưa lưu đường đi.\");\n"
+  },
+  {
+    "start": 86,
+    "end": 87,
+    "old_sha256": "275b540f12a7b53c423350f88f70eb4549b3d5567fde86cf772443c696c3c4d3",
+    "text": "\t\t\t\tplayer.sendMessage(\"Đường đi đã lưu (\" + names.size() + \"): \" + String.join(\", \", names));\n"
+  }
+]

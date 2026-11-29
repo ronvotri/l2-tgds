@@ -1,0 +1,26 @@
+[
+  {
+    "start": 73,
+    "end": 74,
+    "old_sha256": "c75ec0384cf86f088ebb64b161a634679b7e844f23d2fb23b2b9908b29a8b590",
+    "text": "\t\t\t\t\tString text = \"<html><body><center>kỹ năng học:</center><br>\";\n"
+  },
+  {
+    "start": 77,
+    "end": 78,
+    "old_sha256": "e9113d22d714f5f62695a67311a6683158658701854f43185efda13f2f8b2b5b",
+    "text": "\t\t\t\t\t\ttext += \"kỹ năng của lớp cậu là dễ học nhất.<br>kỹ năng của một lớp khác của chủng tộc của anh thì khó hơn một chút.<br>kỹ năng cho các lớp của một chủng tộc khác là cực kỳ khó.<br>Nhưng điều khó khăn nhất để học là  \" + charType + \"kỹ năng!<br>\";\n"
+  },
+  {
+    "start": 100,
+    "end": 101,
+    "old_sha256": "7f6c7b0173bf258c03c6c335b3326b1987919bd165f2ff08f5e80bcf2c83d566",
+    "text": "\t\t\t\t\t\t\t\ttext += \"<a action=\\\"bypass -h npc_%objectId%_SkillList \" + cid.getId() + \"\\\">Học \" + cid + \"Lớp kỹ năng</a><br>\\n\";\n"
+  },
+  {
+    "start": 111,
+    "end": 112,
+    "old_sha256": "dd57d7d8a2f2595a5c5200062bfd517e8f469718308fe8833d293c43b733ee2c",
+    "text": "\t\t\t\t\t\ttext += \"Không phải kỹ năng.<br>\";\n"
+  }
+]

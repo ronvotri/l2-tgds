@@ -1,0 +1,92 @@
+[
+  {
+    "start": 579,
+    "end": 580,
+    "old_sha256": "5f1af2b9ddaeffb16faba436c28d3e966be86ef2bf0c21d5676577f15175f212",
+    "text": "\t\t\t\tplayer.sendMessage(\"Anh đã bị đuổi vì không hoạt động.\");\n"
+  },
+  {
+    "start": 647,
+    "end": 648,
+    "old_sha256": "2b0780f729376d30674463b2e4563a447b6cb4eb91a6b44a59324f229cd6c0fa",
+    "text": "\t\t\tplayer.sendMessage(\"Bạn đã đăng ký cho sự kiện này.\");\n"
+  },
+  {
+    "start": 653,
+    "end": 654,
+    "old_sha256": "e72f900fd1c7fb08da9fef510c371c8f41b507b152136d1fc4231a4e18b5a68c",
+    "text": "\t\t\tplayer.sendMessage(\"cấp của anh quá thấp để tham gia.\");\n"
+  },
+  {
+    "start": 659,
+    "end": 660,
+    "old_sha256": "54b48f58a932e6017fdbcaf1be8be2e733d0dd07a81dfed659ee62532349ed4b",
+    "text": "\t\t\tplayer.sendMessage(\"cấp của anh quá cao để tham gia.\");\n"
+  },
+  {
+    "start": 665,
+    "end": 666,
+    "old_sha256": "06f46dfe465aa8bc279e0c0692bd1682acc2face85017a38695d333308f10d31",
+    "text": "\t\t\tplayer.sendMessage(\"Bạn đã đăng ký vào một sự kiện.\");\n"
+  },
+  {
+    "start": 671,
+    "end": 672,
+    "old_sha256": "420e3561c77d66a541eaa81eb9ca8b1393abd5b54cd46bae8f73ed1d6471d408",
+    "text": "\t\t\tplayer.sendMessage(\"Có quá nhiều người chơi đăng ký tham gia sự kiện.\");\n"
+  },
+  {
+    "start": 677,
+    "end": 678,
+    "old_sha256": "674ac4e60140af897c4f53c4ddf6c874a0c8587a0786b434ee6d60931d48a3c4",
+    "text": "\t\t\tplayer.sendMessage(\"Bạn không thể đăng ký vào sự kiện khi đang bay.\");\n"
+  },
+  {
+    "start": 683,
+    "end": 685,
+    "old_sha256": "372072dba23d01b1ff9df58299e87e76668a3ba928b738e06b00682fe43c96f0",
+    "text": "\t\t\tplayer.sendMessage(\"Có quá nhiều thứ trong túi đồ của anh.\");\n\t\t\tplayer.sendMessage(\"Cố gắng loại bỏ vài thứ.\");\n"
+  },
+  {
+    "start": 690,
+    "end": 692,
+    "old_sha256": "bf0e76466d61c96f8ba6016addd2cecd164ede59d44287ea8cd8cc162504544e",
+    "text": "\t\t\tplayer.sendMessage(\"Trọng lượng của anh đã vượt quá giới hạn bình thường.\");\n\t\t\tplayer.sendMessage(\"Cố gắng loại bỏ vài thứ.\");\n"
+  },
+  {
+    "start": 697,
+    "end": 698,
+    "old_sha256": "d1616b7f31fee3d6caaa8f6ca7262fe1bb5669d7948a5ff627186eeb5de4a70f",
+    "text": "\t\t\tplayer.sendMessage(\"Những người có danh tiếng xấu không thể đăng ký.\");\n"
+  },
+  {
+    "start": 703,
+    "end": 704,
+    "old_sha256": "4d0501f2663ef25f23df85338c3bd9fab715525fcec481f8de146d69a1af0cce",
+    "text": "\t\t\tplayer.sendMessage(\"Anh không thể đăng ký khi đang đấu kiếm.\");\n"
+  },
+  {
+    "start": 709,
+    "end": 710,
+    "old_sha256": "c3500fcf01a5ca8387578feb1b0a802835139a9a8863a915b0e3a5967d34bdbe",
+    "text": "\t\t\tplayer.sendMessage(\"Anh không thể tham gia khi đã đăng ký Olympic.\");\n"
+  },
+  {
+    "start": 715,
+    "end": 716,
+    "old_sha256": "ee8cef1fdf82f7c21e6e26cb766ccc7cc530e57865a3bb9f572cb668b4f0b1b7",
+    "text": "\t\t\tplayer.sendMessage(\"Bạn không thể đăng ký khi đang trong một thực thể.\");\n"
+  },
+  {
+    "start": 721,
+    "end": 722,
+    "old_sha256": "4b76ef4ff28bbfc1340e67c57facc5e93e03510f1890470f58e65bd7b9724f7c",
+    "text": "\t\t\tplayer.sendMessage(\"Anh không thể đăng ký khi đang trên công thành.\");\n"
+  },
+  {
+    "start": 727,
+    "end": 728,
+    "old_sha256": "dd65bae1a2293ae125e9de36988f65f1443d189ff1a814664f20ba956fe241a3",
+    "text": "\t\t\tplayer.sendMessage(\"Anh không thể đăng ký khi đang câu cá.\");\n"
+  }
+]

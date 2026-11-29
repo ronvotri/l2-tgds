@@ -1,0 +1,32 @@
+[
+  {
+    "start": 530,
+    "end": 531,
+    "old_sha256": "44880155b967270a5ccd76d3f11493704b471d641d4570273a9c8ac5cd6e33ce",
+    "text": "\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Bạn không thể hồi sinh Baium khi Baium còn sống!\");\n"
+  },
+  {
+    "start": 544,
+    "end": 545,
+    "old_sha256": "a3ec943323232a7806951e9b386d5977f897f20885763370d0bfb5bea03ccccf",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Hủy cuộc chiến!\");\n"
+  },
+  {
+    "start": 549,
+    "end": 550,
+    "old_sha256": "c4e7d829ee0d3b0b20db983e694361ce1fcccccbca2b3fe0b2dc30fffb7bea94",
+    "text": "\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \"Anh không thể hủy cuộc tấn công ngay bây giờ!\");\n"
+  },
+  {
+    "start": 570,
+    "end": 571,
+    "old_sha256": "ab750ca9737dad733ec7ea875afdf42cc74348866ee25ebd989b84f6763fe791",
+    "text": "\t\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Tất cả các thiên thần đã bị xóa!\");\n"
+  },
+  {
+    "start": 575,
+    "end": 576,
+    "old_sha256": "0f2dc03a219eada550a38f64def41d21f04bd760d0a3bb46df14352df3037277",
+    "text": "\t\t\t\t\tplayer.sendMessage(getClass().getSimpleName() + \": Anh không thể loại bỏ các thiên thần lúc này!\");\n"
+  }
+]

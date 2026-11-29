@@ -1,0 +1,32 @@
+[
+  {
+    "start": 68,
+    "end": 68,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "        if (custom.VietnameseAddress.VietnameseAddress.answer(activeChar, text)) return;\n        final Player wikiBot = World.getInstance().getPlayer(target);\n        if ((wikiBot != null) && PhantomManager.getInstance().isPhantom(wikiBot) && VietnameseCommands.wikiQuestion(text))\n        {\n            activeChar.sendPacket(new CreatureSay(activeChar, type, \"->\" + wikiBot.getName(), text));\n            FakePlayerChatManager.getInstance().handleFriendWhisper(activeChar, wikiBot, text);\n            return;\n        }\n\n"
+  },
+  {
+    "start": 76,
+    "end": 77,
+    "old_sha256": "b205575772561e013c1862bf69b6e06b0152a014b0ea3b466dd28ad3af4afab7",
+    "text": "\t\t\t\t\tFakePlayerChatManager.getInstance().manageChat(activeChar, name, VietnameseCommands.tradeReply(text));\n"
+  },
+  {
+    "start": 98,
+    "end": 99,
+    "old_sha256": "cf69b7dc32b764e46e37d0e29eda2c8c1791151fbe9790ebe88a20936ded5950",
+    "text": "\t\t\t\tFakePlayerChatManager.getInstance().manageChat(activeChar, botName, VietnameseCommands.tradeReply(text));\n"
+  },
+  {
+    "start": 116,
+    "end": 117,
+    "old_sha256": "c4464e28d21a1c2f42bef132e07ccb24b82ac64dabda23fb348e3601ebb3dc21",
+    "text": "\t\t\tfinal String reply = PhantomBuddyManager.getInstance().handleWhisper(activeChar, receiver, VietnameseCommands.order(text));\n"
+  },
+  {
+    "start": 128,
+    "end": 129,
+    "old_sha256": "ca8394f73be83ce30a62ac151afb2d09f62635ae57128ffb58ee757cccfe793c",
+    "text": "\t\t\tfinal String reply = PhantomPartyManager.getInstance().handleWhisper(activeChar, receiver, VietnameseCommands.order(text));\n"
+  }
+]

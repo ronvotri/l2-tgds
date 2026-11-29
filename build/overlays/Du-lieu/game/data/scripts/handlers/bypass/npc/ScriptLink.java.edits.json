@@ -1,0 +1,14 @@
+[
+  {
+    "start": 144,
+    "end": 145,
+    "old_sha256": "6d70458e94b78772d73348c7e99f4685c5a2975d414780a427492c6447db59fc",
+    "text": "\t\t\t\t\tsb.append(\"<a action=\\\"bypass Script Q00118_ToLeadAndBeLed sponsor\\\">[\" + quest.getDescription() + state + \" (Nhà tài trợ)]</a><br>\");\n"
+  },
+  {
+    "start": 148,
+    "end": 149,
+    "old_sha256": "5d4eb2f5755e73ad4f91237627db4e0082302a0ac4350898c28726324a6f5bb3",
+    "text": "\t\t\t\t\tsb.append(\"<a action=\\\"bypass Script Q00123_TheLeaderAndTheFollower sponsor\\\">[\" + quest.getDescription() + state + \" (Nhà tài trợ)]</a><br>\");\n"
+  }
+]

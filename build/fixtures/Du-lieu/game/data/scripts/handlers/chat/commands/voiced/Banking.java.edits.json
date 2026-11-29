@@ -1,0 +1,32 @@
+[
+  {
+    "start": 41,
+    "end": 42,
+    "old_sha256": "9aa1132f323e76dbe1f7d40768b736b75c99859de257810a688856bd169a0139",
+    "text": "\t\t\tactiveChar.sendMessage(\".deposit (\" + BankingConfig.BANKING_SYSTEM_ADENA + \" Adena = \" + BankingConfig.BANKING_SYSTEM_GOLDBARS + \" Goldbar) / .withdraw (\" + BankingConfig.BANKING_SYSTEM_GOLDBARS + \" Vàng. \" + BankingConfig.BANKING_SYSTEM_ADENA + \" Adena)\");\n"
+  },
+  {
+    "start": 54,
+    "end": 55,
+    "old_sha256": "48da284b768d3e39f6a8d944d8ba0fb771249ed8633719028443039b866dcb81",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Cảm ơn, giờ anh đã có \" + BankingConfig.BANKING_SYSTEM_GOLDBARS + \" Goldbar(s), và \" + BankingConfig.BANKING_SYSTEM_ADENA + \" ít Adena.\");\n"
+  },
+  {
+    "start": 58,
+    "end": 59,
+    "old_sha256": "dbba40dca93413e3ff7a5aa08f1ff9232a5cbeab0e925ef49290d805fd152a2e",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Bạn không có đủ Adena để chuyển đổi thành vàng, bạn cần \" + BankingConfig.BANKING_SYSTEM_ADENA + \" Adena.\");\n"
+  },
+  {
+    "start": 72,
+    "end": 73,
+    "old_sha256": "6b84a9326ddd154392d958581ed5928d7936eab4d0fb395d4f3248c54a8b48d4",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Cảm ơn, giờ anh đã có \" + BankingConfig.BANKING_SYSTEM_ADENA + \" Adena, và \" + BankingConfig.BANKING_SYSTEM_GOLDBARS + \" giảm thước vàng.\");\n"
+  },
+  {
+    "start": 76,
+    "end": 77,
+    "old_sha256": "4064d248b3f9e10f12069a3fb58ca424741775aef2b6b1a23891b083828d6ad3",
+    "text": "\t\t\t\tactiveChar.sendMessage(\"Cậu không có bất kỳ thanh vàng nào để biến thành \" + BankingConfig.BANKING_SYSTEM_ADENA + \" Adena.\");\n"
+  }
+]

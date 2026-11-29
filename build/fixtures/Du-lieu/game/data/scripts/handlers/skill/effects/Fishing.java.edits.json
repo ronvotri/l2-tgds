@@ -1,0 +1,8 @@
+[
+  {
+    "start": 80,
+    "end": 81,
+    "old_sha256": "8d9b02b06c53eb02ddb783212afc44e9e4b783c99297ccaf8bc2dcd8cd9b1d8a",
+    "text": "\t\t\tplayer.sendMessage(\"Fishing bị tắt!\");\n"
+  }
+]
