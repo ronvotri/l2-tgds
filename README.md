@@ -2,17 +2,17 @@
 
 > Kho tài liệu tiếng Việt để **theo dõi Living Worlds**, bảo vệ dự án **Việt hóa Lineage II**, thử nghiệm AI bot và chuẩn bị cho việc phát triển tiếp bằng GitHub/Codex.
 >
-> **Cập nhật tài liệu:** 2026-11-28. **Đây không phải source code chính thức của Living Worlds**, cũng không chứa client game, bản quyền tài nguyên, database hay bản sao save.
+> **Cập nhật tài liệu:** 2026-11-30. **Đây không phải source code chính thức của Living Worlds**, cũng không chứa client game, bản quyền tài nguyên, database hay bản sao save.
 
 ## Build patch bằng Codex Cloud
 
-Đã có nguồn Việt hóa/mod và quy trình GitHub Actions dựng patch cộng dồn, tự kiểm tra rồi phát hành ZIP tải trực tiếp. [Tải patch](https://github.com/ronvotri/l2-tgds/releases) · [Hướng dẫn Cloud/build](docs/CLOUD-BUILD.md) · [QA build/phát hành thật](docs/CLOUD-BUILD-QA-2026-11-29.md). Không cần truy cập máy chủ của chủ dự án. Nền build hiện tại 1.0.4.1 / v0.5.3; đây là quy trình dựng lại, không phải bản gameplay mới.
+Đã có nguồn Việt hóa/mod và quy trình GitHub Actions dựng patch cộng dồn, tự kiểm tra rồi phát hành ZIP tải trực tiếp. [Tải patch](https://github.com/ronvotri/l2-tgds/releases) · [Hướng dẫn Cloud/build](docs/CLOUD-BUILD.md) · [QA build/phát hành thật](docs/CLOUD-BUILD-QA-2026-11-29.md). Không cần truy cập máy chủ của chủ dự án. Nền hiện tại **1.0.5 / v0.5.6**, đã build/phát hành và kiểm tra lại artifact. Xem [QA/phát hành 1.0.5](docs/RELEASE-SHARE-1.0.5.md).
 
 ## Bản chia sẻ hiện tại
 - **1.0**: ZIP đầy đủ bất biến, nền Living Worlds v0.4.5.
-- **1.0.4.1 mới nhất**: sau 1.0.34, patch cộng dồn lên Living Worlds v0.5.3; sửa quest Clan/Coins of Magic, chợ bot, lệnh mới, sửa tên class GM, buff/Dance/Sing mặc định 2 giờ với bảng chỉnh thời lượng và giữ Việt hóa/AI/save.
-- Có **1.0–1.0.4 chỉ cài patch 1.0.4.1**, không cần chuỗi patch trung gian.
-- [Nội dung/QA](docs/RELEASE-SHARE-1.0.4.1.md) · [Metadata/checksum](releases/1.0.4.1.json) · [Thông báo group](announcements/1.0.4.1.txt).
+- **1.0.5 mới nhất**: Living Worlds v0.5.6; sửa bot kẹt chuyển nghề/bãi săn và Dance/Sing trong trận, cập nhật wiki/lệnh hat lai/nhay lai, sửa menu thời lượng buff. Giữ mặc định 120 phút, Việt hóa, AI và cấu hình/save. Map Classic P110 là asset riêng.
+- Có **1.0–1.0.4.1 chỉ cài patch 1.0.5**, không cần chuỗi patch trung gian.
+- [Nội dung/QA](docs/RELEASE-SHARE-1.0.5.md) · [Metadata/checksum](releases/1.0.5.json) · [Thông báo group](announcements/1.0.5.txt).
 - GitHub lưu docs/công cụ/checksum; ZIP game/AI và save phân phối riêng. [Luật nhặt đồ](docs/BOT-LOOT.md).
 
 ## Nghiên cứu upstream mới — v0.5.0–v0.5.2 (2026-11-28)

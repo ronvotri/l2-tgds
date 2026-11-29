@@ -4,12 +4,12 @@ Headless Edge test with the real released HTML + config bridge + Flask config se
 
 Inputs:
 - Actual [1.0.4.1 cloud patch](https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.4.1-build-3/L2-VietHoa-Patch-1.0-len-1.0.4.1.zip), SHA256 `6301480af4a924a08ca8d5b3e177c830c77083b7ab39c379520a3274b256d901`.
-- Official v0.5.3 patch archive from `build/sources.lock.json` (hash checked).
+- Official patch archive for the currently pinned version from `build/sources.lock.json` (hash checked).
 - Python with Flask 3.1.3; Node.js; Edge installed. `L2_TEST_PYTHON` may select a test Python interpreter.
 
 ```sh
 npm ci --prefix tests/config-buffduration
-python tests/config-buffduration/prepare.py --release path/to/released.zip --upstream path/to/official-v053.zip --out .ui-test
+python tests/config-buffduration/prepare.py --release path/to/released.zip --upstream path/to/official-current-patch.zip --out .ui-test
 node tests/config-buffduration/run.cjs .ui-test
 ```
 

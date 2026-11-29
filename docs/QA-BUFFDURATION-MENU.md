@@ -1,4 +1,6 @@
-# Thời lượng buff bị thiếu trong menu World — review only
+# Thời lượng buff bị thiếu trong menu World
+
+[UPDATE 30/11/2026] Đã gộp và phát hành trong 1.0.5 / v0.5.6 theo yêu cầu chủ dự án. Phần review-only bên dưới ghi lại trạng thái lúc sửa 1.0.4.1.
 
 [OBSERVED 2026-11-29] Repo main kiểm tra: `7ae9eb6913e01b726521975ad253cd99115e8675`. Tái hiện trên ZIP 1.0.4.1 phát hành thật: SHA256 `6301480af4a924a08ca8d5b3e177c830c77083b7ab39c379520a3274b256d901` ([nguồn](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.4.1-build-3)). Không phát hành bản mới, không cài lên máy chủ đang chơi.
 

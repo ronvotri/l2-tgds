@@ -1,8 +1,8 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
-## Mốc hiện tại và build Cloud — 29/11/2026
+## Mốc hiện tại và build Cloud — 30/11/2026
 
-1.0.4.1 / Living Worlds v0.5.3. Đọc [CLOUD-BUILD.md](docs/CLOUD-BUILD.md) và chạy workflow Build Vietnamese update. Nguồn/delta/fixture trong build/, công cụ trong tools/; không phụ thuộc E: hoặc private model/save. Các mốc latest/pending bên dưới là lịch sử. Giữ full1.0 và artifact cũ; không ghi checksum artifact dựng lại vào release đã phát hành. Các kiểm tra native/script/installer không thay kiểm tra client gameplay.
+1.0.5 / Living Worlds v0.5.6, đã build/phát hành qua GitHub Actions 46288186606. Menu buff đã gộp, mặc định 120 phút và map P110 đính kèm riêng. Xem docs/RELEASE-SHARE-1.0.5.md và releases/latest-build.json. Đọc [CLOUD-BUILD.md](docs/CLOUD-BUILD.md) và chạy workflow Build Vietnamese update. Nguồn/delta/fixture trong build/, công cụ trong tools/; không phụ thuộc E: hoặc private model/save. Các mốc latest/pending bên dưới là lịch sử. Giữ full1.0 và artifact cũ; không ghi checksum artifact dựng lại vào release đã phát hành. Các kiểm tra native/script/installer không thay kiểm tra client gameplay.
 
 
 ## Ưu tiên nghiên cứu mới 2026-11-28 — Living Worlds v0.5.0–v0.5.2 [UPSTREAM / NOT RUN]

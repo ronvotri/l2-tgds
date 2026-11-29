@@ -31,3 +31,9 @@ Phần Việt hóa/tùy chỉnh:
 Chạy biên dịch toàn bộ script, xác minh hook/class, alias Việt/Anh và wiki không dùng model, XML/quest action, installer cài/nâng/cài lặp/giữ cấu hình/rollback, cùng server/MariaDB trống riêng với native loot và buff probes. Test trình duyệt menu/lưu buff được ghi ở [QA menu](QA-BUFFDURATION-MENU.md).
 
 Không coi compile/native smoke là đã chơi thử Classic, hoàn thành mọi quest, kiểm tra bot lên cấp 50 lâu dài hoặc inference model AI. Classic map đã kiểm tra CRC/checksum/phạm vi tệp; chưa xác minh bằng mắt trong client. Bản game đang chơi được nâng bằng installer sau khi người dùng cài patch; build/phát hành không tự mở hoặc ghi database đang chơi.
+
+## Kết quả phát hành đã xác nhận — 30/11/2026
+
+[OBSERVED] [Workflow 46288186606](https://github.com/ronvotri/l2-tgds/actions/runs/46288186606): build và publish đều success. Đã tải lại ZIP, CRC và toàn bộ hash 236 payload khớp; core/Player.ini/UI menu đúng mốc đã rà. Build, 928 scripts, 47 trang quest action, wiki/alias, installer/rollback, server 6 module, 23 native loot cases và 9 buff probes qua.
+
+[Tải bản 1.0.5](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.5-build-4). ZIP 11.550.842 byte, SHA256 `98f04593681750ed17bd8965fb0ff39bfe59bb0f9af2089624460cb232e3ac48`. Tệp Classic và hướng dẫn Việt đã upload riêng và đối chiếu digest. Bản cục bộ xuất đúng E:\L2-Phat-Hanh.
