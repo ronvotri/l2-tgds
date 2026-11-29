@@ -6,9 +6,9 @@
 
 ## Bản chia sẻ hiện tại
 - **1.0**: ZIP đầy đủ bất biến, nền Living Worlds v0.4.5.
-- **1.0.4 mới nhất**: sau 1.0.34, patch cộng dồn lên Living Worlds v0.5.2; chợ bot, lệnh mới, sửa tên class GM, buff/Dance/Sing mặc định 2 giờ với bảng chỉnh thời lượng và giữ Việt hóa/AI/save.
-- Có **1.0–1.0.34 chỉ cài patch 1.0.4**, không cần chuỗi patch trung gian.
-- [Nội dung/QA](docs/RELEASE-SHARE-1.0.4.md) · [Metadata/checksum](releases/1.0.4.json) · [Thông báo group](announcements/1.0.4.txt).
+- **1.0.4.1 mới nhất**: sau 1.0.34, patch cộng dồn lên Living Worlds v0.5.3; sửa quest Clan/Coins of Magic, chợ bot, lệnh mới, sửa tên class GM, buff/Dance/Sing mặc định 2 giờ với bảng chỉnh thời lượng và giữ Việt hóa/AI/save.
+- Có **1.0–1.0.4 chỉ cài patch 1.0.4.1**, không cần chuỗi patch trung gian.
+- [Nội dung/QA](docs/RELEASE-SHARE-1.0.4.1.md) · [Metadata/checksum](releases/1.0.4.1.json) · [Thông báo group](announcements/1.0.4.1.txt).
 - GitHub lưu docs/công cụ/checksum; ZIP game/AI và save phân phối riêng. [Luật nhặt đồ](docs/BOT-LOOT.md).
 
 ## Nghiên cứu upstream mới — v0.5.0–v0.5.2 (2026-11-28)

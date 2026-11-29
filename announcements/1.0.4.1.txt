@@ -1,0 +1,5 @@
+🎮 L2 Việt hóa 1.0.4.1 — Living Worlds v0.5.3
+• Sửa quest Proof of Clan Alliance và Coins of Magic; bổ sung nút đổi xu/phần thưởng trong hội thoại Việt.
+• Sửa lỗi Classic khi vào Clan Hall và dùng cửa hàng offline.
+• Giữ buff/Dance/Sing 2 giờ, bảng chỉnh thời lượng, sửa Warlock, AI và save; không reset bot.
+Có bản 1.0 trở lên chỉ cài patch 1.0.4.1 mới nhất, không cần cài từng patch.

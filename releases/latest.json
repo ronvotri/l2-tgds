@@ -1,6 +1,6 @@
 {
-  "release": "1.0.4",
-  "release_order_note": "1.0.4 follows 1.0.34 by owner request; compare supported release list, not numeric segments",
+  "release": "1.0.4.1",
+  "release_order_note": "1.0.4.1 follows 1.0.4; cumulative from 1.0",
   "base_release": "1.0",
   "cumulative": true,
   "includes_releases": [
@@ -11,7 +11,8 @@
     "1.0.32",
     "1.0.33",
     "1.0.34",
-    "1.0.4"
+    "1.0.4",
+    "1.0.4.1"
   ],
   "supported_upgrade_from": [
     "1.0",
@@ -22,13 +23,14 @@
     "1.0.32",
     "1.0.33",
     "1.0.34",
-    "1.0.4"
+    "1.0.4",
+    "1.0.4.1"
   ],
-  "upstream_version": "v0.5.2",
+  "upstream_version": "v0.5.3",
   "published_date": "2026-11-29",
-  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.4.zip",
-  "bytes": 11161867,
-  "sha256": "258e819737fb566a2a11b37846b9d6a5db05d032b49a93a01b10db038c09246e",
+  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.4.1.zip",
+  "bytes": 11281190,
+  "sha256": "1f568f03477c3205d5e75475d2e62e30f0ffc6abed00dacda989e8590d969932",
   "baseline_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
   "artifact_distribution": "separate-from-git",
   "source": "https://updates.l2livingworlds.space/releases.json",
@@ -37,9 +39,10 @@
   "gm_class_pages": 9,
   "gm_classes": 89,
   "live_client_gameplay_tested": false,
-  "revision": "buff-duration-20261129",
+  "revision": "living-worlds-053-vi-20261129",
   "buff_default_minutes": 120,
   "buff_skills": 66,
   "dance_song_skills": 26,
-  "buff_duration_ui": true
+  "buff_duration_ui": true,
+  "quest_pages_updated": 15
 }

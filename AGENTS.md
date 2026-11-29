@@ -73,3 +73,6 @@ Hướng dẫn và bot chỉ lệnh đã cài main/demo, chính thức 1.0.34 th
 
 ## Bổ sung buff 2 giờ cùng 1.0.4 — 29/11/2026
 [OBSERVED] Revision buff-duration-20261129: native duration list 66 buff + 26 Dance/Sing = 7200 giây; trang Thời lượng buff chỉnh riêng phút từng nhóm/0 = gốc. Giữ hiệu ứng đặc biệt/debuff, ID duration tự chỉnh ngoài nhóm. Native 9 mẫu + UI + fixture cập nhật cùng số phiên bản/cài lặp qua. Core/AI model/save không đổi; chưa test client HUD. Xem [release notes](docs/RELEASE-SHARE-1.0.4.md). Giữ ZIP trước sửa trong history.
+
+## Hotfix 1.0.4.1 / v0.5.3 — 29/11/2026
+[OBSERVED] Main/demo v0.5.3: 928 script, 6 module, 23 native loot cases, cumulative installer/rerun/rollback qua. 15 trang Coins of Magic Việt hóa theo action native mới, 11 multisell XML hợp lệ. Giữ buff 2h/UI/AI/wiki đúng checksum 1.0.4, inventory và save; không reset. Chưa chơi hết quest hoặc test Classic client. [QA/phát hành](docs/RELEASE-SHARE-1.0.4.1.md).
