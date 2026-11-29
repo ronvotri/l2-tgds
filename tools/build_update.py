@@ -21,7 +21,8 @@ def archives(cache,offline=False):
    assert not offline,'Missing verified input: '+str(f)
    assert source['url'].startswith('https://updates.l2livingworlds.space/releases/'),source['url']
    temp=f.with_suffix(f.suffix+'.download')
-   with urllib.request.urlopen(source['url'],timeout=120) as r,temp.open('wb') as o:shutil.copyfileobj(r,o)
+   request=urllib.request.Request(source['url'],headers={'User-Agent':'L2-VietHoa-Build/1.0 (+https://github.com/ronvotri/l2-tgds)','Accept':'application/octet-stream'})
+   with urllib.request.urlopen(request,timeout=120) as r,temp.open('wb') as o:shutil.copyfileobj(r,o)
    assert temp.stat().st_size==source['bytes'] and sha(temp.read_bytes())==source['sha256'],'Source hash mismatch: '+source['url']
    os.replace(temp,f)
   z=zipfile.ZipFile(f);assert z.testzip() is None;result[source['id']]=z
