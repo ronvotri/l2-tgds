@@ -103,17 +103,17 @@
     "kind": "native",
     "source": "patch",
     "entry": "launcher/version.txt",
-    "sha256": "3266db44266e2f39710d86e260cb1d5c8352e1ef73cb1d939e7e3c091db24232"
+    "sha256": "9b5ef8bf22ceb6c24f0501a3002fa7b0e510445ce665ab8944a7783afdf4426d"
   },
   "Du-lieu/libs/GameServer.jar": {
     "kind": "core",
-    "sha256": "5b54847ee0ba83ecb034e47f263fdeaa271009532999d8210747f11f45371226"
+    "sha256": "74d05a5674752952b6600e9065682aceb9b1b24820ea671e6518ba661b20a63a"
   },
   "Du-lieu/libs/LoginServer.jar": {
     "kind": "native",
     "source": "patch",
     "entry": "libs/LoginServer.jar",
-    "sha256": "a57c55929a9ce525224992c63dd9e04f933d8ac69407335412c0c1cbf6213afa"
+    "sha256": "224cc9b41cb822df48abed053c00a70503b815d4fdb2325e3bd81f49e4eb7e48"
   },
   "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": {
     "kind": "text",
@@ -551,9 +551,9 @@
   },
   "Du-lieu/game/data/scripts/quests/Q00247_PossessorOfAPreciousSoul4/Q00247_PossessorOfAPreciousSoul4.java": {
     "kind": "native",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/scripts/quests/Q00247_PossessorOfAPreciousSoul4/Q00247_PossessorOfAPreciousSoul4.java",
-    "sha256": "c6a519a4a5b8b95e3828ba0d9c71a9b8b59dc6f7d07b3cfe0bf5ed9f4f964f24"
+    "sha256": "82cde9a8a6b1b3d1384b0734fbe128c7436bfc4b4abd3d7573ee39ec45dfeb9d"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/Q00255_Tutorial.java": {
     "kind": "native",
@@ -947,9 +947,9 @@
   },
   "Du-lieu/game/modules/living-population/data/zones.xml": {
     "kind": "native",
-    "source": "base",
+    "source": "patch",
     "entry": "game/modules/living-population/data/zones.xml",
-    "sha256": "57922b53cdbf39a9157dca66597bc4dcbc0e3497b14f1e5503eb0b48b9539d97"
+    "sha256": "fb08d13768d8cb9460de3b7b552819a9b06e643ba420bdf418f2b37e62525519"
   },
   "Du-lieu/game/modules/living-population/data/zone_combat.tsv": {
     "kind": "native",
@@ -1027,7 +1027,7 @@
   "Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java": {
     "kind": "text",
     "asset": "overlays/Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java",
-    "sha256": "6e68fb89250da4913eb3c04a036cb0f310272f0d20cc06d301cc8993fa89a1c0"
+    "sha256": "0dafee5fcdd3f71b2393f5f91ec344b260dffd88abef9e4a9eed778eb09735dc"
   },
   "Du-lieu/brain/guide_support.py": {
     "kind": "text",
@@ -1037,7 +1037,7 @@
   "Du-lieu/brain/knowledge/player_guide_vi.json": {
     "kind": "text",
     "asset": "overlays/Du-lieu/brain/knowledge/player_guide_vi.json",
-    "sha256": "3fb08742b1718dc79075e70b2954a2f3941f24a35e110557634a08e3e8390586"
+    "sha256": "19d6959346817fbb3d22a4fe799a89ac3e1069482e35168009c6022c079f4098"
   },
   "Du-lieu/brain/setup_brain.bat": {
     "kind": "patch",
@@ -1356,5 +1356,22 @@
     "edits": "overlays/Du-lieu/game/data/scripts/quests/Q00501_ProofOfClanAlliance/Q00501_ProofOfClanAlliance.java.edits.json",
     "newline": "lf",
     "sha256": "76c611706e837853082e43682d55b6221ebdec9c72f5c17dc1f801b5c11bd100"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00242_PossessorOfAPreciousSoul2/Q00242_PossessorOfAPreciousSoul2.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00242_PossessorOfAPreciousSoul2/Q00242_PossessorOfAPreciousSoul2.java",
+    "sha256": "5d9855d7ae0d5e5771758b444909ac738b8b87e5045b636e2774686f441d9001"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00246_PossessorOfAPreciousSoul3/Q00246_PossessorOfAPreciousSoul3.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00246_PossessorOfAPreciousSoul3/Q00246_PossessorOfAPreciousSoul3.java",
+    "sha256": "26a92e9e4d3ea75e04ff04a2f922cf7eb5044fa1c1032bab7b1ece5f45f1d967"
+  },
+  "Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java": {
+    "kind": "text",
+    "asset": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java",
+    "sha256": "e7d904c2fe274ec88904f7d154423f436738831f72cfab095411bf6e7e8187f9"
   }
 }

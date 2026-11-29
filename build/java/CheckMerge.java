@@ -23,6 +23,9 @@ public class CheckMerge {
   }
   for(String q:new String[]{"move","make way","step aside","let me pass","out of the way","you're blocking"})if(!PhantomMoveAside.isRequest(q))throw new AssertionError(q);
   if(!VietnameseCommands.order("buff mana").equals("recharge"))throw new AssertionError();
+  for(String q:new String[]{"hát lại","hat lai","sing lai"})if(!VietnameseCommands.order(q).equals("resing"))throw new AssertionError(q);
+  for(String q:new String[]{"nhảy lại","nhay lai","múa lại","mua lai","dance lai"})if(!VietnameseCommands.order(q).equals("dance"))throw new AssertionError(q);
+  for(String q:new String[]{"resing","sing again","sing","dance"})if(!VietnameseCommands.order(q).equals(q))throw new AssertionError(q);
   if(!VietnameseCommands.tradeReply("chot di").equals("deal"))throw new AssertionError();
   String offer=FakePlayerChatManager.partyOfferLine("Bounty Hunter",34);
   if(!offer.contains("Bạn muốn lập đội")||!offer.contains("Bounty Hunter")||!offer.contains("34"))throw new AssertionError(offer);

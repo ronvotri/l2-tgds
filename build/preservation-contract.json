@@ -1,8 +1,7 @@
 {
   "schema": 1,
   "base_release": "1.0",
-  "reference_release": "1.0.4.1",
-  "reference_artifact_sha256": "1f568f03477c3205d5e75475d2e62e30f0ffc6abed00dacda989e8590d969932",
+  "reference_release": "1.0.5",
   "payload_files": {
     "BANG-DIEU-KHIEN.bat": "df23ba3d3521d11914ac1f1785e05d62454c4276faf635cc03c70a5beef4a408",
     "CAU-HINH.bat": "2164cca804ad0990e59445fe1404961888aa7e328393356649abead3bf06fae2",
@@ -23,9 +22,9 @@
     "Du-lieu/launcher/Play.ps1": "7ff8f84088725b83f407c0c780415cb95d3d7b7423a844c12d163d5342f34edc",
     "Du-lieu/launcher/Stop.ps1": "4cc21ec43549fae10cf7462e8bbcce8f9afe729ec11c165fd0824dd63379427f",
     "Du-lieu/launcher/update.ps1": "a1c004193c62f6b73b8afdf82c19b6764aa1875f847aec4cece8730811a169ce",
-    "Du-lieu/launcher/version.txt": "3266db44266e2f39710d86e260cb1d5c8352e1ef73cb1d939e7e3c091db24232",
-    "Du-lieu/libs/GameServer.jar": "5b54847ee0ba83ecb034e47f263fdeaa271009532999d8210747f11f45371226",
-    "Du-lieu/libs/LoginServer.jar": "a57c55929a9ce525224992c63dd9e04f933d8ac69407335412c0c1cbf6213afa",
+    "Du-lieu/launcher/version.txt": "9b5ef8bf22ceb6c24f0501a3002fa7b0e510445ce665ab8944a7783afdf4426d",
+    "Du-lieu/libs/GameServer.jar": "74d05a5674752952b6600e9065682aceb9b1b24820ea671e6518ba661b20a63a",
+    "Du-lieu/libs/LoginServer.jar": "224cc9b41cb822df48abed053c00a70503b815d4fdb2325e3bd81f49e4eb7e48",
     "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": "9353907dfc8852ad35cacb88844040dfdb9dcc099830ab8c8d9cdc41a3dbf313",
     "Du-lieu/brain/brain_service/config.py": "da5ddb5f09e48ab5f2765d7898c07dababc362076563ab9c6113ebe3a13b4093",
     "Du-lieu/brain/brain_service/contracts.py": "d393ee7a898c678b01a4eb44cce5c82e8e00a2748db3511dd1410b75f0c7f152",
@@ -99,7 +98,7 @@
     "Du-lieu/game/data/scripts/handlers/skill/effects/Pumping.java": "52a8829f1961cb0898766db0ffb04af009be651370f4e82e86b5fe262a894e58",
     "Du-lieu/game/data/scripts/handlers/skill/effects/Reeling.java": "2232c25001ca8ad4652500540594a9d07997d754389648b91382382f901d8756",
     "Du-lieu/game/data/scripts/quests/Q00230_TestOfTheSummoner/Q00230_TestOfTheSummoner.java": "311ef38eb87f16d17691af2f562c50dd3ea99f3d4745badc82c9b251a11d5ab4",
-    "Du-lieu/game/data/scripts/quests/Q00247_PossessorOfAPreciousSoul4/Q00247_PossessorOfAPreciousSoul4.java": "c6a519a4a5b8b95e3828ba0d9c71a9b8b59dc6f7d07b3cfe0bf5ed9f4f964f24",
+    "Du-lieu/game/data/scripts/quests/Q00247_PossessorOfAPreciousSoul4/Q00247_PossessorOfAPreciousSoul4.java": "82cde9a8a6b1b3d1384b0734fbe128c7436bfc4b4abd3d7573ee39ec45dfeb9d",
     "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/Q00255_Tutorial.java": "bc7e2a1935f915c61714467d03aee21f2996e8a35450b05e3d770431f61e37c7",
     "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_22.htm": "66a23d51bd22e53e3b761ef846b00aca65b130ed3166018e93abd6c64a547a27",
     "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_22aa.htm": "fc1dcbd864580ec46c1932b3fa581dea074e5cd5eac42cc2ff59922082f9de6f",
@@ -165,12 +164,12 @@
     "Du-lieu/game/modules/living-population/ZONE_COMBAT.md": "7ed8cf8a509bf24d2fb3f939d6bc56bf35df653fb279dd0f562d09dcd335c9c5",
     "Du-lieu/game/modules/living-population/config/clans.ini": "9e6da6ee4adc2ba187a3fad072dd23b4ec65bf91f1cbd5e017884d5b39a2d316",
     "Du-lieu/game/modules/living-population/config/module.ini": "ce686695e56c1528b6216fb8c92c185897cfd93ed56b5df1b6273848859784e8",
-    "Du-lieu/game/modules/living-population/data/zones.xml": "57922b53cdbf39a9157dca66597bc4dcbc0e3497b14f1e5503eb0b48b9539d97",
+    "Du-lieu/game/modules/living-population/data/zones.xml": "fb08d13768d8cb9460de3b7b552819a9b06e643ba420bdf418f2b37e62525519",
     "Du-lieu/game/modules/living-population/data/zone_combat.tsv": "03a93e6bced14f8ffc9be7e399a6ef617273ce58813aae2562c0ed6ec010f7f7",
     "Du-lieu/game/modules/living-population/data/zone_renames.tsv": "5fd236b97e42db1fd33510374e988c3580e170b2dcf248faa2423d73eccaa2d1",
     "Du-lieu/game/modules/living-population/scripts/LivingPopulationModule.java": "c2e0b83dc08cd33d00aabbb1a4ed6e3f8cfd97426d7c78750703abc6e012834b",
     "Du-lieu/game/modules/living-population/data/fight/side_quests.tsv": "a74707e5199d4001a7704bf878507d5ce0c9d331483416311f88bcf391998aa3",
-    "Du-lieu/tools/l2admin/index.html": "fa2bbd3cf09b6fb3d33629df9edcc9b9f85778ce731b06541cec7d1b99eac3b2",
+    "Du-lieu/tools/l2admin/index.html": "80f889d8edce82245ffefc0af9cdc133c435b83ec31c77e1a47bb6b45e27875b",
     "Du-lieu/tools/l2admin/item-icons.js": "51f19fd1288ef04fda7e748dad435961e7ede58f8a25125586a51c09709475de",
     "Du-lieu/tools/l2admin/item-icons.webp": "d5f4f521a02b4f97e8b553193ad207ca2b145b1c827d6b966ea363af077b4c6f",
     "Du-lieu/launcher/Shared.ps1": "769bf24d4db87d6335ed967103df28c87e8d8d4558728ca0c7b3334c63bf48b3",
@@ -178,9 +177,9 @@
     "Du-lieu/game/config/Custom/CommunityBoard.ini": "b0b05e2bda74ac31312c3c2c2f1d45cb63e88dab3f21e4ca7612308601df5c6d",
     "Du-lieu/game/config/Custom/PhantomOlympiad.ini": "c1af6d49af70dcc0e32034ae6012d7d50f36c6c371900786ea1a9a4943fbba22",
     "Du-lieu/game/modules/core-modules.txt": "072dd5654504488592695393bb5a03db33d1d6394c69c7a180932c6ce24003f8",
-    "Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java": "6e68fb89250da4913eb3c04a036cb0f310272f0d20cc06d301cc8993fa89a1c0",
+    "Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java": "0dafee5fcdd3f71b2393f5f91ec344b260dffd88abef9e4a9eed778eb09735dc",
     "Du-lieu/brain/guide_support.py": "1554cb62e34c78bac08ed3dafd6e547208eb70a5d663420913c83f321b864daa",
-    "Du-lieu/brain/knowledge/player_guide_vi.json": "3fb08742b1718dc79075e70b2954a2f3941f24a35e110557634a08e3e8390586",
+    "Du-lieu/brain/knowledge/player_guide_vi.json": "19d6959346817fbb3d22a4fe799a89ac3e1069482e35168009c6022c079f4098",
     "Du-lieu/brain/setup_brain.bat": "87043d6d97f5d8428755535804c6c861d7bf67d07d2a73344bde3e4dac8b21c5",
     "Du-lieu/game/config/Custom/NpcStatMultipliers.ini": "089714bc21c728f349b636ed1abc35b4169a093a8b843970ea211fa0654b5519",
     "Du-lieu/login/config/Server.ini": "aa5395472115a5fc626d6addd2e4ad66c6c74585456ab49f387127647617c640",
@@ -236,7 +235,10 @@
     "Du-lieu/game/data/scripts/quests/Q00336_CoinsOfMagic/30696-01.htm": "5861989251eea31eed69a62edbf1b754d824378cb64b18ebb07ecfd1f273c70d",
     "Du-lieu/game/data/scripts/quests/Q00336_CoinsOfMagic/30847-01.htm": "ab5c5f28efa6046a540d41d19702c159ebe8907c02dfffa12c928fbf30e721cf",
     "Du-lieu/game/data/scripts/quests/Q00336_CoinsOfMagic/Q00336_CoinsOfMagic.java": "33b05e841fd18e2a4f59c9d55344ed537139e4b24ad0a3f1053c0a2149fb6b7c",
-    "Du-lieu/game/data/scripts/quests/Q00501_ProofOfClanAlliance/Q00501_ProofOfClanAlliance.java": "76c611706e837853082e43682d55b6221ebdec9c72f5c17dc1f801b5c11bd100"
+    "Du-lieu/game/data/scripts/quests/Q00501_ProofOfClanAlliance/Q00501_ProofOfClanAlliance.java": "76c611706e837853082e43682d55b6221ebdec9c72f5c17dc1f801b5c11bd100",
+    "Du-lieu/game/data/scripts/quests/Q00242_PossessorOfAPreciousSoul2/Q00242_PossessorOfAPreciousSoul2.java": "5d9855d7ae0d5e5771758b444909ac738b8b87e5045b636e2774686f441d9001",
+    "Du-lieu/game/data/scripts/quests/Q00246_PossessorOfAPreciousSoul3/Q00246_PossessorOfAPreciousSoul3.java": "26a92e9e4d3ea75e04ff04a2f922cf7eb5044fa1c1032bab7b1ece5f45f1d967",
+    "Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java": "e7d904c2fe274ec88904f7d154423f436738831f72cfab095411bf6e7e8187f9"
   },
   "unchanged_baseline_client_required": true,
   "preserve_paths": [
@@ -257,5 +259,10 @@
     "pet/taming roster",
     "92 buff/song skills 120 minutes and duration UI",
     "portable services and shutdown UI fix"
-  ]
+  ],
+  "previous_reference_release": "1.0.4.1",
+  "reviewed_upstream": "v0.5.6",
+  "native_changed_entries": 54,
+  "unchanged_previously_reviewed_entries": 3455,
+  "previous_reference_artifact_sha256": "1f568f03477c3205d5e75475d2e62e30f0ffc6abed00dacda989e8590d969932"
 }

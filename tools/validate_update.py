@@ -73,6 +73,10 @@ def brain_tests(runtime):
  for q in ['buff mana','tan cong','!tim pt lv 40','hom nay tui buon qua']:assert guide.lookup(q) is None,q
  assert wiki.question('spoil Varnish o dau?') and wiki.answer('Prophet co Empower khong?')
  assert not wiki.question('hom nay co tin tuc Viet Nam gi?') and not wiki.question('buff mana')
+ for q in ['resing dung sao?','hat lai dung sao?','nhay lai dung sao?']:
+  row=guide.lookup(q);assert row and row['id']=='songs',(q,row)
+  assert 'resing' in guide.answer(q,'TestBot','WHISPER',{'X-Human':'true'}),q
+ for q in ['hat lai','nhay lai','resing','sing again']:assert guide.lookup(q) is None,q
 
 import socket,subprocess
 REAL_SOCKET=socket.socket;REAL_RUN=subprocess.run

@@ -958,5 +958,9 @@
   "k, all on the boss": "Được, cả đội tập trung đánh boss.",
   "k, boss first when we pull": "Được, vào trận sẽ ưu tiên boss.",
   "k, \u0001 back on in fights": "Được, bật lại \u0001 trong giao chiến.",
-  "k, no \u0001 in fights unless you ask": "Được, không dùng \u0001 trong trận trừ khi được yêu cầu."
+  "k, no \u0001 in fights unless you ask": "Được, không dùng \u0001 trong trận trừ khi được yêu cầu.",
+  "on it, XXX more to go": "Tui đang làm tiếp, còn XXX bài nữa.",
+  "low on mp, XXX when it's back": "Tui đang thiếu MP, sẽ XXX khi hồi đủ.",
+  "rest of the dances": "nhảy nốt các bài Dance",
+  "rest of the songs": "hát nốt các bài Sing"
 }

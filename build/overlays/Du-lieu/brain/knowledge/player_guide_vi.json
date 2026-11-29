@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-11-29-v0.5.2",
+  "version": "2026-11-29-v0.5.6",
   "topics": [
     {
       "id": "buffduration",
@@ -39,9 +39,10 @@
       "section": "buff",
       "patterns": [
         "mage dance|fighter songs|no songs|songs on",
-        "(?:lenh|chon).*(?:dance|sing|bai hat)"
+        "(?:lenh|chon).*(?:dance|sing|bai hat)",
+        "resing|sing again|hat lai|nhay lai|mua lai"
       ],
-      "reply": "Trong chat Tổ đội: mage dance chọn dance cho pháp sư, fighter songs chọn sing cho nhóm vật lý; no songs tắt, songs on bật lại bài hát trong trận. sing, dance hoặc buff all yêu cầu dùng ngay giữa giao chiến nếu bot có skill, đủ MP và trong tầm.",
+      "reply": "Chat Tổ đội: dance/sing dùng ngay trong trận. resing, sing again hoặc hat lai gọi hát lại; nhay lai gọi dance lại. Bot đang làm sẽ hoàn tất các bài còn lại, không bắt đầu lại vòng. Thiếu MP thì chờ hồi rồi tiếp tục. mage dance/fighter songs chọn bài; no songs/songs on tắt/bật duy trì.",
       "lines": []
     },
     {
