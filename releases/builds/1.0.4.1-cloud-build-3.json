@@ -1,0 +1,22 @@
+{
+  "kind": "source-rebuild",
+  "release": "1.0.4.1",
+  "upstream_version": "v0.5.3",
+  "base_release": "1.0",
+  "cumulative": true,
+  "source_commit": "7ca0b102f6286f7e8b942d1e7c43dc0a2b717abd",
+  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46215458979",
+  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.4.1-build-3",
+  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.4.1-build-3/L2-VietHoa-Patch-1.0-len-1.0.4.1.zip",
+  "bytes": 11278229,
+  "sha256": "6301480af4a924a08ca8d5b3e177c830c77083b7ab39c379520a3274b256d901",
+  "game_server_sha256": "dbdf3f13a0b2bcfd04b4081fffe770eaefd1754ef8abee766d2c95261ac3bfaa",
+  "original_published_zip_sha256": "1f568f03477c3205d5e75475d2e62e30f0ffc6abed00dacda989e8590d969932",
+  "original_published_game_server_sha256": "5b54847ee0ba83ecb034e47f263fdeaa271009532999d8210747f11f45371226",
+  "baseline_full_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
+  "payload_files": 233,
+  "core_entries_equivalent": 3499,
+  "build_and_publish_passed": true,
+  "client_gameplay_tested": false,
+  "note": "Rebuild of the current game version. Preserve prior published checksums; future installers must accept both original and source-built core hashes."
+}

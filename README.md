@@ -6,7 +6,7 @@
 
 ## Build patch bằng Codex Cloud
 
-Đã có nguồn Việt hóa/mod và quy trình GitHub Actions dựng patch cộng dồn, tự kiểm tra trước khi xuất ZIP. [Hướng dẫn Cloud/build/tải patch](docs/CLOUD-BUILD.md) · [Chạy và tải artifact](https://github.com/ronvotri/l2-tgds/actions/workflows/build-update.yml). Không cần truy cập máy chủ của chủ dự án. Nền build hiện tại 1.0.4.1 / v0.5.3; đây là quy trình dựng lại, không phải bản gameplay mới.
+Đã có nguồn Việt hóa/mod và quy trình GitHub Actions dựng patch cộng dồn, tự kiểm tra rồi phát hành ZIP tải trực tiếp. [Tải patch](https://github.com/ronvotri/l2-tgds/releases) · [Hướng dẫn Cloud/build](docs/CLOUD-BUILD.md) · [QA build/phát hành thật](docs/CLOUD-BUILD-QA-2026-11-29.md). Không cần truy cập máy chủ của chủ dự án. Nền build hiện tại 1.0.4.1 / v0.5.3; đây là quy trình dựng lại, không phải bản gameplay mới.
 
 ## Bản chia sẻ hiện tại
 - **1.0**: ZIP đầy đủ bất biến, nền Living Worlds v0.4.5.

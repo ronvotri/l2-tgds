@@ -4,12 +4,13 @@ Quy trình này dựng patch cộng dồn cho **bản chia sẻ 1.0**, từ ngu�
 
 ## Người chơi tải và cài
 
-1. Tải ZIP patch trực tiếp ở [GitHub Releases](https://github.com/ronvotri/l2-tgds/releases). Nếu cần bản thử/PR chưa phát hành: vào [Actions → Build Vietnamese update](https://github.com/ronvotri/l2-tgds/actions/workflows/build-update.yml), mở lượt chạy có dấu xanh.
-2. Tải **L2-VietHoa-Update** ở phần Artifacts. GitHub có thể yêu cầu đăng nhập. Giải nén ZIP tải về; bên trong có ZIP patch, checksum và báo cáo.
-3. Giải nén **ZIP patch bên trong** vào thư mục có `CHOI-NGAY.bat` và `Du-lieu`. Chạy `CAP-NHAT-<phiên bản>.bat`. Không cần cài từng patch cũ.
-4. Trình cài kiểm tra tệp, lưu/dừng server, sao lưu các tệp sẽ thay, gộp cấu hình và áp patch. Nếu tệp mod bị thay ngoài bản phát hành, nó dừng để gộp riêng. Save, tài khoản, giới tính/xưng hô, bộ nhớ bot và model không nằm trong patch.
+1. Tải ZIP patch trực tiếp ở [GitHub Releases](https://github.com/ronvotri/l2-tgds/releases).
+2. Giải nén ZIP patch vào thư mục có `CHOI-NGAY.bat` và `Du-lieu`. Chạy `CAP-NHAT-<phiên bản>.bat`. Không cần cài từng patch cũ.
+3. Trình cài kiểm tra tệp, lưu/dừng server, sao lưu các tệp sẽ thay, gộp cấu hình và áp patch. Nếu tệp mod bị thay ngoài bản phát hành, nó dừng để gộp riêng. Save, tài khoản, giới tính/xưng hô, bộ nhớ bot và model không nằm trong patch.
 
-Artifact lưu 90 ngày. uild/publish.json bật publish_on_success: mỗi build do push main, sau khi toàn bộ kiểm tra qua, tự tạo một [GitHub Release](https://github.com/ronvotri/l2-tgds/releases) mới với link ZIP trực tiếp; không thay bản đã phát hành. Muốn chỉ thử build thì đặt false trong nhánh/commit đó. PR không được phát hành. Cũng có thể chọn **Run workflow → publish = true** trên main để xuất bản thủ công. Không cần thêm PAT/secret: workflow dùng GitHub token theo quyền của job. Nếu tài khoản chưa được phép chạy Actions, cần chủ repo bật Actions trước.
+Bản thử/PR chưa phát hành: vào [Actions → Build Vietnamese update](https://github.com/ronvotri/l2-tgds/actions/workflows/build-update.yml), mở lượt chạy xanh rồi tải **L2-VietHoa-Update** ở Artifacts (cần đăng nhập GitHub). Giải nén artifact, lấy ZIP patch bên trong và cài như bước 2.
+
+Artifact lưu 90 ngày. `build/publish.json` bật `publish_on_success`: mỗi build do push main, sau khi toàn bộ kiểm tra qua, tự tạo một [GitHub Release](https://github.com/ronvotri/l2-tgds/releases) mới với link ZIP trực tiếp; không thay bản đã phát hành. Muốn chỉ thử build thì đặt false trong nhánh/commit đó. PR không được phát hành. Cũng có thể chọn **Run workflow → publish = true** trên main để xuất bản thủ công. Không cần thêm PAT/secret: workflow dùng GitHub token theo quyền của job. Nếu tài khoản chưa được phép chạy Actions, cần chủ repo bật Actions trước.
 
 ## Giao việc cho Codex Cloud
 
@@ -53,6 +54,8 @@ Các trang baseline và fixture chỉ phục vụ tham chiếu/QA. Khi sửa ch�
 7. Commit/PR → Actions dựng từ nguồn sạch → xử lý mọi lỗi đến xanh. Đối chiếu SHA256/báo cáo và kiểm tra job publish. Khi publish_on_success bật, push main đã tự tạo link Releases lâu dài; không cần chủ dự án thao tác máy cục bộ hoặc bấm workflow. Chỉ cập nhật `releases/latest.json` bằng **checksum artifact thực tế**, không dùng hash cũ hoặc đổi số bản khi chưa có artifact.
 
 ## Kiểm tra tự động và giới hạn
+
+Mốc build/phát hành thực tế và giới hạn đã kiểm tra: [Cloud build QA 29/11/2026](CLOUD-BUILD-QA-2026-11-29.md). Khi gộp bản kế tiếp, đọc `releases/latest-build.json`: hash core dựng Cloud khác hash vỏ JAR đóng cục bộ, dù class giống nhau. Phải giữ **cả hai hash** trong danh sách tương thích để người chơi nâng tiếp được.
 
 - Hash/CRC gói gốc; guard native script và ngữ cảnh delta. Core lạ không khớp reference sẽ dừng build.
 - Dựng core từ native; so hash từng mục bên trong với mốc đã rà. Vỏ ZIP/JAR được chuẩn hóa nên SHA256 cả JAR/ZIP có thể khác gói đóng cục bộ dù nội dung class giống nhau. Không thay checksum bản phát hành cũ bằng checksum bản dựng lại.
