@@ -82,6 +82,8 @@ import socket,subprocess
 REAL_SOCKET=socket.socket;REAL_RUN=subprocess.run
 def validate(out):
  out=Path(out).resolve();work=out/'work';runtime=work/'runtime';home=b.java_home(runtime);cp=str(runtime/'libs/GameServer.jar')+os.pathsep+str(runtime/'libs/*')
+ import test_windows_launcher
+ test_windows_launcher.validate(out)
  classes=work/'qa-classes';classes.mkdir(exist_ok=True)
  # Reflect only modified classes. The full script compiler checks the native core API.
  refs=b.load(b.DATA/'core-reference.json')['entries']

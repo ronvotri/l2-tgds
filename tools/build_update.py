@@ -10,6 +10,11 @@ def sha(b):return hashlib.sha256(b).hexdigest()
 def write(p,b):
  p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b.encode('utf-8') if isinstance(b,str) else b)
 def js(p,d):write(p,json.dumps(d,ensure_ascii=False,indent=2))
+
+def windows_launcher_bytes(text):
+ # cmd.exe seeks through multibyte UTF-8/LF batch files incorrectly on Windows.
+ # Keep launchers ASCII, BOM-free and CRLF, regardless of Git or runner defaults.
+ return text.replace('\r\n','\n').replace('\r','\n').replace('\n','\r\n').encode('ascii')
 def safe(root,name):
  n=PurePosixPath(name);assert not n.is_absolute() and '..' not in n.parts and '\\' not in name,name
  p=(Path(root)/name).resolve();assert p.is_relative_to(Path(root).resolve()),name;return p
@@ -170,7 +175,7 @@ def run_build(args):
  template_version='1.0.4.1';template_upstream='v0.5.3'
  for src,dst in [(DATA/'installer/install.py',package/'install.py'),(next((DATA/'installer').glob('CAP-NHAT-*.bat')),out/('CAP-NHAT-'+version+'.bat')),(DATA/'installer/HUONG-DAN-PATCH.txt',out/'HUONG-DAN-PATCH.txt')]:
   text=src.read_text(encoding='utf-8').replace(template_version,version).replace(template_upstream,lock['upstream_version'])
-  write(dst,text)
+  write(dst,windows_launcher_bytes(text) if dst.suffix.lower()=='.bat' else text)
  assert manifest['release']==version and manifest['upstream_version']==lock['upstream_version'],'Update release manifest explicitly'
  contract=load(DATA/'preservation-contract.json');js(out/'preservation-report.json',{'passed':True,'payload_count':len(recipes),'reference_release':contract['reference_release'],'core_entry_equivalence':True,'baseline_client_stays_installed':True,'no_db_model_or_player_data':True})
  # Smoke artifacts/build intermediates are never included in the distributable ZIP.
