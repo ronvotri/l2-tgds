@@ -19,4 +19,6 @@ Builder đọc template bằng read_text (chuẩn hóa CRLF thành LF), rồi gh
 
 8 ca: đường dẫn ASCII, có dấu cách, tiếng Việt, `& ( ) !`, shell cha bật delayed expansion, Python trả 23, thiếu runtime, thiếu install.py. Kiểm tra đủ ba argv (đường dẫn install.py, --root, root), exit code đúng và không còn lỗi "not recognized". `validate_update.py` chạy gate này trước khi cho phép phát hành.
 
-Người đã tải ZIP cũ: chỉ thay CAP-NHAT-1.0.5.bat từ gói sửa nhỏ rồi chạy lại. Không yêu cầu xóa game, save, tài khoản hoặc cài lại bản full1.0. Giữ checksum/ZIP lỗi làm mốc lịch sử; bản mới phát hành dưới tag build mới cùng số phiên bản.
+Người đã tải ZIP cũ: tải lại ZIP 1.0.5 đầy đủ mới, giải nén đè vào thư mục game và chạy CAP-NHAT-1.0.5.bat. Quy tắc vẫn là full1.0 + đúng một patch mới nhất, không yêu cầu gói sửa nhỏ hoặc chuỗi patch. Không yêu cầu xóa game, save, tài khoản hoặc cài lại bản full1.0. Giữ checksum/ZIP lỗi làm mốc lịch sử; bản mới phát hành dưới tag build mới cùng số phiên bản.
+
+[OBSERVED] [Workflow 46417935121](https://github.com/ronvotri/l2-tgds/actions/runs/46417935121) build + publish qua, gồm 8 ca cmd.exe chạy BAT lấy từ ZIP. [ZIP đầy đủ đã sửa](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.5-build-5), SHA256 `307310bfac650717f5187cd167e06f57b97d90b9f8a05ab1928526b53aa5bed6`. Đã tải lại và xác nhận cả 236 payload game giống nguyên bản trước sửa.

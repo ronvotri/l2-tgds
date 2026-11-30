@@ -29,7 +29,7 @@
     "1.0.4.1",
     "1.0.5"
   ],
-  "revision": "living-worlds-056-vi-20261129",
+  "revision": "installer-crlf-20261130",
   "supported_server_versions": [
     "v0.4.5",
     "v0.4.6",
@@ -42,12 +42,12 @@
   ],
   "published_date": "2026-11-30",
   "artifact": "L2-VietHoa-Patch-1.0-len-1.0.5.zip",
-  "bytes": 11550842,
-  "sha256": "98f04593681750ed17bd8965fb0ff39bfe59bb0f9af2089624460cb232e3ac48",
-  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.5-build-4/L2-VietHoa-Patch-1.0-len-1.0.5.zip",
-  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.5-build-4",
-  "source_commit": "111fa74536bb70b2fa797df507d24a6dce68eee5",
-  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46288186606",
+  "bytes": 11550960,
+  "sha256": "307310bfac650717f5187cd167e06f57b97d90b9f8a05ab1928526b53aa5bed6",
+  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.5-build-5/L2-VietHoa-Patch-1.0-len-1.0.5.zip",
+  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.5-build-5",
+  "source_commit": "d0e45f87f296cd2c5ad0e0957445ee6da36e91b1",
+  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46417935121",
   "game_server_sha256": "74d05a5674752952b6600e9065682aceb9b1b24820ea671e6518ba661b20a63a",
   "payload_files": 236,
   "scripts_compiled": 928,
@@ -65,5 +65,8 @@
     "file": "system/MinimapRegion_Classic.dat",
     "file_sha256": "a1b6a1821a8ae7fd5d97e3e889401c6a772ac30fd077c7f1e0a73d0a86630248",
     "automatically_applied": false
-  }
+  },
+  "windows_launcher_real_cmd_cases": 8,
+  "windows_launcher_format": "ASCII/no BOM/CRLF",
+  "installation_policy": "Full 1.0 plus this latest ZIP; no extra or sequential patches required"
 }
