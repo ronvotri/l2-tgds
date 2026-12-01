@@ -1,1 +1,5 @@
-1.0.5 đã sửa lỗi chạy cập nhật trên Windows. Chỉ cần bản full1.0 + ZIP patch 1.0.5 đầy đủ mới nhất; không cần cài từng patch hay thêm gói sửa nhỏ. Giải nén ZIP mới vào thư mục có CHOI-NGAY.bat và Du-lieu, rồi chạy CAP-NHAT-1.0.5.bat. Giữ nguyên save, AI, tùy chỉnh và buff mặc định 120 phút.
+🎮 Việt hóa 1.0.6 — Living Worlds v0.5.8
+• Sửa bot không săn khi bật bắt thú; bot đang bán hàng chịu đóng shop và theo đội.
+• Sửa vật phẩm quest bị nhân sai, cải thiện học skill và hồi HP/MP của bot.
+• Bổ sung hỗ trợ module và nhiều sửa lỗi Classic: bạn bè, Olympiad, cường hóa, tháo đồ.
+Chỉ cần bản full 1.0 + patch 1.0.6 mới nhất, không cài từng patch cũ. Giữ save, AI, Việt hóa, cấu hình riêng và buff mặc định 120 phút.

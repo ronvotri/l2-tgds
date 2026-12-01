@@ -103,17 +103,17 @@
     "kind": "native",
     "source": "patch",
     "entry": "launcher/version.txt",
-    "sha256": "9b5ef8bf22ceb6c24f0501a3002fa7b0e510445ce665ab8944a7783afdf4426d"
+    "sha256": "83fb4d9c93dca4ea464c31706cd8161ccc20f08a5f3c5d21c4f4b20dcdf5e841"
   },
   "Du-lieu/libs/GameServer.jar": {
     "kind": "core",
-    "sha256": "74d05a5674752952b6600e9065682aceb9b1b24820ea671e6518ba661b20a63a"
+    "sha256": "c2d83e36443414bdc54b60c980158fda8a1f230b5fa895a8155a56e217ce9fce"
   },
   "Du-lieu/libs/LoginServer.jar": {
     "kind": "native",
     "source": "patch",
     "entry": "libs/LoginServer.jar",
-    "sha256": "224cc9b41cb822df48abed053c00a70503b815d4fdb2325e3bd81f49e4eb7e48"
+    "sha256": "4dc821491b4b2178e9425936c6207b0b90a612c2482e858b35d07aec0ad56b53"
   },
   "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": {
     "kind": "text",
@@ -202,9 +202,9 @@
   },
   "Du-lieu/game/config/Rates.ini": {
     "kind": "native",
-    "source": "base",
-    "entry": "game/config/Rates.ini",
-    "sha256": "f8ddf7fd13fb08849e20b232fbef875a2c0bbb914d18f5a3116e4a64028dd343"
+    "source": "patch",
+    "entry": "config-updates/game/config/Rates.ini",
+    "sha256": "046102fe5b14ee2d3c3d456d6ef06784f6e9c60b108d93900ef496b21c0c17ac"
   },
   "Du-lieu/game/data/EnchantSkillTreeData.xml": {
     "kind": "native",
@@ -979,10 +979,10 @@
     "kind": "patch",
     "source": "patch",
     "entry": "tools/l2admin/index.html",
-    "base_sha256": "36967ddd76f1d4e991a116e930695a34eaec0d53b01fe63b2d9558f6c1ac4102",
+    "base_sha256": "d326749f5860fa6a4997ed3c0bbdcd6418fbf2e8c949fe39fc19c550eca10b6b",
     "edits": "overlays/Du-lieu/tools/l2admin/index.html.edits.json",
     "newline": "lf",
-    "sha256": "80f889d8edce82245ffefc0af9cdc133c435b83ec31c77e1a47bb6b45e27875b"
+    "sha256": "87891594eea9cd9fdddf778078d15c0f8819de094b50566a477ff28922a713ce"
   },
   "Du-lieu/tools/l2admin/item-icons.js": {
     "kind": "native",
@@ -1373,5 +1373,11 @@
     "kind": "text",
     "asset": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java",
     "sha256": "e7d904c2fe274ec88904f7d154423f436738831f72cfab095411bf6e7e8187f9"
+  },
+  "Du-lieu/game/data/xsd/teleporterData.xsd": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/xsd/teleporterData.xsd",
+    "sha256": "891a2f76d52998a8169afbee502da45299ff79e049b4f6df8330a683c9c9f371"
   }
 }

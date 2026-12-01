@@ -962,5 +962,17 @@
   "on it, XXX more to go": "Tui đang làm tiếp, còn XXX bài nữa.",
   "low on mp, XXX when it's back": "Tui đang thiếu MP, sẽ XXX khi hồi đủ.",
   "rest of the dances": "nhảy nốt các bài Dance",
-  "rest of the songs": "hát nốt các bài Sing"
+  "rest of the songs": "hát nốt các bài Sing",
+  "You must be level \u0001 or higher to teleport there.": "Cần đạt cấp \u0001 trở lên để dịch chuyển đến đó.",
+  "You must be level \u0001 or lower to teleport there.": "Chỉ nhân vật cấp \u0001 trở xuống mới được dịch chuyển đến đó.",
+  "You must be level \u0001 to \u0001 to teleport there.": "Cần có cấp độ từ \u0001 đến \u0001 để dịch chuyển đến đó.",
+  "Enchant support items are not available on this server.": "Máy chủ này chưa hỗ trợ vật phẩm phụ trợ cường hóa.",
+  "Free inventory slots to below 80 percent of capacity before joining the Olympiad.": "Cần dọn túi đồ còn dưới 80% số ô trước khi tham gia Olympiad.",
+  "Only Noblesse can participate in the Olympiad.": "Chỉ nhân vật Noblesse mới được tham gia Olympiad.",
+  "You are already registered on an event waiting list.": "Đã đăng ký trong danh sách chờ sự kiện.",
+  "You cannot participate in the Grand Olympiad Games on a subclass.": "Không thể tham gia Olympiad bằng nghề phụ.",
+  "You cannot participate in the Olympiad while dead.": "Không thể tham gia Olympiad khi đang chết.",
+  "You changed to a subclass and were removed from the Olympiad waiting list.": "Đã rời danh sách chờ Olympiad do chuyển sang nghề phụ.",
+  "You have already joined the waiting list for a class specific match.": "Đã đăng ký chờ trận đấu Olympiad cùng nghề.",
+  "You have already joined the waiting list for a non-class specific match.": "Đã đăng ký chờ trận đấu Olympiad không phân biệt nghề."
 }

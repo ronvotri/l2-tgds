@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "base_release": "1.0",
-  "reference_release": "1.0.5",
+  "reference_release": "1.0.6",
   "payload_files": {
     "BANG-DIEU-KHIEN.bat": "df23ba3d3521d11914ac1f1785e05d62454c4276faf635cc03c70a5beef4a408",
     "CAU-HINH.bat": "2164cca804ad0990e59445fe1404961888aa7e328393356649abead3bf06fae2",
@@ -22,9 +22,9 @@
     "Du-lieu/launcher/Play.ps1": "7ff8f84088725b83f407c0c780415cb95d3d7b7423a844c12d163d5342f34edc",
     "Du-lieu/launcher/Stop.ps1": "4cc21ec43549fae10cf7462e8bbcce8f9afe729ec11c165fd0824dd63379427f",
     "Du-lieu/launcher/update.ps1": "a1c004193c62f6b73b8afdf82c19b6764aa1875f847aec4cece8730811a169ce",
-    "Du-lieu/launcher/version.txt": "9b5ef8bf22ceb6c24f0501a3002fa7b0e510445ce665ab8944a7783afdf4426d",
-    "Du-lieu/libs/GameServer.jar": "74d05a5674752952b6600e9065682aceb9b1b24820ea671e6518ba661b20a63a",
-    "Du-lieu/libs/LoginServer.jar": "224cc9b41cb822df48abed053c00a70503b815d4fdb2325e3bd81f49e4eb7e48",
+    "Du-lieu/launcher/version.txt": "83fb4d9c93dca4ea464c31706cd8161ccc20f08a5f3c5d21c4f4b20dcdf5e841",
+    "Du-lieu/libs/GameServer.jar": "c2d83e36443414bdc54b60c980158fda8a1f230b5fa895a8155a56e217ce9fce",
+    "Du-lieu/libs/LoginServer.jar": "4dc821491b4b2178e9425936c6207b0b90a612c2482e858b35d07aec0ad56b53",
     "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": "9353907dfc8852ad35cacb88844040dfdb9dcc099830ab8c8d9cdc41a3dbf313",
     "Du-lieu/brain/brain_service/config.py": "da5ddb5f09e48ab5f2765d7898c07dababc362076563ab9c6113ebe3a13b4093",
     "Du-lieu/brain/brain_service/contracts.py": "d393ee7a898c678b01a4eb44cce5c82e8e00a2748db3511dd1410b75f0c7f152",
@@ -39,7 +39,7 @@
     "Du-lieu/game/config/ipconfig.xml": "d5ee122cdf741cc88904731e9d61dbec9dcf32bee70f441547bdaefcea05e971",
     "Du-lieu/game/config/NPC.ini": "9e8199a40c646332a38327413c950d2327efcda9ef40bc503da965fcef193181",
     "Du-lieu/game/config/Player.ini": "66d254bab1e64ce4bc8b5d418340e6d8acaa47664b9addd470c40d8e9bcd4159",
-    "Du-lieu/game/config/Rates.ini": "f8ddf7fd13fb08849e20b232fbef875a2c0bbb914d18f5a3116e4a64028dd343",
+    "Du-lieu/game/config/Rates.ini": "046102fe5b14ee2d3c3d456d6ef06784f6e9c60b108d93900ef496b21c0c17ac",
     "Du-lieu/game/data/EnchantSkillTreeData.xml": "65a8fef4153b7d62782279a1d1dc884d68a74e076af705e69eb7323bab423734",
     "Du-lieu/game/config/Custom/FakePlayers.ini": "4ca6a46553357e780adfe3d9939cf9bc588b9d9aa9b62bbc121560e66a96359f",
     "Du-lieu/game/data/buylists/3008200.xml": "94cffda44688fa7b609ec104825a2a534ab0134d6fd3f14005718477bf25d965",
@@ -169,7 +169,7 @@
     "Du-lieu/game/modules/living-population/data/zone_renames.tsv": "5fd236b97e42db1fd33510374e988c3580e170b2dcf248faa2423d73eccaa2d1",
     "Du-lieu/game/modules/living-population/scripts/LivingPopulationModule.java": "c2e0b83dc08cd33d00aabbb1a4ed6e3f8cfd97426d7c78750703abc6e012834b",
     "Du-lieu/game/modules/living-population/data/fight/side_quests.tsv": "a74707e5199d4001a7704bf878507d5ce0c9d331483416311f88bcf391998aa3",
-    "Du-lieu/tools/l2admin/index.html": "80f889d8edce82245ffefc0af9cdc133c435b83ec31c77e1a47bb6b45e27875b",
+    "Du-lieu/tools/l2admin/index.html": "87891594eea9cd9fdddf778078d15c0f8819de094b50566a477ff28922a713ce",
     "Du-lieu/tools/l2admin/item-icons.js": "51f19fd1288ef04fda7e748dad435961e7ede58f8a25125586a51c09709475de",
     "Du-lieu/tools/l2admin/item-icons.webp": "d5f4f521a02b4f97e8b553193ad207ca2b145b1c827d6b966ea363af077b4c6f",
     "Du-lieu/launcher/Shared.ps1": "769bf24d4db87d6335ed967103df28c87e8d8d4558728ca0c7b3334c63bf48b3",
@@ -238,7 +238,8 @@
     "Du-lieu/game/data/scripts/quests/Q00501_ProofOfClanAlliance/Q00501_ProofOfClanAlliance.java": "76c611706e837853082e43682d55b6221ebdec9c72f5c17dc1f801b5c11bd100",
     "Du-lieu/game/data/scripts/quests/Q00242_PossessorOfAPreciousSoul2/Q00242_PossessorOfAPreciousSoul2.java": "5d9855d7ae0d5e5771758b444909ac738b8b87e5045b636e2774686f441d9001",
     "Du-lieu/game/data/scripts/quests/Q00246_PossessorOfAPreciousSoul3/Q00246_PossessorOfAPreciousSoul3.java": "26a92e9e4d3ea75e04ff04a2f922cf7eb5044fa1c1032bab7b1ece5f45f1d967",
-    "Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java": "e7d904c2fe274ec88904f7d154423f436738831f72cfab095411bf6e7e8187f9"
+    "Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java": "e7d904c2fe274ec88904f7d154423f436738831f72cfab095411bf6e7e8187f9",
+    "Du-lieu/game/data/xsd/teleporterData.xsd": "891a2f76d52998a8169afbee502da45299ff79e049b4f6df8330a683c9c9f371"
   },
   "unchanged_baseline_client_required": true,
   "preserve_paths": [
