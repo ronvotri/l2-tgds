@@ -1,7 +1,7 @@
 {
-  "release": "1.0.5",
+  "release": "1.0.6",
   "base_release": "1.0",
-  "upstream_version": "v0.5.6",
+  "upstream_version": "v0.5.8",
   "baseline_archive_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
   "cumulative": true,
   "includes_releases": [
@@ -14,7 +14,8 @@
     "1.0.34",
     "1.0.4",
     "1.0.4.1",
-    "1.0.5"
+    "1.0.5",
+    "1.0.6"
   ],
   "supported_upgrade_from": [
     "1.0",
@@ -27,9 +28,10 @@
     "1.0.34",
     "1.0.4",
     "1.0.4.1",
-    "1.0.5"
+    "1.0.5",
+    "1.0.6"
   ],
-  "revision": "installer-crlf-20261130",
+  "revision": "living-worlds-058-vi-20261201",
   "supported_server_versions": [
     "v0.4.5",
     "v0.4.6",
@@ -38,24 +40,26 @@
     "v0.4.10",
     "v0.5.2",
     "v0.5.3",
-    "v0.5.6"
+    "v0.5.6",
+    "v0.5.7",
+    "v0.5.8"
   ],
-  "published_date": "2026-11-30",
-  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.5.zip",
-  "bytes": 11550960,
-  "sha256": "307310bfac650717f5187cd167e06f57b97d90b9f8a05ab1928526b53aa5bed6",
-  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.5-build-5/L2-VietHoa-Patch-1.0-len-1.0.5.zip",
-  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.5-build-5",
-  "source_commit": "d0e45f87f296cd2c5ad0e0957445ee6da36e91b1",
-  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46417935121",
-  "game_server_sha256": "74d05a5674752952b6600e9065682aceb9b1b24820ea671e6518ba661b20a63a",
-  "payload_files": 236,
+  "published_date": "2026-12-01",
+  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.6.zip",
+  "bytes": 11772879,
+  "sha256": "853e24ce12fe4a61373035b99b9c6cc7ddaac81c4ebccbd91ac5a312a07af926",
+  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.6-build-6/L2-VietHoa-Patch-1.0-len-1.0.6.zip",
+  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.6-build-6",
+  "source_commit": "47d6f7ed60b0bdcd8d0b20297836f66c32e7cd5e",
+  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46648728239",
+  "game_server_sha256": "c2d83e36443414bdc54b60c980158fda8a1f230b5fa895a8155a56e217ce9fce",
+  "payload_files": 237,
   "scripts_compiled": 928,
   "native_loot_inventory_cases": 23,
   "native_buff_checks": 9,
+  "real_cmd_cases": 8,
   "buff_default_minutes": 120,
   "client_gameplay_tested": false,
-  "classic_map_optional": true,
   "optional_classic_map": {
     "filename": "LivingWorld-Classic-P110-map-fix.zip",
     "bytes": 2925,
@@ -65,8 +69,5 @@
     "file": "system/MinimapRegion_Classic.dat",
     "file_sha256": "a1b6a1821a8ae7fd5d97e3e889401c6a772ac30fd077c7f1e0a73d0a86630248",
     "automatically_applied": false
-  },
-  "windows_launcher_real_cmd_cases": 8,
-  "windows_launcher_format": "ASCII/no BOM/CRLF",
-  "installation_policy": "Full 1.0 plus this latest ZIP; no extra or sequential patches required"
+  }
 }

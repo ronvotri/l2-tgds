@@ -1,5 +1,9 @@
 # L2-TGDS · Lineage II Living Worlds — Sổ tay nghiên cứu & phát triển
 
+## Phát hành mới nhất — 1.0.6 / v0.5.8 (01/12/2026)
+
+Đã gộp v0.5.7–v0.5.8, build/QA trên máy và GitHub thành công. [ZIP tích lũy từ full1.0](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.6-build-6) · [Nội dung và giới hạn QA](docs/RELEASE-SHARE-1.0.6.md) · [Checksum](releases/1.0.6.json) · [Thông báo group](announcements/1.0.6.txt). Sửa bot/taming, bot đóng shop khi vào đội, vật phẩm nhiệm vụ, module và Classic. Giữ Việt hóa/AI/save/cấu hình/buff mặc định120 phút; một patch mới nhất là đủ. Các mốc 1.0.5 và nghiên cứu bên dưới là lịch sử.
+
 > Kho tài liệu tiếng Việt để **theo dõi Living Worlds**, bảo vệ dự án **Việt hóa Lineage II**, thử nghiệm AI bot và chuẩn bị cho việc phát triển tiếp bằng GitHub/Codex.
 >
 > **Cập nhật tài liệu:** 2026-12-01. **Đây không phải source code chính thức của Living Worlds**, cũng không chứa client game, bản quyền tài nguyên, database hay bản sao save.

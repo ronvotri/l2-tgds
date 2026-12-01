@@ -1,5 +1,9 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## 01/12/2026 — 1.0.6 / Living Worlds v0.5.8
+
+Owner approved 1.0.6. Local build/QA/main+demo install complete, save/config retained. Includes v0.5.7 taming/quest fixes and v0.5.8 shops/party/module/Classic fixes. See [release and QA](docs/RELEASE-SHARE-1.0.6.md), source lock and actual release metadata. Preserve main AI port5000/demo15444, all Vietnamese mods,120min buff defaults. Single cumulative ZIP from immutable full1.0; E:\L2-Phat-Hanh is local export location. Compare local ZIP hash with GitHub asset digest; no repeat download. Actions run46648728239 rebuilds/publishes the source; actual outcome in releases/latest.json. Gameplay/Classic/AI inference/soak not run. Prior status below is historical.
+
 ## Nghiên cứu mới 01/12/2026 — v0.5.7 và Content Forge [UPSTREAM / NOT RUN]
 [Chi tiết](docs/RESEARCH-LW-0.5.7-CONTENT-FORGE.md) · [Issue #16](https://github.com/ronvotri/l2-tgds/issues/16) · [Issue #17](https://github.com/ronvotri/l2-tgds/issues/17). Checkpoint theo releases/latest.json: **1.0.5 / v0.5.6 build-5**, installer-crlf-20261130; giữ mốc full1.0 và patch cũ. Ưu tiên fix taming gây kẹt lv1 (test ON/OFF), Living friend sau restart, quest NPC grants không nhân với quest drop rate, Classic/GM Alt+G. Giữ toàn bộ mod/taming data, buff 120 phút/menu fix, ASCII/CRLF BAT; không reset. File interface Classic mới chưa nhận, khác map fix. Forge alpha chỉ thử trên clone, content pack riêng; shops/teleport/enchant scrolls/pets/dyes/zones cần core chưa merge theo thông báo. Chưa build hoặc phát hành 0.5.7; không tự đặt số share.
 
