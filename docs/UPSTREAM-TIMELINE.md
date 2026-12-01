@@ -1,5 +1,9 @@
 # Niên biểu cập nhật Living Worlds (tổng hợp đến 2026-11-18)
 
+## Living Worlds v0.5.7 — changelog nhận 01/12/2026 [UPSTREAM]
+Taming bật không còn làm Living bot kẹt lv1; hồi HP/MP đầy trước hunt, batch học skill, friend giữ Living identity sau restart. Quest multiplier chỉ nhân monster quest drops, không nhân NPC quest grants. Classic friend chat/status, macros, Raid Board pagination, spiritshot popup, cubic/level/dye, unequip, clan refresh, GM Alt+G và interface captions fix riêng. Content Forge v1.0.0-alpha là desktop tool riêng cho Interlude, có giới hạn core. [Chi tiết/QA](RESEARCH-LW-0.5.7-CONTENT-FORGE.md). Mốc 1.0.5 / v0.5.6 build-5 đã phát hành 30/11 theo metadata; v0.5.7 chưa tích hợp.
+
+
 ## Living Worlds v0.5.0–v0.5.2 — changelog nhận 2026-11-28 [UPSTREAM]
 - **v0.5.0:** Classic protocol 110, port login 12306, cùng account/character với Interlude; client riêng chưa ổn định. Market sống, offline stalls, 5 buy orders/48h, bot trade shop người chơi; raid giảm 25% mặc định, raid simulation, quest lv36, gear/support, KoboldCPP, monitor economy. Cập nhật cả GameServer.jar/LoginServer.jar và 6 config; backup path nguồn ghi before-v0.4.11. Khuyên reset population nhưng không bắt buộc.
 - **v0.5.1:** Classic sửa DC khi login character có Clan, member list/skills/status/privileges và invitations (name/target/Academy).
