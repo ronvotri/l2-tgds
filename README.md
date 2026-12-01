@@ -2,7 +2,7 @@
 
 > Kho tài liệu tiếng Việt để **theo dõi Living Worlds**, bảo vệ dự án **Việt hóa Lineage II**, thử nghiệm AI bot và chuẩn bị cho việc phát triển tiếp bằng GitHub/Codex.
 >
-> **Cập nhật tài liệu:** 2026-11-30. **Đây không phải source code chính thức của Living Worlds**, cũng không chứa client game, bản quyền tài nguyên, database hay bản sao save.
+> **Cập nhật tài liệu:** 2026-12-01. **Đây không phải source code chính thức của Living Worlds**, cũng không chứa client game, bản quyền tài nguyên, database hay bản sao save.
 
 ## Build patch bằng Codex Cloud
 
@@ -14,6 +14,9 @@
 - Có **1.0–1.0.4.1 chỉ cài patch 1.0.5**, không cần chuỗi patch trung gian.
 - [Nội dung/QA](docs/RELEASE-SHARE-1.0.5.md) · [Metadata/checksum](releases/1.0.5.json) · [Thông báo group](announcements/1.0.5.txt).
 - GitHub lưu docs/công cụ/checksum; ZIP game/AI và save phân phối riêng. [Luật nhặt đồ](docs/BOT-LOOT.md).
+
+## Nghiên cứu 01/12/2026 — v0.5.7 và Content Forge Alpha
+**[UPSTREAM / chưa tích hợp]** v0.5.7 sửa bot kẹt lv1 khi Beast Collar Taming bật, hồi HP/MP trong town, học skill theo nhóm, giữ Living friend qua restart, quest drop multiplier và Classic/GM Alt+G. Content Forge v1.0.0-alpha là tool tạo nội dung Interlude tùy chọn, một số loại content còn cần core mới chưa merge. [Nghiên cứu/QA](docs/RESEARCH-LW-0.5.7-CONTENT-FORGE.md) · [Update #16](https://github.com/ronvotri/l2-tgds/issues/16) · [Forge #17](https://github.com/ronvotri/l2-tgds/issues/17). Mốc phát hành vẫn **1.0.5 / v0.5.6 build-5**, không đổi metadata/ZIP. Chưa kiểm tra app, gói 0.5.7 hoặc interface Classic.
 
 ## Nghiên cứu upstream mới — v0.5.0–v0.5.2 (2026-11-28)
 **[UPSTREAM / chưa tích hợp]** Classic protocol 110 (login 12306) song song Interlude, dùng chung account/character; client riêng còn bất ổn. Market sống, offline bot stalls, buy orders (tối đa 5, 48h), raid yếu hơn 25% mặc định, quest/class gear/support mới, KoboldCPP tùy chọn. v0.5.1 sửa Clan trên Classic, v0.5.2 sửa auto shots/DC. Reset Living Population được khuyên nhưng **không bắt buộc**; không tự reset. [Nghiên cứu và QA](docs/RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md) · [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14).
