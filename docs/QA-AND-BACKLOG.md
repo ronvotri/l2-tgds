@@ -1,5 +1,13 @@
 # QA & backlog triển khai
 
+## 01/12/2026 — QA v0.5.7 và Forge alpha [PLAN / NOT RUN]
+- [ ] Taming ON/OFF, bot lv1 progression; không mất tamed_pet data; town HP/MP, trainer batch, Living friend restart. Quest drop rate >1 không nhân NPC grant, Trial of the Guildsman.
+- [ ] Classic friend/macro/CB pager/spiritshots/cubics/dye/unequip/clan refresh/GM Alt+G quyền và interface file riêng; Interlude regression.
+- [ ] Core diff và cumulative upgrade/rollback từ 1.0 tới 1.0.5, giữ các core hashes, menu buff + 120 phút, AI/loot/taming/GM/Raid Curse, ASCII/CRLF BAT, không reset. [Issue #16](https://github.com/ronvotri/l2-tgds/issues/16).
+- [ ] Forge alpha clone: compatibility từng loại nội dung, unsigned app safety, ID collision, server/client diff, import/undo, custom NPC/quest/monster và bot economy; tùy chọn pack riêng. [Issue #17](https://github.com/ronvotri/l2-tgds/issues/17).
+[Chi tiết](RESEARCH-LW-0.5.7-CONTENT-FORGE.md). Mốc phát hành **1.0.5 / v0.5.6 build-5**; không coi các checklist lịch sử là trạng thái build mới.
+
+
 ## QA mới — v0.5.0–v0.5.2 [UPSTREAM / NOT RUN]
 [Ma trận test đầy đủ 050-P0/P1/P2](RELEASE-LIVING-WORLDS-0.5.0-0.5.2.md#9-qa-đề-xuất--not-run) · [Issue #14](https://github.com/ronvotri/l2-tgds/issues/14).
 - [ ] P0: Full/hotfix chain, Classic 110 chính thức, cả hai JAR, 6 config merge, đường backup thực; tái áp locale, nhặt hộ, Raid Curse, GM tools, AI và launcher.
