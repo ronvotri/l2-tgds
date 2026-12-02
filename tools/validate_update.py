@@ -65,6 +65,7 @@ def brain_tests(runtime):
  import guide_support as guide,wiki_support as wiki
  questions={'buffduration':'tang thoi gian dance sing the nao?','warlock':'tim Warlock trong GM sao?','alt':'.alt dung the nao?','petcall':'bat pet roi goi ra sao?','loot':'bot nhat do ve tui sao?','curse':'Raid Curse la gi?','raid':'to chuc raid boss the nao?','mana':'Prophet co Empower khong?','team':'lenh !tim pt dung the nao?','admin':'lam sao bat GM?','account':'tao tai khoan the nao?','save':'lam sao luu va tat server?','custombots':'tao bot lv1 class Duelist the nao?','itemids':'list item tao do o dau?','huntsetup':'lenh pull 3 dung sao?','petawaken':'thu cung thuc tinh the nao?','subnoble':'lam nhiem vu Noblesse sao?','classquests':'nhiem vu chuyen nghe the nao?'}
  guide.address_vi.address=lambda _:'bà'
+ questions['craftorders']='dat che tao gear voi bot the nao?'
  for topic,q in questions.items():
   row=guide.lookup(q);assert row and row['id']==topic,(q,topic,row)
   for mode in ['WHISPER','PARTY','SAY','SHOUT']:

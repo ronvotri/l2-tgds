@@ -1,5 +1,17 @@
 # Việt hóa 1.0.7 / Living Worlds v0.5.10
 
+## Bổ sung cùng 1.0.7 — v0.5.11, revision living-worlds-0511-vi-20261202
+
+Chủ dự án yêu cầu giữ số1.0.7 và gộp v0.5.11 ngày02/12/2026. ZIP v0.5.10/build7 và checksum được giữ trong lịch sử; metadata mới chỉ chốt bằng artifact đã kiểm thử. Mọi mốc1.0 đến1.0.7 cũ dùng một ZIP tích lũy mới nhất, không cần gói vá nhỏ hay chuỗi patch.
+
+- Đặt craft với mọi Living bot thợ gear phù hợp; My orders hiện đơn craft/thợ/thành/trạng thái/tiền còn thiếu. Đơn cũ của Sateya được upstream giữ nguyên.
+- Thợ học recipe nhặt được khi đủ điều kiện; gear của hunter và shot shops được đưa vào Market Buy. Classic augmentation được sửa ở core; không đụng file client Interlude.
+- Việt hóa thông báo/header Market mới, thêm trang Đặt chế tạo và trả lời bot/wiki. Sửa lớp lệnh Việt giữ `trade` để nhận đồ craft; `nhan do che tao`, `kiem tra don`, `huy don che tao` tương ứng trade/status/cancel. Giữ `chot di` → deal cho xác nhận mua bán cũ.
+- Gói thực chỉ đổi MODULE.md, version.txt và hai JAR so với v0.5.10.85 mục core đã rà,3607 mục sau gộp; config, item catalog9215, quest index344/9449,120min defaults và các tùy chỉnh khác giữ nguyên.
+- Đang kiểm tra build/native/installer và đường nâng từ1.0.7 đã phát hành. Chưa chơi thử một đơn craft thực, AI inference, Classic augmentation hoặc toàn bộ nhiệm vụ.
+
+Phần bên dưới là lịch sử build7/v0.5.10, không coi checksum cũ là ZIP v0.5.11.
+
 Chủ dự án yêu cầu 02/12/2026: gộp v0.5.9 và v0.5.10, hướng dẫn tạo đồ/ID, chỉnh bãi quái/camp-pull, và để các bot hướng dẫn tính năng/quest khi được hỏi tự nhiên. Một ZIP tích lũy từ full 1.0; giữ bản cũ, AI, save, cấu hình và mặc định buff 120 phút.
 
 ## Nội dung

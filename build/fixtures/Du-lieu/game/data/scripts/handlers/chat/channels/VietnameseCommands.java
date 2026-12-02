@@ -226,6 +226,9 @@ public final class VietnameseCommands {
     /** Explicit trade confirmations only, used for bot PMs, never human PMs. */
     public static String tradeReply(String text) {
         String q=fold(text).replaceFirst("[.!]+$", "").trim();
+        if(q.equals("trade")||q.matches("nhan do che tao|lay do che tao|nhan hang che tao"))return "trade";
+        if(q.matches("kiem tra don|tinh trang don|xem don che tao"))return "status";
+        if(q.matches("huy don che tao|huy che tao"))return "cancel";
         if(q.matches("(?:dong y|chot|chot di|chot nha|chot nhe|ok chot|toi dong y|tui dong y|minh dong y|mua luon|ban luon|lay luon|giao dich|trade)"))return "deal";
         if(q.matches("(?:khong mua(?: nua)?|khong ban(?: nua)?|huy|huy giao dich|huy mua|thoi khong mua)"))return "cancel deal";
         if(q.matches("(?:(?:dong y|chot|ok)[, ]+)?(?:gap|hen|gap nhau|toi dang|tui dang|minh dang|toi|tui|minh) (?:o |tai )?(?:gk|gatekeeper|cong dich chuyen|nguoi gac cong)(?: (?:gludin|nhe|nha))?"))return "deal meet at gatekeeper";

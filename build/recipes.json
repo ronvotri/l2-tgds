@@ -103,17 +103,17 @@
     "kind": "native",
     "source": "patch",
     "entry": "launcher/version.txt",
-    "sha256": "880be04b10857659fa28bd44415a3e9609f29c222566ed7d027e74cf2198ab03"
+    "sha256": "87974419aba4f05aa6b06828db03b3e0050bacab8e136b23282a35c562cad400"
   },
   "Du-lieu/libs/GameServer.jar": {
     "kind": "core",
-    "sha256": "10fa22d9e750494642420b022bc9fb6b1ad6aefeebe60d45f72a8ca669aaf39a"
+    "sha256": "2c52982d1011a937dac388d6a6b3d9e9bb9d7dd1b024f6ddfa96ce756e13d7f1"
   },
   "Du-lieu/libs/LoginServer.jar": {
     "kind": "native",
     "source": "patch",
     "entry": "libs/LoginServer.jar",
-    "sha256": "7aea581e1b258569d31aca95867fcb11160dad39faadab784fd7ad42d84f9bd9"
+    "sha256": "b84f6e08d3efc15afd7e6dc18d53e79dc9370ec031f2e7633d5aecc19d38280b"
   },
   "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": {
     "kind": "text",
@@ -1027,7 +1027,7 @@
   "Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java": {
     "kind": "text",
     "asset": "overlays/Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java",
-    "sha256": "75dddaf81aa58b71e90c10c8512d5e38db4757f7d564880e554c2e88c47ca84c"
+    "sha256": "96b4f0da84383885b356f6258c3942db7831b3a320aa5247547a947e190f86d8"
   },
   "Du-lieu/brain/guide_support.py": {
     "kind": "text",
@@ -1037,7 +1037,7 @@
   "Du-lieu/brain/knowledge/player_guide_vi.json": {
     "kind": "text",
     "asset": "overlays/Du-lieu/brain/knowledge/player_guide_vi.json",
-    "sha256": "f2a554ab3c003250e09d4eaffa3bad1fc16824c8c8298dbb45d708d2587a9af2"
+    "sha256": "b2f17fedf151d0ecd9caf80353f3d6807de76d718a1246397ade898f19672ffa"
   },
   "Du-lieu/brain/setup_brain.bat": {
     "kind": "patch",
@@ -1372,7 +1372,7 @@
   "Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java": {
     "kind": "text",
     "asset": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java",
-    "sha256": "aed164c8c2701e3c9dbc82efb7f021e7d8b155c34ce22b35cc1cc3e8674de2a6"
+    "sha256": "34dfbf5c3586dbb1e1d6521e7381fd12eb8aac4829c6e5caa83811ec4bd80ffa"
   },
   "Du-lieu/game/data/xsd/teleporterData.xsd": {
     "kind": "native",
@@ -1408,7 +1408,7 @@
     "kind": "native",
     "source": "patch",
     "entry": "game/modules/living-population/MODULE.md",
-    "sha256": "8e18a7e482207a23a9f18e043f353312e407444b0c8407d4757b7f150427c538"
+    "sha256": "1ec347dedaa2ff47819a3d91e6d8861980a9526dc978e07df3bf3b0506b86a66"
   },
   "Du-lieu/game/data/lang/vi/data/html/mods/SchemeBuffer/50008.htm": {
     "kind": "text",

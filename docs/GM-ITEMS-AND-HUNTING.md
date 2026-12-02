@@ -31,6 +31,12 @@ Từ core v0.5.9, Living bot nhận bãi do Forge vẽ và các quái được d
 
 ## Các tính năng bot mới
 
+### Đặt chế tạo với Living bot (bổ sung v0.5.11 vào 1.0.7)
+
+Whisper thợ Living bot làm gear: `craft TEN_ITEM` hoặc `craft ID_ITEM` (tên tiếng Anh chính xác hoặc ID sản phẩm). Thợ báo giá từ cấp chế tạo và recipe thực đã biết; không phải bot nào cũng là thợ gear. Mỗi người chỉ có một đơn craft cùng lúc. `status` xem tiến độ, `cancel` hủy khi đơn chưa bắt đầu. Khi thợ báo đã xong, đến thành được chỉ, mang đủ Adena trên người rồi whisper `trade` để trả tiền và nhận món. Alias Việt: `kiem tra don`, `huy don che tao`, `nhan do che tao`. `trade` không đổi thành `deal` trong lớp lệnh Việt.
+
+Alt+B → Chợ → Craft liệt kê các món hiện làm được, chọn thợ giá thấp nhất cho từng món, kèm tên/thành. Đơn của bạn hiển thị đơn craft, thợ, trạng thái và tiền còn phải trả. Đơn cũ đã đặt với Sateya vẫn ở Sateya; đừng đặt thêm với thợ khác khi còn đơn. Hàng phải được giao qua cơ chế thợ, không tự tạo bằng GM.
+
 - Bảng cấu hình → Living Population → **Bot tùy chỉnh**: đặt tên, race, giới tính, ngoại hình, class đích, cấp bắt đầu 1–80 và thành quê. GM cũng dùng `.livingpop create name=BanDongHanh class=Duelist level=1`, rồi `.livingpop on BanDongHanh`. Thiết kế mới mặc định tắt; bật mới chờ slot. Class đích phải là nghề 3, không phải chọn class khởi đầu. Bot thay slot ngẫu nhiên trong PopulationSize, không tự tăng tổng dân số; bot cũ/save giữ nguyên.
 - Muốn người chơi thường tạo qua Alt+B: bật `CustomBotsBoard`, mặc định tắt; `CustomBotsPerAccount` mặc định 2. Bản vá giữ lựa chọn riêng, không tự bật.
 - Thẻ Living bot → **Tặng vật phẩm**: chọn bot, ô đồ và số lượng; xác nhận kết quả sau tick. Khác với `//create_item`, vốn tạo vào túi người chơi GM. Không mặc định vượt luật grade/class hoặc vũ khí cursed/hero.

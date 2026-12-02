@@ -1043,5 +1043,14 @@
   "cant come over after all sry, its on my stall in \u0001 for u, \u0001": "Tui chưa qua được, giữ ở quầy \u0001 cho bạn rồi, \u0001.",
   "cant come over after all sry, my buy stall in \u0001 takes it at \u0001": "Tui chưa qua được, quầy thu mua ở \u0001 vẫn mua giá \u0001 nha.",
   "Given by admin tools (gifts, starting levels)": "Được cấp từ công cụ GM (quà, cấp bắt đầu)",
-  "Items given by admin tools (gifts, starting levels)": "Vật phẩm được cấp từ công cụ GM (quà, cấp bắt đầu)"
+  "Items given by admin tools (gifts, starting levels)": "Vật phẩm được cấp từ công cụ GM (quà, cấp bắt đầu)",
+  "That crafter is not taking orders right now.": "Thợ này hiện chưa nhận đơn chế tạo.",
+  "Your order went to \u0001. The answer comes as a whisper.": "Đã gửi đơn đến \u0001. Thợ sẽ trả lời qua tin riêng.",
+  "Being made": "Đang chế tạo",
+  "Queued": "Đang chờ",
+  "Ready, come and trade": "Đã xong, đến nhận đồ",
+  "Waiting for your yes": "Chờ xác nhận yes",
+  "You already have a craft job with \u0001. Whisper them 'status'. One job at a time.": "Đã có đơn chế tạo với \u0001. Whisper 'status' để xem tiến độ; chỉ một đơn mỗi lúc.",
+  "Your craft job is with \u0001, not me. Whisper them 'status'. One job at a time.": "Đơn chế tạo đang ở \u0001. Whisper thợ đó 'status'; chỉ một đơn mỗi lúc.",
+  "Recipes crafters found and learned": "Recipe thợ nhặt được và đã học"
 }

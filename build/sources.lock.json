@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "upstream_version": "v0.5.10",
+  "upstream_version": "v0.5.11",
   "share_version": "1.0.7",
   "sources": [
     {
@@ -12,10 +12,10 @@
     },
     {
       "id": "patch",
-      "url": "https://updates.l2livingworlds.space/releases/v0.5.10-patch/L2J-Offline-Patch.zip",
-      "sha256": "35e04d2470cc20fe2997472b8f6c49f42fd5f83a7035d30d7002956e28ed4540",
-      "bytes": 9295704,
-      "filename": "official-v0510.zip"
+      "url": "https://updates.l2livingworlds.space/releases/v0.5.11-patch/L2J-Offline-Patch.zip",
+      "sha256": "5bc22894a429a5c66c65d10ed43f0959fce8c7454e4ceb5198c737d387f3632f",
+      "bytes": 9306485,
+      "filename": "official-v0511.zip"
     }
   ],
   "java_version": "25.0.5.1",

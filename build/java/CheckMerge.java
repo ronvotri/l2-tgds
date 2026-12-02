@@ -36,6 +36,8 @@ public class CheckMerge {
   for(String q:new String[]{"nhảy lại","nhay lai","múa lại","mua lai","dance lai"})if(!VietnameseCommands.order(q).equals("dance"))throw new AssertionError(q);
   for(String q:new String[]{"resing","sing again","sing","dance"})if(!VietnameseCommands.order(q).equals(q))throw new AssertionError(q);
   if(!VietnameseCommands.tradeReply("chot di").equals("deal"))throw new AssertionError();
+  for(String q:new String[]{"craft 2386","craft Blue Wolf Boots","order 2386","status","cancel","trade"})if(!VietnameseCommands.tradeReply(q).equals(q))throw new AssertionError("craft command rewritten: "+q);
+  if(!VietnameseCommands.tradeReply("nhan do che tao").equals("trade")||!VietnameseCommands.tradeReply("kiem tra don").equals("status")||!VietnameseCommands.tradeReply("huy don che tao").equals("cancel"))throw new AssertionError("craft aliases");
   String offer=FakePlayerChatManager.partyOfferLine("Bounty Hunter",34);
   if(!offer.contains("Bạn muốn lập đội")||!offer.contains("Bounty Hunter")||!offer.contains("34"))throw new AssertionError(offer);
   Method parse=FakePlayerChatManager.class.getDeclaredMethod("parseLfp",String.class,List.class,List.class);parse.setAccessible(true);

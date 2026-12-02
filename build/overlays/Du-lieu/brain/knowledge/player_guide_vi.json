@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "version": "2026-12-02-v0.5.10",
+  "version": "2026-12-02-v0.5.11",
   "topics": [
+    {
+      "id": "craftorders",
+      "title": "Đặt chế tạo với Living bot",
+      "section": "craft",
+      "patterns": [
+        "(?:craft|che tao|dat lam|don che tao|tho ren|tho che tao)"
+      ],
+      "reply": "Whisper Living bot chế tạo gear: craft TEN_ITEM hoặc craft ID. Một đơn mỗi lúc; status xem tiến độ, cancel hủy khi chưa làm. Khi sẵn, đến thành bot báo, mang đủ Adena rồi whisper trade để nhận. Alt+B → Chợ → Craft/Đơn của bạn xem thợ, giá và tiến độ.",
+      "lines": []
+    },
     {
       "id": "petawaken",
       "title": "Thức tỉnh và lột xác thú",
