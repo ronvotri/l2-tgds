@@ -10,6 +10,9 @@ app=Flask(__name__);app.config['MAX_CONTENT_LENGTH']=8*1024**2
 lock=threading.Lock()
 READ_PREFIXES=('game/config','game/modules','game/data','game/log')
 XML_WRITES={'game/data/PhantomPlaystyles.xml','game/data/BotClans.xml','game/data/FakePlayerBehavior.xml','game/data/Routes.xml'}
+MODULE_MAP_FILES={f'game/modules/living-population/data/{n}' for n in ('zones.xml','town_walks.xml','quest_places.xml','zone_combat.tsv','zone_renames.tsv','map_edits.json')}
+MODULE_LIST_FILES={f'game/modules/living-population/config/{n}' for n in ('names.txt','titles.txt')}
+
 def path_for(name,write=False):
  if not isinstance(name,str) or '\x00' in name or '\\' in name or ':' in name or name.startswith('/'):abort(400)
  p=(ROOT/name).resolve()
@@ -17,11 +20,11 @@ def path_for(name,write=False):
  n=p.relative_to(ROOT).as_posix()
  config=(n.startswith('game/config/') or n.startswith('game/modules/') and '/config/' in n) and p.suffix.lower()=='.ini'
  if write:
-  if not (config or n in XML_WRITES or n=='game/log/LivingPopulation-requests.json'):abort(403)
+  if not (config or n in XML_WRITES or n in MODULE_MAP_FILES or n in MODULE_LIST_FILES or n=='game/log/LivingPopulation-requests.json'):abort(403)
  else:
   if p.is_dir():
    if not any(n==x or n.startswith(x+'/') or x.startswith(n+'/') for x in READ_PREFIXES):abort(403)
-  elif not (config or n.startswith('game/data/') and p.suffix.lower() in {'.xml','.xsd','.png','.jpg','.jpeg','.json','.txt'} or n.startswith('game/log/LivingPopulation') and p.suffix.lower() in {'.json','.txt'}):abort(403)
+  elif not (config or n in MODULE_MAP_FILES or n in MODULE_LIST_FILES or n.startswith('game/data/') and p.suffix.lower() in {'.xml','.xsd','.png','.jpg','.jpeg','.json','.txt'} or n.startswith('game/log/LivingPopulation') and p.suffix.lower() in {'.json','.txt','.csv','.jsonl'}):abort(403)
  return p
 @app.before_request
 def restrict():

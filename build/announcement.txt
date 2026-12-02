@@ -1,5 +1,5 @@
-🎮 Việt hóa 1.0.6 — Living Worlds v0.5.8
-• Sửa bot không săn khi bật bắt thú; bot đang bán hàng chịu đóng shop và theo đội.
-• Sửa vật phẩm quest bị nhân sai, cải thiện học skill và hồi HP/MP của bot.
-• Bổ sung hỗ trợ module và nhiều sửa lỗi Classic: bạn bè, Olympiad, cường hóa, tháo đồ.
-Chỉ cần bản full 1.0 + patch 1.0.6 mới nhất, không cài từng patch cũ. Giữ save, AI, Việt hóa, cấu hình riêng và buff mặc định 120 phút.
+🎮 Việt hóa 1.0.7 — Living Worlds v0.5.10
+• Cập nhật bot tùy chỉnh, tặng đồ cho bot và giao dịch WTS/WTB của Living bot.
+• Thêm danh mục 9.215 ID item: tìm kiếm, lọc và sao chép lệnh tạo đồ ngay từ bảng GM.
+• Bổ sung hướng dẫn camp/pull tiếng Việt, bãi quái, tính năng và nguồn tham chiếu nhiệm vụ để hỏi bot tự nhiên.
+Chỉ cần full 1.0 + patch 1.0.7 mới nhất. Giữ save, AI, Việt hóa, cấu hình riêng và buff mặc định 120 phút; không cần cài từng patch cũ.

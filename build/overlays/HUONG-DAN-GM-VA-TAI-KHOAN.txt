@@ -1,4 +1,4 @@
-﻿L2 VIỆT HÓA 1.0.32 — TẠO TÀI KHOẢN, BẬT GM VÀ THÊM ĐỒ
+L2 VIỆT HÓA 1.0.32 — TẠO TÀI KHOẢN, BẬT GM VÀ THÊM ĐỒ
 
 1. CÀI PATCH
 Đã có bản đầy đủ 1.0: giải nén patch 1.0.32 cạnh CHOI-NGAY.bat và Du-lieu, chạy CAP-NHAT-1.0.32.bat. Không cần cài từng patch. Giữ tài khoản, nhân vật, thế giới, AI và cấu hình riêng.
@@ -34,3 +34,7 @@ Nếu //admin chưa chạy: kiểm tra đã khởi động lại server, đúng 
 Nếu thiếu nút GM: patch chưa được giải nén/cài đúng chỗ. Tìm QUAN-LY-GM.bat ngay cạnh CHOI-NGAY.bat.
 GM có thể được đặt ẩn/bất tử khi đăng nhập theo cấu hình server; đây không phải mất nhân vật.
 Không cần xóa save, tạo lại nhân vật hoặc tải lại model AI. Nếu còn lỗi, gửi ảnh thông báo; không gửi mật khẩu hay database.
+
+
+BỔ SUNG 1.0.7
+Tra ID: mở DANH-MUC-VAT-PHAM.html hoặc nút Tra ID vật phẩm trong bảng GM. Hướng dẫn bãi quái/lure: HUONG-DAN-ITEM-BAI-QUAI.txt cạnh CHOI-NGAY.bat. Có thêm Living bot tùy chỉnh và tặng đồ cho bot từ bảng cấu hình.

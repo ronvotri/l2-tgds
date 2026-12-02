@@ -1,7 +1,70 @@
 {
   "schema": 1,
-  "version": "2026-11-29-v0.5.6",
+  "version": "2026-12-02-v0.5.10",
   "topics": [
+    {
+      "id": "petawaken",
+      "title": "Thức tỉnh và lột xác thú",
+      "section": "quests",
+      "patterns": [
+        "(?:lot xac|thuc tinh|tien hoa|nang cap).*(?:thu|pet|tame)",
+        "(?:pet|thu cung|tame).*(?:lot xac|thuc tinh|tien hoa|nang cap)"
+      ],
+      "reply": "Thú taming: mở trang vòng cổ đúng con → Thức tỉnh. Lần đầu cần pet cấp 30; lần hai cần đã thức tỉnh lần một và đủ cấp theo cấu hình. Xem điều kiện trên trang pet, không dùng vòng cổ con khác. Đây khác chuyển nghề nhân vật và tiến hóa pet retail.",
+      "lines": []
+    },
+    {
+      "id": "classquests",
+      "title": "Chuyển nghề và lột xác",
+      "section": "quests",
+      "patterns": [
+        "chuyen nghe|chuyen chuc|lot xac|nhiem vu.*(?:class|nghe)|quest.*class"
+      ],
+      "reply": "Chuyển nghề 1/2/3 khác Subclass, Noblesse và thức tỉnh pet. Cho tui tên quest tiếng Anh, nghề, cấp, NPC đang gặp và vật phẩm chứng nhận. Bot có dữ liệu NPC mở quest/hội thoại; không tự đọc được tiến độ người chơi. Xem .lenhgame → Nhiệm vụ.",
+      "lines": []
+    },
+    {
+      "id": "subnoble",
+      "title": "Subclass và Noblesse",
+      "section": "quests",
+      "patterns": [
+        "subclass|sub class|nghe phu|noblesse|quy toc"
+      ],
+      "reply": "Subclass và Noblesse là hai tuyến khác nhau. Hỏi kèm tên quest, cấp và NPC đang vướng; Fate’s Whisper và Mimir’s Elixir thuộc tuyến Subclass, Possessor of a Precious Soul thuộc Noblesse. Bot không tự xác nhận đủ điều kiện hay đã hoàn thành quest.",
+      "lines": []
+    },
+    {
+      "id": "itemids",
+      "title": "Danh mục ID vật phẩm",
+      "section": "items",
+      "patterns": [
+        "(?:list|danh sach|danh muc|tra|tao|them|id).*(?:item|vat pham|do gm)",
+        "(?:item|vat pham).*(?:id|danh sach|tao|them)"
+      ],
+      "reply": "Bật GM, mở lại server; //itemcreate hoặc //create_item ID SO_LUONG. Tra ID ở nút Tra ID vật phẩm trong bảng GM hoặc DANH-MUC-VAT-PHAM.html cạnh CHOI-NGAY.bat. Có tìm tên tiếng Anh và CSV; vũ khí/giáp tạo 1 món. Xem .lenhgame → Tạo đồ / ID.",
+      "lines": []
+    },
+    {
+      "id": "huntsetup",
+      "title": "Bãi quái và lure",
+      "section": "hunting",
+      "patterns": [
+        "(?:lure|gom quai|keo quai|doi bai|doi spawn|chinh bai|spawn quai|di chuyen quai)",
+        "\\b(?:camp|pull)\\b"
+      ],
+      "reply": "Chat Tổ đội: camp (lap trai). Whisper tank/đấu sĩ/DD trong đội: pull 1/2/3 (gom quai 1/2/3), bot kéo về trại; support từ chối kéo. stop pull dừng gom; break camp bỏ trại. tank pull là kéo boss. Xem .lenhgame → Bãi quái / Lure. Chỉnh spawn cần GM và sao lưu.",
+      "lines": []
+    },
+    {
+      "id": "custombots",
+      "title": "Living bot tùy chỉnh",
+      "section": "custombots",
+      "patterns": [
+        "(?:living bot|livingpop|bot tuy chinh|custom bot|dat ten bot|tao bot.*(?:race|class|cap|lv|ten))"
+      ],
+      "reply": "Bảng cấu hình → Living Population → Bot tùy chỉnh. GM: .livingpop create name=BanDongHanh class=Duelist level=1 rồi .livingpop on BanDongHanh. Class đích phải là nghề 3; bot dùng slot dân số hiện có. Alt+B cần CustomBotsBoard. Xem .lenhgame → Bot tùy chỉnh.",
+      "lines": []
+    },
     {
       "id": "buffduration",
       "title": "Thời lượng buff 2 giờ",

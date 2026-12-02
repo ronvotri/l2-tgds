@@ -34,7 +34,16 @@ def archives(cache,offline=False):
  return lock,result
 def materialize(recipe,zips):
  kind=recipe['kind']
- if kind=='native':b=zips[recipe['source']].read(recipe['entry'])
+ if kind=='questindex':
+  import quest_index
+  b=quest_index.build(zips,DATA/'baseline')
+ elif kind=='catalog':
+  import item_catalog
+  extras=[]
+  for name,item in load(DATA/'compile-fixtures.json').items():
+   if name.endswith('.xml') and ('/items/' in name or '/stats/items/' in name):extras.append((name,materialize(item,zips)))
+  b=item_catalog.generate(item_catalog.rows(zips,extras),recipe['format'])
+ elif kind=='native':b=zips[recipe['source']].read(recipe['entry'])
  elif kind=='text':b=safe(DATA,recipe['asset']).read_bytes()
  elif kind=='patch':
   b=zips[recipe['source']].read(recipe['entry']);assert sha(b)==recipe['base_sha256'],'Upstream text drift: '+recipe['entry']

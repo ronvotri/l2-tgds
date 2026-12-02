@@ -63,7 +63,7 @@ def installer_tests(out):
 def brain_tests(runtime):
  sys.path.insert(0,str(runtime/'brain'))
  import guide_support as guide,wiki_support as wiki
- questions={'buffduration':'tang thoi gian dance sing the nao?','warlock':'tim Warlock trong GM sao?','alt':'tao bot lv1 sao?','petcall':'bat pet roi goi ra sao?','loot':'bot nhat do ve tui sao?','curse':'Raid Curse la gi?','raid':'to chuc raid boss the nao?','mana':'Prophet co Empower khong?','team':'lenh !tim pt dung the nao?','admin':'lam sao bat GM?','account':'tao tai khoan the nao?','save':'lam sao luu va tat server?'}
+ questions={'buffduration':'tang thoi gian dance sing the nao?','warlock':'tim Warlock trong GM sao?','alt':'.alt dung the nao?','petcall':'bat pet roi goi ra sao?','loot':'bot nhat do ve tui sao?','curse':'Raid Curse la gi?','raid':'to chuc raid boss the nao?','mana':'Prophet co Empower khong?','team':'lenh !tim pt dung the nao?','admin':'lam sao bat GM?','account':'tao tai khoan the nao?','save':'lam sao luu va tat server?','custombots':'tao bot lv1 class Duelist the nao?','itemids':'list item tao do o dau?','huntsetup':'lenh pull 3 dung sao?','petawaken':'thu cung thuc tinh the nao?','subnoble':'lam nhiem vu Noblesse sao?','classquests':'nhiem vu chuyen nghe the nao?'}
  guide.address_vi.address=lambda _:'bà'
  for topic,q in questions.items():
   row=guide.lookup(q);assert row and row['id']==topic,(q,topic,row)
@@ -77,6 +77,27 @@ def brain_tests(runtime):
   row=guide.lookup(q);assert row and row['id']=='songs',(q,row)
   assert 'resing' in guide.answer(q,'TestBot','WHISPER',{'X-Human':'true'}),q
  for q in ['hat lai','nhay lai','resing','sing again']:assert guide.lookup(q) is None,q
+ for q in ['pull 3','camp','gom quai 3','dung gom quai']:assert guide.lookup(q) is None,q
+ import quest_support
+ assert len(quest_support.DATA)==344
+ row=quest_support.lookup('quest 235 bat dau o dau?');assert row and row['starters']
+ assert 'GAME QUEST FACTS' in quest_support.instruction('quest 235 bat dau o dau?')
+ assert quest_support.lookup('quest 99999 bat dau o dau?') is None
+ assert 'đừng bịa' in quest_support.instruction('quest 99999 bat dau o dau?')
+ assert wiki.question('lam sao lot xac thu cung?') and wiki.question('nhiem vu Subclass bat dau the nao?')
+
+def catalog_tests(out):
+ import csv
+ package=next(out.glob('Patch-*'));payload=package/'payload'
+ rows=list(csv.DictReader((payload/'DANH-MUC-VAT-PHAM.csv').read_text(encoding='utf-8-sig').splitlines()))
+ assert len(rows)==9215 and len({r['id'] for r in rows})==9215
+ indexed={int(r['id']):r for r in rows}
+ assert indexed[57]['name']=='Adena' and indexed[9300]['name']=='Broken Beast Flute'
+ assert all(r['command']=='//create_item '+r['id']+' 1' for r in rows)
+ html=(payload/'DANH-MUC-VAT-PHAM.html').read_text(encoding='utf-8')
+ data,_=json.JSONDecoder().raw_decode(html.split('const DATA=',1)[1]);assert len(data)==len(rows)
+ assert html==(payload/'Du-lieu/tools/DANH-MUC-VAT-PHAM.html').read_text(encoding='utf-8')
+ return {'passed':True,'items':len(rows),'unique_ids':True,'taming_included':True,'html_csv_same':True}
 
 import socket,subprocess
 REAL_SOCKET=socket.socket;REAL_RUN=subprocess.run
@@ -106,7 +127,9 @@ def validate(out):
  assert actions>=15,actions
  for f in (runtime/'brain').glob('*.py'):ast.parse(f.read_text(encoding='utf-8-sig'),filename=f.name)
  brain_tests(runtime)
- result={'passed':True,'full_script_compile':True,'html_cold_fallback':True,'xml_files':xml,'quest_action_pages':actions,'python_syntax':True,'model_free_handbook_wiki_personality':True,'installer':installer_tests(out),'not_run':['client gameplay','Classic client','AI model inference','long economy soak','native loot/buff runtime (separate smoke job)']}
+ import test_living_trade_brain
+ trade_brain=test_living_trade_brain.check(runtime/'brain/fpc_brain.py')
+ result={'passed':True,'full_script_compile':True,'html_cold_fallback':True,'xml_files':xml,'quest_action_pages':actions,'python_syntax':True,'model_free_handbook_wiki_personality':True,'living_trade_brain':trade_brain,'catalog':catalog_tests(out),'installer':installer_tests(out),'not_run':['client gameplay','Classic client','AI model inference','long economy soak','native loot/buff runtime (separate smoke job)']}
  b.js(out/'qa-report.json',result);print(json.dumps(result,indent=2))
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--out',default='dist-update');a=p.parse_args();validate(a.out)

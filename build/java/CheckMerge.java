@@ -23,6 +23,15 @@ public class CheckMerge {
   }
   for(String q:new String[]{"move","make way","step aside","let me pass","out of the way","you're blocking"})if(!PhantomMoveAside.isRequest(q))throw new AssertionError(q);
   if(!VietnameseCommands.order("buff mana").equals("recharge"))throw new AssertionError();
+  Class<?> campCommands=Class.forName("org.l2jmobius.gameserver.managers.PhantomPartyCommands");
+  Method pullSize=campCommands.getDeclaredMethod("parsePullSize",String.class);pullSize.setAccessible(true);
+  for(int count=1;count<=3;count++){
+   String english="pull "+count;
+   if(!VietnameseCommands.order("gom quai "+count).equals(english))throw new AssertionError("Vietnamese pull alias");
+   if(((Integer)pullSize.invoke(null,english))!=count)throw new AssertionError("native pull size");
+  }
+  if(!VietnameseCommands.order("lap trai").equals("camp")||!VietnameseCommands.order("giai tan trai").equals("break camp")||!VietnameseCommands.order("dung gom quai").equals("stop pull"))throw new AssertionError("camp aliases");
+  if(!VietnameseCommands.order("TenBot pull 3").equals("TenBot pull 3"))throw new AssertionError("directed command changed");
   for(String q:new String[]{"hát lại","hat lai","sing lai"})if(!VietnameseCommands.order(q).equals("resing"))throw new AssertionError(q);
   for(String q:new String[]{"nhảy lại","nhay lai","múa lại","mua lai","dance lai"})if(!VietnameseCommands.order(q).equals("dance"))throw new AssertionError(q);
   for(String q:new String[]{"resing","sing again","sing","dance"})if(!VietnameseCommands.order(q).equals(q))throw new AssertionError(q);

@@ -242,6 +242,10 @@ public final class VietnameseCommands {
     public static String order(String text) {
         String body=fold(text).replaceFirst("[.!]+$", "");
         if(body.matches("(?:nhuong duong|ne ra|ne chut|tranh ra|cho toi qua|cho minh qua|dung chan duong)"))return "move";
+        if(body.matches("lap trai|cam trai|dong trai"))return "camp";
+        if(body.matches("giai tan trai|bo trai|dung cam trai"))return "break camp";
+        if(body.matches("dung gom quai|dung keo quai"))return "stop pull";
+        if(body.matches("(?:gom quai|keo quai)(?: [123])?"))return "pull"+body.replaceFirst("^(?:gom quai|keo quai)", "");
         if(body.matches("hat lai|sing lai"))return "resing";
         if(body.matches("mua lai|nhay lai|dance lai"))return "dance";
         if(body.matches("buff mana|buff mp|hoi mana|hoi mp|bom mana|bom mp|recharge"))return "recharge";

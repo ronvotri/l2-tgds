@@ -1,11 +1,11 @@
-﻿$ErrorActionPreference='Stop'
+$ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 . (Join-Path $PSScriptRoot 'GMSettings.ps1')
 . (Join-Path $PSScriptRoot 'UiWindow.ps1')
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 $form=New-Object Windows.Forms.Form
-$form.Text='L2 Việt hóa — Quyền GM và tạo vật phẩm';$form.Size=New-Object Drawing.Size(650,410)
+$form.Text='L2 Việt hóa — Quyền GM và tạo vật phẩm';$form.Size=New-Object Drawing.Size(650,465)
 $form.StartPosition='CenterScreen';$form.FormBorderStyle='FixedDialog';$form.MaximizeBox=$false
 $form.BackColor=[Drawing.Color]::FromArgb(23,23,26);$form.ForeColor=[Drawing.Color]::FromArgb(238,225,200)
 $form.Font=New-Object Drawing.Font('Segoe UI',10)
@@ -26,5 +26,8 @@ function Button([string]$text,[int]$x,[scriptblock]$action){$b=New-Object Window
 Button 'Bật GM cho server này' 20 {Change-GM $true}
 Button 'Tắt quyền GM chung' 220 {Change-GM $false}
 Button 'Hướng dẫn / Tạo tài khoản' 420 {Start-Process -FilePath (Join-Path $root 'tools\HUONG-DAN-GM-VA-TAI-KHOAN.html') | Out-Null}
-$footer=Label 'Bảng này chỉ đổi quyền chung; không tạo vật phẩm hoặc sửa nhân vật tự động.' 325 40
+$catalogButton=New-Object Windows.Forms.Button
+$catalogButton.Text='Tra ID vật phẩm / Hướng dẫn bãi quái';$catalogButton.Location=New-Object Drawing.Point(20,325);$catalogButton.Size=New-Object Drawing.Size(590,38);$catalogButton.FlatStyle='Flat'
+$catalogButton.Add_Click({Start-Process -FilePath (Join-Path $root 'tools\DANH-MUC-VAT-PHAM.html') | Out-Null});$form.Controls.Add($catalogButton)
+$footer=Label 'Bảng này chỉ đổi quyền chung; không tạo vật phẩm hoặc sửa nhân vật tự động.' 380 40
 try{Refresh-GM;Show-L2UniqueWindow $form $root 'GM'}catch{[void][Windows.Forms.MessageBox]::Show($_.Exception.Message,'Không mở được bảng GM')}

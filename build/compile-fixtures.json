@@ -442,7 +442,7 @@
   "game/data/scripts/handlers/chat/channels/VietnameseCommands.java": {
     "kind": "text",
     "asset": "fixtures/Du-lieu/game/data/scripts/handlers/chat/channels/VietnameseCommands.java",
-    "sha256": "e7d904c2fe274ec88904f7d154423f436738831f72cfab095411bf6e7e8187f9"
+    "sha256": "aed164c8c2701e3c9dbc82efb7f021e7d8b155c34ce22b35cc1cc3e8674de2a6"
   },
   "game/data/scripts/handlers/chat/commands/admin/AdminAdmin.java": {
     "kind": "patch",
