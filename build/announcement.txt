@@ -1,5 +1,3 @@
-🎮 1.0.7 đã bổ sung Living Worlds v0.5.11!
-• Đặt chế tạo với Living bot thợ gear; xem đơn craft/thợ/thành/tiền còn thiếu trong Market.
-• Thợ học recipe nhặt được, thêm gear và shots vào Market Buy; sửa augmentation Classic.
-• Bổ sung wiki/bot chỉ lệnh craft, status, cancel, trade và sửa nhận đồ craft bằng lệnh trade.
-Ai tải 1.0.7 trước đó hãy tải lại ZIP mới nhất rồi chạy cập nhật. Vẫn chỉ full 1.0 + một patch mới nhất; giữ save, AI, tùy chỉnh, danh mục item và buff 120 phút.
+🎮 Đã sửa lỗi mở Quyền GM / Tạo đồ trong patch 1.0.7 trên Windows.
+Người chơi không thao tác sai; tệp GM bị lỗi mã hóa với Windows PowerShell5.1. Bản mới đã kiểm tra mở bảng, bật/tắt GM, sao lưu và nút tra item.
+Tải lại ZIP 1.0.7 mới nhất, cài rồi mở QUAN-LY-GM.bat để bật GM; sau đó lưu/tắt và mở lại server mới dùng //admin. Giữ toàn bộ v0.5.11, save, AI, tùy chỉnh và buff120 phút. Vẫn chỉ full1.0 + một patch mới nhất.

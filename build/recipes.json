@@ -71,7 +71,7 @@
   "Du-lieu/launcher/GM.ps1": {
     "kind": "text",
     "asset": "overlays/Du-lieu/launcher/GM.ps1",
-    "sha256": "dbe59cea252bf47316a6247d8a84a42027566f0b1d4bc0b89d73269f4b6a02ad"
+    "sha256": "11bc19c70a5103553f1b62f32604b25bd62b3ad5ec6dade4f0108476c288ea31"
   },
   "Du-lieu/launcher/GMSettings.ps1": {
     "kind": "text",

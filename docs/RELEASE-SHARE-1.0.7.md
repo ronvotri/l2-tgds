@@ -1,5 +1,13 @@
 # Việt hóa 1.0.7 / Living Worlds v0.5.10
 
+## Sửa bảng GM trên Windows PowerShell5.1 — cùng 1.0.7
+
+Ảnh báo lỗi người chơi và ParseFile trên ZIP build8 tái hiện `Unexpected token` tại dòng20/21 của GM.ps1. Khi bổ sung nút tra ID ở build7, script này bị ghi UTF8 không BOM; PowerShell5.1 -File đọc ANSI, làm dấu tiếng Việt/ký tự gạch dài thành ký tự quote. Đây là lỗi đóng gói, không phải người chơi làm sai hoặc phải xóa save.
+
+Revision `gm-powershell51-utf8bom-20261202` chỉ thêm3 byte UTF8 BOM vào GM.ps1;252 payload còn lại giữ nguyên. Không tự bật GM, không đổi General.ini, core v0.5.11, AI, save hay mặc định120 phút. ZIP vẫn cộng dồn từ1.0, cùng số1.0.7; giữ các build cũ làm lịch sử.
+
+Gate mới đọc9 PS1 từ ZIP thật bằng Windows PowerShell5.1 ParseFile và chạy form/handler GM ẩn trên fixture có đường dẫn Việt/dấu cách/&/ngoặc. Chỉ hộp thoại và mở chương trình ngoài được thay bằng bộ ghi nhận; logic form, sự kiện nút, bật/tắt/no-op, giữ setting khác và backup chạy thật. Không hiển thị cửa sổ, không viết vào config/save sản xuất. Bộ build cũng chặn PS1 có chữ ngoài ASCII mà thiếu BOM.
+
 ## Bổ sung cùng 1.0.7 — v0.5.11, revision living-worlds-0511-vi-20261202
 
 Chủ dự án yêu cầu giữ số1.0.7 và gộp v0.5.11 ngày02/12/2026. ZIP v0.5.10/build7 và checksum được giữ trong lịch sử; metadata mới chỉ chốt bằng artifact đã kiểm thử. Mọi mốc1.0 đến1.0.7 cũ dùng một ZIP tích lũy mới nhất, không cần gói vá nhỏ hay chuỗi patch.

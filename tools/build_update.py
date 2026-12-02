@@ -175,6 +175,7 @@ def run_build(args):
  manifest['allowed_base_jars']=list(dict.fromkeys(manifest['allowed_base_jars']+[manifest['files']['Du-lieu/libs/GameServer.jar']]))
  for n,r in recipes.items():
   b=jar.read_bytes() if r['kind']=='core' else materialize(r,zips)
+  if n.lower().endswith('.ps1') and any(c>127 for c in b):assert b.startswith(b'\xef\xbb\xbf'),'Windows PowerShell5.1 needs UTF8 BOM: '+n
   write(safe(payload,n),b);manifest['files'][n]=sha(b)
   if n.startswith('Du-lieu/'):write(safe(runtime,n.removeprefix('Du-lieu/')),b)
  assert set(manifest['files'])==set(recipes)
