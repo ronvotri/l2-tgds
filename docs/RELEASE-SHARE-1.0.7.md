@@ -8,6 +8,10 @@ Revision `gm-powershell51-utf8bom-20261202` chỉ thêm3 byte UTF8 BOM vào GM.p
 
 Gate mới đọc9 PS1 từ ZIP thật bằng Windows PowerShell5.1 ParseFile và chạy form/handler GM ẩn trên fixture có đường dẫn Việt/dấu cách/&/ngoặc. Chỉ hộp thoại và mở chương trình ngoài được thay bằng bộ ghi nhận; logic form, sự kiện nút, bật/tắt/no-op, giữ setting khác và backup chạy thật. Không hiển thị cửa sổ, không viết vào config/save sản xuất. Bộ build cũng chặn PS1 có chữ ngoài ASCII mà thiếu BOM.
 
+[OBSERVED] Local gate/928 script/installer/cài lặp/rollback qua. [GitHub run46889550298](https://github.com/ronvotri/l2-tgds/actions/runs/46889550298) build và publish thành công, gồm gate mới và native server/loot/buff; [build9 sửa GM](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-9). Local native QA được tái sử dụng vì core byte-identical; không chạy lại server sản xuất. Đã sao lưu và sửa GM.ps1/hash bảo vệ trong main/demo/nguồn tách; General.ini giữ nguyên byte, không bật GM tự động hoặc ghi save/database.
+
+ZIP mới13.800.085 byte, SHA256 `666b9a50d5742e568e804a1dbd97574115cb53b532d6e75de4c11aa7e1280807`, khớp digest GitHub. Bản build8 (kể cả bản sao đã đổi tên1.0.7.1) ở E:\L2-Phat-Hanh\1.0.7\history\v0.5.11-build8-before-gm-bom. Build8 trên Releases giữ làm prerelease có cảnh báo trỏ bản mới. Artifact/build metadata cũ không bị ghi đè. Người chơi chạy lại ZIP1.0.7 mới nhất, mở QUAN-LY-GM, bật GM rồi lưu/tắt và mở lại server để //admin có hiệu lực.
+
 ## Bổ sung cùng 1.0.7 — v0.5.11, revision living-worlds-0511-vi-20261202
 
 Chủ dự án yêu cầu giữ số1.0.7 và gộp v0.5.11 ngày02/12/2026. ZIP v0.5.10/build7 và checksum được giữ trong lịch sử; metadata mới chỉ chốt bằng artifact đã kiểm thử. Mọi mốc1.0 đến1.0.7 cũ dùng một ZIP tích lũy mới nhất, không cần gói vá nhỏ hay chuỗi patch.

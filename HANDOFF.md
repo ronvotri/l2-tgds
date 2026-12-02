@@ -1,5 +1,9 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## Current1.0.7: GM UTF8/PowerShell5.1 repair — build9
+
+User correctly opened QUAN-LY-GM; GM.ps1 lacked UTF8 BOM after adding catalog button. Exact line20/21 parser errors reproduced. Only3 BOM bytes changed, all other252 payload files match build8/v0.5.11. New real PS5.1 ZIP parsing and hidden GM handler/settings/backup gate passes locally and Actions46889550298. Main/demo/separate source fixed without changing General.ini or save. Latest release build9/checksum in releases/latest.json; old build8 and renamed1.0.7.1 retained under E: history. Full cumulative1.0.7 only, no small patch. Keep nonASCII PS1 BOM and test exact powershell.exe, not only pwsh or Python syntax. Actual in-game GM must be enabled then server saved/stopped/restarted; no default GM permission change.
+
 ## Current 1.0.7 expanded to v0.5.11 — 02/12/2026
 
 Owner requested same share version. Build8/run46879848066 published and main/demo installed,437 save files each unchanged. Keep build7/v0.5.10 as history; local E:\L2-Phat-Hanh\1.0.7\history\v0.5.10-build7 and immutable repo build metadata. Current ZIP includes any-crafter orders/Market job status/recipe learning/stall fixes/Classic augmentation, plus Vietnamese craft guide and literal trade preservation. No config/client file change.253 recipes,246 unchanged; UI/catalog/quest/buff120 hashes retained. Source/current checksum in releases/latest.json. No actual craft transaction or Classic client test. Never chain a small repair ZIP; distribute one cumulative latest1.0.7 from1.0. Prior checkpoints below are historical.

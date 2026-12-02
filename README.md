@@ -1,5 +1,9 @@
 # L2-TGDS · Lineage II Living Worlds — Sổ tay nghiên cứu & phát triển
 
+## 1.0.7 — đã sửa lỗi mở Quyền GM trên Windows
+
+[ZIP mới nhất build9](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-9) · [QA/nguyên nhân](docs/RELEASE-SHARE-1.0.7.md). Sửa mã hóa GM.ps1 với Windows PowerShell5.1, giữ đầy đủ v0.5.11 và tùy chỉnh/save. Người chơi đã làm đúng hướng dẫn; đây là lỗi đóng gói đã được tái hiện và thêm gate kiểm thử form/nút GM. Tải lại patch1.0.7 mới nhất; vẫn full1.0 + một ZIP. Sau cài, mở QUAN-LY-GM.bat, bật GM rồi lưu/tắt và mở lại server trước khi //admin. Các build dưới đây là lịch sử.
+
 ## 1.0.7 đã bổ sung v0.5.11 (02/12/2026)
 
 [ZIP mới nhất — build8](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-8) · [Nội dung/QA](docs/RELEASE-SHARE-1.0.7.md) · [Craft/item/camp wiki](docs/GM-ITEMS-AND-HUNTING.md). Thêm đặt chế tạo với Living bot thợ gear, đơn craft trong Market và hướng dẫn bot/wiki; sửa giữ lệnh trade để nhận món. Đã có1.0.7 cũ chỉ cần tải lại ZIP mới và chạy cập nhật. Giữ save/AI/cấu hình/buff120. Build7/v0.5.10 dưới đây được giữ làm lịch sử; current checksum ở releases/latest.json.
