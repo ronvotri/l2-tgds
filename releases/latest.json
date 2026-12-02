@@ -1,7 +1,7 @@
 {
-  "release": "1.0.6",
+  "release": "1.0.7",
   "base_release": "1.0",
-  "upstream_version": "v0.5.8",
+  "upstream_version": "v0.5.10",
   "baseline_archive_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
   "cumulative": true,
   "includes_releases": [
@@ -15,7 +15,8 @@
     "1.0.4",
     "1.0.4.1",
     "1.0.5",
-    "1.0.6"
+    "1.0.6",
+    "1.0.7"
   ],
   "supported_upgrade_from": [
     "1.0",
@@ -29,9 +30,10 @@
     "1.0.4",
     "1.0.4.1",
     "1.0.5",
-    "1.0.6"
+    "1.0.6",
+    "1.0.7"
   ],
-  "revision": "living-worlds-058-vi-20261201",
+  "revision": "living-worlds-0510-vi-20261202",
   "supported_server_versions": [
     "v0.4.5",
     "v0.4.6",
@@ -42,18 +44,20 @@
     "v0.5.3",
     "v0.5.6",
     "v0.5.7",
-    "v0.5.8"
+    "v0.5.8",
+    "v0.5.9",
+    "v0.5.10"
   ],
-  "published_date": "2026-12-01",
-  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.6.zip",
-  "bytes": 11772879,
-  "sha256": "853e24ce12fe4a61373035b99b9c6cc7ddaac81c4ebccbd91ac5a312a07af926",
-  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.6-build-6/L2-VietHoa-Patch-1.0-len-1.0.6.zip",
-  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.6-build-6",
-  "source_commit": "47d6f7ed60b0bdcd8d0b20297836f66c32e7cd5e",
-  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46648728239",
-  "game_server_sha256": "c2d83e36443414bdc54b60c980158fda8a1f230b5fa895a8155a56e217ce9fce",
-  "payload_files": 237,
+  "published_date": "2026-12-02",
+  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.7.zip",
+  "bytes": 13625612,
+  "sha256": "ec0d222cc6861f95415b4f82bb3c8d198d1c00faea4a1d7753643b78a3c00b55",
+  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.7-build-7/L2-VietHoa-Patch-1.0-len-1.0.7.zip",
+  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-7",
+  "source_commit": "b61bf11536b9adf510ebfbe699beebd6c001a697",
+  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46873382804",
+  "game_server_sha256": "10fa22d9e750494642420b022bc9fb6b1ad6aefeebe60d45f72a8ca669aaf39a",
+  "payload_files": 253,
   "scripts_compiled": 928,
   "native_loot_inventory_cases": 23,
   "native_buff_checks": 9,

@@ -16,4 +16,15 @@ Chủ dự án yêu cầu 02/12/2026: gộp v0.5.9 và v0.5.10, hướng dẫn t
 
 Mã nguồn được đối chiếu với archive v0.5.8: 198 mục core mới/đổi và một inner class bị native loại bỏ; 3.605 mục sau gộp. 158 fixture guards giữ nguyên. Tất cả hook Việt hóa, loot, HTML fallback và bridge AI được dựng trên core mới.
 
-Đang kiểm tra build, installer và native server. Chỉ ghi kết quả hoàn tất và checksum thực sau QA. Các bài kiểm tra tự động không thay chơi thử client/Classic, vòng camp/pull thật, toàn bộ quest, Forge, giao dịch/inference AI và soak kinh tế nhiều giờ.
+[OBSERVED 02/12/2026] Local build/QA hoàn tất: 253 tệp payload, 928 script biên dịch. Native parser nhận `pull 1/2/3`, lệnh Việt chuyển đúng và lệnh gọi tên bot tiếng Anh giữ nguyên. Handbook/wiki nhận các câu hỏi mới, không nuốt câu lệnh thực; nguồn quest đúng 344 bản ghi, quest không khớp yêu cầu hỏi rõ và không bịa lộ trình. Nhánh LIVINGTRADE AD/OFFER/REPLY chạy với model giả, giữ facts/giá; không gọi model thật hoặc chạm bộ nhớ người chơi.
+
+- ZIP thật: 8 ca cmd.exe ASCII/CRLF, đường dẫn tiếng Việt/dấu cách/ký tự đặc biệt, mã thoát, thiếu runtime/installer.
+- Installer: các mốc 1.0 đến 1.0.7, cài lặp, config/save/credential/giới tính, chặn drift/downgrade và rollback qua. Fixture tổng hợp không thay thử archive full 1.0 trong lượt này.
+- DB/server cô lập: đủ 6 module, 23 ca native loot, 9 mẫu thời lượng buff, lưu/tắt đúng cách qua.
+- Edge: menu buff, tìm kiếm, lưu/tải lại 180/90, 92 ID, giá trị0 và phục hồi120 qua. Danh mục item tìm kiếm/lọc/phân trang/sao chép, ID taming và không có lỗi trang; HTML/CSV đồng nhất9.215 ID.
+- API cấu hình: 9 đường ghi bản đồ/danh sách/yêu cầu được giới hạn, đọc lịch sử CSV/JSONL, xung đột revision và chặn ghi mã/file ngoài phạm vi qua.
+- Main/demo đã cài sau backup. Main470 tệp bảo vệ khớp hash,4 bridge AI cổng5000; demo giữ15444. Mỗi bản437 tệp dữ liệu save giữ nguyên hash ngay sau cài; không reset thế giới/nhân vật/bot/thú.
+
+GitHub rebuild nguồn sạch: [run46873382804](https://github.com/ronvotri/l2-tgds/actions/runs/46873382804), cả build và publish thành công; [release build-7](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-7). Checksum artifact thực trong releases/1.0.7.json. ZIP local SHA256 `ec0d222cc6861f95415b4f82bb3c8d198d1c00faea4a1d7753643b78a3c00b55`,13.625.612 byte, xuất E:\L2-Phat-Hanh; digest và dung lượng GitHub trùng ZIP local, không tải lại ZIP.
+
+Các bài kiểm tra tự động không thay chơi thử client/Classic, vòng camp/pull thật, toàn bộ quest, Forge, giao dịch/inference AI và soak kinh tế nhiều giờ. Không khẳng định đã chơi thử mọi hành vi hoặc mọi câu hỏi của model.

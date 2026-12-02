@@ -1,5 +1,9 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## 02/12/2026 — 1.0.7 / Living Worlds v0.5.10
+
+Main/demo updated with verified save/config preservation; local QA complete. [Release/limits](docs/RELEASE-SHARE-1.0.7.md), [GM/item/spawn/camp wiki](docs/GM-ITEMS-AND-HUNTING.md). Catalog9215 items + CSV/HTML/GM button, in-game pages, bot guide topics and344-quest reference index. Native camp/pull exists: camp then whisper tank/DD pull1–3; stop pull/break camp. Owner corrected the earlier missing-lure assumption. Legacy brain gained LIVINGTRADE without removing Vietnamese AI/social/news; config bridge now handles scoped map/history resources. Single latest cumulative ZIP from frozen full1.0; keep120min defaults, all earlier hashes and names.txt/titles.txt. Main/demo437 save files each unchanged. Actions46873382804; actual asset checksum/status in releases/latest.json after publication. Export E:\L2-Phat-Hanh and compare asset digest; no repeat download. No full gameplay/quest/AI inference/soak verification. Older checkpoints below are historical.
+
 ## 01/12/2026 — 1.0.6 / Living Worlds v0.5.8
 
 Owner approved 1.0.6. Local build/QA/main+demo install complete, save/config retained. Includes v0.5.7 taming/quest fixes and v0.5.8 shops/party/module/Classic fixes. See [release and QA](docs/RELEASE-SHARE-1.0.6.md), source lock and actual release metadata. Preserve main AI port5000/demo15444, all Vietnamese mods,120min buff defaults. Single cumulative ZIP from immutable full1.0; E:\L2-Phat-Hanh is local export location. Compare local ZIP hash with GitHub asset digest; no repeat download. Actions run46648728239 rebuilds/publishes the source; actual outcome in releases/latest.json. Gameplay/Classic/AI inference/soak not run. Prior status below is historical.
