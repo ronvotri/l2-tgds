@@ -8,7 +8,9 @@ Chủ dự án yêu cầu giữ số1.0.7 và gộp v0.5.11 ngày02/12/2026. ZIP
 - Thợ học recipe nhặt được khi đủ điều kiện; gear của hunter và shot shops được đưa vào Market Buy. Classic augmentation được sửa ở core; không đụng file client Interlude.
 - Việt hóa thông báo/header Market mới, thêm trang Đặt chế tạo và trả lời bot/wiki. Sửa lớp lệnh Việt giữ `trade` để nhận đồ craft; `nhan do che tao`, `kiem tra don`, `huy don che tao` tương ứng trade/status/cancel. Giữ `chot di` → deal cho xác nhận mua bán cũ.
 - Gói thực chỉ đổi MODULE.md, version.txt và hai JAR so với v0.5.10.85 mục core đã rà,3607 mục sau gộp; config, item catalog9215, quest index344/9449,120min defaults và các tùy chỉnh khác giữ nguyên.
-- Đang kiểm tra build/native/installer và đường nâng từ1.0.7 đã phát hành. Chưa chơi thử một đơn craft thực, AI inference, Classic augmentation hoặc toàn bộ nhiệm vụ.
+- [OBSERVED] Local và [GitHub run46879848066](https://github.com/ronvotri/l2-tgds/actions/runs/46879848066) build/publish thành công, [build8](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-8).928 script, câu hỏi craft qua4 mode, giữ nguyên craft/order/status/cancel/trade và alias Việt,8 ca CMD trên ZIP thật, installer/cài lặp/rollback,6 module/native loot23/buff9 qua. Main/demo nâng từ1.0.7/v0.5.10 sau backup; mỗi bản437 tệp save giữ nguyên hash.246/253 payload giữ nguyên byte, gồm UI, catalog, quest index và120min defaults; không chạy lại browser khi không đổi các tệp này.
+- ZIP mới13.800.068 byte, SHA256 `e0f175ed5600fdb25b10050c6ae9920a435d09fd74cd9338661c506c8d2788b7`; khớp digest asset GitHub, không tải lại. ZIP/metadata/QA cũ ở `E:\L2-Phat-Hanh\1.0.7\history\v0.5.10-build7`; build7 trên GitHub được giữ làm prerelease lịch sử và trỏ tới build8. Metadata build7 trong repo không bị thay.
+- Chưa chơi thử một đơn craft thực, AI inference, Classic augmentation hoặc toàn bộ nhiệm vụ.
 
 Phần bên dưới là lịch sử build7/v0.5.10, không coi checksum cũ là ZIP v0.5.11.
 

@@ -1,5 +1,9 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## Current 1.0.7 expanded to v0.5.11 — 02/12/2026
+
+Owner requested same share version. Build8/run46879848066 published and main/demo installed,437 save files each unchanged. Keep build7/v0.5.10 as history; local E:\L2-Phat-Hanh\1.0.7\history\v0.5.10-build7 and immutable repo build metadata. Current ZIP includes any-crafter orders/Market job status/recipe learning/stall fixes/Classic augmentation, plus Vietnamese craft guide and literal trade preservation. No config/client file change.253 recipes,246 unchanged; UI/catalog/quest/buff120 hashes retained. Source/current checksum in releases/latest.json. No actual craft transaction or Classic client test. Never chain a small repair ZIP; distribute one cumulative latest1.0.7 from1.0. Prior checkpoints below are historical.
+
 ## 02/12/2026 — 1.0.7 / Living Worlds v0.5.10
 
 Main/demo updated with verified save/config preservation; local QA complete. [Release/limits](docs/RELEASE-SHARE-1.0.7.md), [GM/item/spawn/camp wiki](docs/GM-ITEMS-AND-HUNTING.md). Catalog9215 items + CSV/HTML/GM button, in-game pages, bot guide topics and344-quest reference index. Native camp/pull exists: camp then whisper tank/DD pull1–3; stop pull/break camp. Owner corrected the earlier missing-lure assumption. Legacy brain gained LIVINGTRADE without removing Vietnamese AI/social/news; config bridge now handles scoped map/history resources. Single latest cumulative ZIP from frozen full1.0; keep120min defaults, all earlier hashes and names.txt/titles.txt. Main/demo437 save files each unchanged. Actions46873382804; actual asset checksum/status in releases/latest.json after publication. Export E:\L2-Phat-Hanh and compare asset digest; no repeat download. No full gameplay/quest/AI inference/soak verification. Older checkpoints below are historical.

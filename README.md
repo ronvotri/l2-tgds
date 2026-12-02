@@ -1,5 +1,9 @@
 # L2-TGDS · Lineage II Living Worlds — Sổ tay nghiên cứu & phát triển
 
+## 1.0.7 đã bổ sung v0.5.11 (02/12/2026)
+
+[ZIP mới nhất — build8](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-8) · [Nội dung/QA](docs/RELEASE-SHARE-1.0.7.md) · [Craft/item/camp wiki](docs/GM-ITEMS-AND-HUNTING.md). Thêm đặt chế tạo với Living bot thợ gear, đơn craft trong Market và hướng dẫn bot/wiki; sửa giữ lệnh trade để nhận món. Đã có1.0.7 cũ chỉ cần tải lại ZIP mới và chạy cập nhật. Giữ save/AI/cấu hình/buff120. Build7/v0.5.10 dưới đây được giữ làm lịch sử; current checksum ở releases/latest.json.
+
 ## Phát hành mới nhất — 1.0.7 / v0.5.10 (02/12/2026)
 
 [Tải patch tích lũy](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-7) · [Nội dung/QA](docs/RELEASE-SHARE-1.0.7.md) · [Wiki tạo item, bãi quái, camp/pull](docs/GM-ITEMS-AND-HUNTING.md) · [Checksum](releases/1.0.7.json) · [Thông báo group](announcements/1.0.7.txt). Gộp v0.5.9–v0.5.10, bot tùy chỉnh/tặng đồ/WTS-WTB, danh mục HTML/CSV9.215 ID và hướng dẫn hỏi bot tự nhiên với nguồn344 quest. Chỉ cần full1.0 + patch mới nhất; giữ save/AI/Việt hóa/cấu hình/buff120 phút. Build/publish GitHub và cài main/demo đã qua; giới hạn gameplay được ghi trong QA. Các mốc dưới đây là lịch sử.

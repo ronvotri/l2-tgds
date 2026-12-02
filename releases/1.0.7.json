@@ -1,7 +1,7 @@
 {
   "release": "1.0.7",
   "base_release": "1.0",
-  "upstream_version": "v0.5.10",
+  "upstream_version": "v0.5.11",
   "baseline_archive_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
   "cumulative": true,
   "includes_releases": [
@@ -33,7 +33,7 @@
     "1.0.6",
     "1.0.7"
   ],
-  "revision": "living-worlds-0510-vi-20261202",
+  "revision": "living-worlds-0511-vi-20261202",
   "supported_server_versions": [
     "v0.4.5",
     "v0.4.6",
@@ -46,17 +46,18 @@
     "v0.5.7",
     "v0.5.8",
     "v0.5.9",
-    "v0.5.10"
+    "v0.5.10",
+    "v0.5.11"
   ],
   "published_date": "2026-12-02",
   "artifact": "L2-VietHoa-Patch-1.0-len-1.0.7.zip",
-  "bytes": 13625612,
-  "sha256": "ec0d222cc6861f95415b4f82bb3c8d198d1c00faea4a1d7753643b78a3c00b55",
-  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.7-build-7/L2-VietHoa-Patch-1.0-len-1.0.7.zip",
-  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-7",
-  "source_commit": "b61bf11536b9adf510ebfbe699beebd6c001a697",
-  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46873382804",
-  "game_server_sha256": "10fa22d9e750494642420b022bc9fb6b1ad6aefeebe60d45f72a8ca669aaf39a",
+  "bytes": 13800068,
+  "sha256": "e0f175ed5600fdb25b10050c6ae9920a435d09fd74cd9338661c506c8d2788b7",
+  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.7-build-8/L2-VietHoa-Patch-1.0-len-1.0.7.zip",
+  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-8",
+  "source_commit": "983f4dfdf430d9761304a27b24bb70610c1a7132",
+  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46879848066",
+  "game_server_sha256": "2c52982d1011a937dac388d6a6b3d9e9bb9d7dd1b024f6ddfa96ce756e13d7f1",
   "payload_files": 253,
   "scripts_compiled": 928,
   "native_loot_inventory_cases": 23,
