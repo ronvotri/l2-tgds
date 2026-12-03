@@ -1,5 +1,14 @@
 # QA & backlog triển khai
 
+## 03/12/2026 — v0.5.12 [PLAN / NOT RUN]
+[Issue #18](https://github.com/ronvotri/l2-tgds/issues/18) · [Chi tiết](RESEARCH-LW-0.5.12.md).
+- [ ] Xác minh patch và updated Classic P110 files; tách client Interlude. Radar/minimap, shop/model/interface, Feather/siege camp và các lựa chọn hồi sinh cũ.
+- [ ] Module API: giữ mặc định khi không sử dụng, HP/MP từng member, Recharge off, raid overrides, emergency triage; không suy diễn tên khóa hay API scope.
+- [ ] Config editor dark/light Custom bots, dropdown/fields, menu buff 120 phút, save/bridge; không mất lớp dịch.
+- [ ] Cumulative 1.0, hỗ trợ 1.0.7 build7/8/9, preserve GM PS5.1 BOM gate/BAT CRLF, AI/wiki/craft/taming/loot/Raid Curse/DB/save. Rebuild native core/guards, QA/rollback trước publish; không reset hoặc micro-patch.
+Mốc phát hành 1.0.7 / v0.5.11 build-9; chưa chạy các test mới.
+
+
 ## 01/12/2026 — QA v0.5.7 và Forge alpha [PLAN / NOT RUN]
 - [ ] Taming ON/OFF, bot lv1 progression; không mất tamed_pet data; town HP/MP, trainer batch, Living friend restart. Quest drop rate >1 không nhân NPC grant, Trial of the Guildsman.
 - [ ] Classic friend/macro/CB pager/spiritshots/cubics/dye/unequip/clan refresh/GM Alt+G quyền và interface file riêng; Interlude regression.
