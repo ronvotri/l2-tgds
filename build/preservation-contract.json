@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "base_release": "1.0",
-  "reference_release": "1.0.8",
+  "reference_release": "1.0.8.1",
   "payload_files": {
     "BANG-DIEU-KHIEN.bat": "df23ba3d3521d11914ac1f1785e05d62454c4276faf635cc03c70a5beef4a408",
     "CAU-HINH.bat": "2164cca804ad0990e59445fe1404961888aa7e328393356649abead3bf06fae2",
@@ -255,7 +255,8 @@
     "Du-lieu/tools/HUONG-DAN-ITEM-BAI-QUAI.html": "c2175ff4ea63806252778508553b32fa1f0ccc33e12db2ba97ea0a70b1259876",
     "Du-lieu/brain/knowledge/quest_index_vi.json": "0b6e1c9d5b22e9bc8f04812e43448517d7f67e432ace438c9ce74e775ab8984d",
     "Du-lieu/brain/quest_support.py": "e4204921826884b8d6290387a99187b5b9079bc998828a4488ae138208e96a0f",
-    "Du-lieu/brain/wiki_support.py": "dda70cea80de3015bb55555299bf381b6f7213f5200e6b648da46d09abd4702a"
+    "Du-lieu/brain/wiki_support.py": "dda70cea80de3015bb55555299bf381b6f7213f5200e6b648da46d09abd4702a",
+    "Du-lieu/game/data/scripts/quests/AbstractSagaQuest.java": "75cc7ef1c1c2243228998a7721d064d545ef8563b2073196a6289c69fd9396a3"
   },
   "unchanged_baseline_client_required": true,
   "preserve_paths": [

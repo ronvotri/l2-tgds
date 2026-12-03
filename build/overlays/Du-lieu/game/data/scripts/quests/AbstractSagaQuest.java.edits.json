@@ -1,0 +1,50 @@
+[
+  {
+    "start": 23,
+    "end": 24,
+    "old_sha256": "83ac5f244afacb64238d6e0e9942e3aba3d4bbfde7cd8896da8ef03466fd36e8",
+    "text": "import java.util.concurrent.ConcurrentHashMap;\n"
+  },
+  {
+    "start": 53,
+    "end": 54,
+    "old_sha256": "945e6ac01ddfe10086d7799390fd60b166a07ca13f97edb8b62de39d5a10ce21",
+    "text": "\tprivate static final Map<Npc, Integer> SPAWN_LIST = new ConcurrentHashMap<>();\n"
+  },
+  {
+    "start": 275,
+    "end": 275,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "\t\t\t\tif (!st.isCond(8) || (npc == null) || (npc.getId() != _npc[7]))\n\t\t\t\t{\n\t\t\t\t\treturn null;\n\t\t\t\t}\n\t\t\t\trecoverMissingSpawn(st, _mob[0]);\n"
+  },
+  {
+    "start": 322,
+    "end": 322,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "\t\t\t\tif (!st.isCond(17) || (npc == null) || (npc.getId() != _npc[10]))\n\t\t\t\t{\n\t\t\t\t\treturn null;\n\t\t\t\t}\n\t\t\t\t// Quest flags survive restart; the two encounter actors do not.\n\t\t\t\t// Keep a surviving ally so an already won fight can still be rewarded.\n\t\t\t\tif ((st.getInt(\"Quest0\") != 0) && !hasActiveSpawn(st, _mob[2]) && !hasActiveSpawn(st, _npc[4]))\n\t\t\t\t{\n\t\t\t\t\tst.set(\"Quest0\", \"0\");\n\t\t\t\t\tst.set(\"Quest1\", \"0\");\n\t\t\t\t\tst.set(\"Tab\", \"0\");\n\t\t\t\t\tst.unset(\"Mob_2\");\n\t\t\t\t}\n"
+  },
+  {
+    "start": 382,
+    "end": 383,
+    "old_sha256": "c1e70f5327fb6c7295a8ae78f3ac17f43ed44a5887d087c1993b50bf2fe4b6b5",
+    "text": "\t\t\t\tfinal WorldObject ally = World.getInstance().findObject(st.getInt(\"Mob_2\"));\n\t\t\t\tfinal Npc mob2 = ally == null ? null : findSpawn(player, ally.asNpc());\n"
+  },
+  {
+    "start": 734,
+    "end": 735,
+    "old_sha256": "2ed3705e0ac27f80db5c008043af653f5559360079284be00484c1c07126d314",
+    "text": "\t\t\tfinal Player questPlayer = World.getInstance().getPlayer(SPAWN_LIST.get(npc));\n"
+  },
+  {
+    "start": 1059,
+    "end": 1059,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "\t// NPC identity and ownership are runtime facts, never the persisted flag alone.\n\tprivate boolean hasActiveSpawn(QuestState st, int npcId)\n\t{\n\t\tfor (Map.Entry<Npc, Integer> entry : SPAWN_LIST.entrySet())\n\t\t{\n\t\t\tfinal Npc actor = entry.getKey();\n\t\t\tif ((entry.getValue() == st.getPlayer().getObjectId()) && (actor.getId() == npcId)\n\t\t\t\t&& actor.isSpawned() && !actor.isDead() && (World.getInstance().findObject(actor.getObjectId()) == actor))\n\t\t\t{\n\t\t\t\treturn true;\n\t\t\t}\n\t\t}\n\t\treturn false;\n\t}\n\n\tprivate void recoverMissingSpawn(QuestState st, int npcId)\n\t{\n\t\tfinal int saved = st.getInt(\"spawned\");\n\t\tif ((saved == 0) || (saved == 1))\n\t\t{\n\t\t\tfinal int active = hasActiveSpawn(st, npcId) ? 1 : 0;\n\t\t\tif (saved != active)\n\t\t\t{\n\t\t\t\tst.set(\"spawned\", String.valueOf(active));\n\t\t\t}\n\t\t}\n\t}\n\n"
+  },
+  {
+    "start": 1126,
+    "end": 1126,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "\t\trecoverMissingSpawn(st, _mob[1]);\n"
+  }
+]

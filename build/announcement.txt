@@ -1,3 +1,5 @@
-🎮 L2 Việt hóa 1.0.8 đã có!
-Cập nhật Living Worlds v0.5.12, sửa hiển thị ô nhập/menu thả xuống ở giao diện tối. Giữ bản sửa mở GM, Việt hóa, AI và toàn bộ tùy chỉnh trước đây.
-Cài một patch 1.0.8 trên bản full 1.0 hoặc bản đã cập nhật; giữ save/cấu hình, buff mặc định 120 phút.
+🎮 Patch 1.0.8.1: sửa kẹt quái nhiệm vụ chuyển nghề 3!
+• Sửa lỗi Iron không xuất hiện ở nhiệm vụ Gladiator → Duelist khi trạng thái triệu hồi bị kẹt sau restart/mất quái.
+• Sửa cùng cơ chế cho các Saga, gồm Halisha và trận ở bia cuối; tránh gọi trùng, giữ lượt nhận thưởng.
+• Giữ save, Việt hóa, AI và cấu hình riêng. Chỉ cần full 1.0 + patch 1.0.8.1; không cần cài từng patch.
+Sau cập nhật, mở lại server rồi nói chuyện với bia và chọn triệu hồi lại; không cần bỏ nhiệm vụ.

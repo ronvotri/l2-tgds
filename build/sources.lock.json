@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream_version": "v0.5.12",
-  "share_version": "1.0.8",
+  "share_version": "1.0.8.1",
   "sources": [
     {
       "id": "base",

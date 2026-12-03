@@ -1196,5 +1196,14 @@
     "kind": "text",
     "asset": "fixtures/game/modules/custom-item/config/module.ini",
     "sha256": "bdbb784982d5c2790b527efaf58ea50e1f7de179e97a58860bb006194da2bd98"
+  },
+  "game/data/scripts/quests/AbstractSagaQuest.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/quests/AbstractSagaQuest.java",
+    "base_sha256": "806a621284b1198d0209b90071622dffd6004ddc793d5c2f720ef9f1e56cf288",
+    "edits": "overlays/Du-lieu/game/data/scripts/quests/AbstractSagaQuest.java.edits.json",
+    "newline": "crlf",
+    "sha256": "75cc7ef1c1c2243228998a7721d064d545ef8563b2073196a6289c69fd9396a3"
   }
 }

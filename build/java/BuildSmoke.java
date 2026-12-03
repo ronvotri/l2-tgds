@@ -7,7 +7,7 @@ public class BuildSmoke {
  public static void main(String[] args) {
   ThreadPool.schedule(() -> {
    try {
-    for(String name:new String[]{"LootPolicySmoke","BuffDurationSmoke"}) {
+    for(String name:new String[]{"LootPolicySmoke","BuffDurationSmoke","SagaSpawnSmoke"}) {
      String text=Files.readString(Path.of("log/"+name+".json"));
      if(!text.matches("(?s).*\\\"passed\\\"\\s*:\\s*true.*"))throw new AssertionError(name+": "+text);
     }

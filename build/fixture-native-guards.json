@@ -156,5 +156,6 @@
   "game/modules/taming/scripts/taming/TamingModule.java": null,
   "game/modules/taming/module.json": null,
   "game/modules/hello-world/config/module.ini": "6c07eda228405d9a849cd1b4d24cd1ce2c61686e9e68040be2837b6be0d9f281",
-  "game/modules/custom-item/config/module.ini": "4c1e377ca19629b13d833c3fa0c4495ece3e82a9f1dbf28e2ab7f4ae653b4b49"
+  "game/modules/custom-item/config/module.ini": "4c1e377ca19629b13d833c3fa0c4495ece3e82a9f1dbf28e2ab7f4ae653b4b49",
+  "game/data/scripts/quests/AbstractSagaQuest.java": "806a621284b1198d0209b90071622dffd6004ddc793d5c2f720ef9f1e56cf288"
 }
