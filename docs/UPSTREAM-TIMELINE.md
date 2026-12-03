@@ -1,5 +1,9 @@
 # Niên biểu cập nhật Living Worlds (tổng hợp đến 2026-11-18)
 
+## Living Worlds v0.5.12 — changelog nhận 03/12/2026 [UPSTREAM]
+Classic: radar/minimap, shop windows, model/texture, nút ẩn/interface/siege emblem, Feather revive tại chỗ đúng điều kiện và siege camp; cần updated client files riêng (chưa nhận). Modules: chỉnh ngưỡng bắt đầu/dừng HP và Recharge MP từng party member, tùy chọn raid, ưu tiên cứu người sắp chết; hành vi không đổi nếu module không sử dụng. Config editor: dropdown/form theo dark mode. [Chi tiết và QA](RESEARCH-LW-0.5.12.md). Bản Việt hóa hiện phát hành **1.0.7 / v0.5.11 build-9** theo metadata 02/12; chưa tích hợp 0.5.12.
+
+
 ## Living Worlds v0.5.7 — changelog nhận 01/12/2026 [UPSTREAM]
 Taming bật không còn làm Living bot kẹt lv1; hồi HP/MP đầy trước hunt, batch học skill, friend giữ Living identity sau restart. Quest multiplier chỉ nhân monster quest drops, không nhân NPC quest grants. Classic friend chat/status, macros, Raid Board pagination, spiritshot popup, cubic/level/dye, unequip, clan refresh, GM Alt+G và interface captions fix riêng. Content Forge v1.0.0-alpha là desktop tool riêng cho Interlude, có giới hạn core. [Chi tiết/QA](RESEARCH-LW-0.5.7-CONTENT-FORGE.md). Mốc 1.0.5 / v0.5.6 build-5 đã phát hành 30/11 theo metadata; v0.5.7 chưa tích hợp.
 
