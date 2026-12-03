@@ -1,5 +1,10 @@
 # AGENTS.md — Instructions for Codex / assistants
 
+## 1.0.8.1 — Saga encounter recovery / 04-12-2026
+
+[Release build11](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.8.1-build-11) · [Chi tiết](docs/RELEASE-SHARE-1.0.8.1.md). Owner chose1.0.8.1. Shared AbstractSagaQuest recovers stale persisted flags when ephemeral NPCs are gone: guardian/Iron, Halisha, final pair. Preserve live ally/reward stage, ownership and native progression; no item grants or quest reset.31 Sagas/403 native cases pass;2232 Vietnamese dialogue pages have identical actions/no missing pages. Prior253 payloads byte-identical,254 total.159 fixture guards. Local compile/CMD/PS5.1/installer rollback/native6/loot23/buff9 pass; main471 protected hashes and437 save files each main/demo unchanged after backups. Keep frozen1.0/full cumulative policy and old1.0.8 artifact immutable. Source version remainsv0.5.12; no Classic/client/config/AI changes. Actions47185810415 build/publish succeeded; published asset size/digest matches local ZIP. Client full quest playthrough untested.
+
+
 ## 1.0.8 / v0.5.12 — 03/12/2026
 
 [Release build10](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.8-build-10) · [Chi tiết/QA](docs/RELEASE-SHARE-1.0.8.md). Gộp4 tệp native,26 mục core,3613 mục sau gộp;253 payload. Dark/light field fix giữ lớp dịch và menu buff. Native SupportBand API giữ default khi chưa có module dùng; không thêm slider/lệnh người chơi. Giữ GM UTF8 BOM/PS5.1 gate, AI/wiki/quest/catalog/camp-pull/craft, cấu hình và buff120 phút. Main/demo đã cài qua backup, mỗi bản437 tệp save không đổi hash; main470 protected hashes đúng. Local ZIP/QA/native/real CMD+PS5.1/browser save/theme qua. Classic client assets mới chưa cung cấp, không áp P110 vào Interlude. Actions47091710101 build/publish thành công; asset GitHub khớp checksum ZIP local. Cumulative full1.0 + một ZIP; lịch sử dưới đây giữ nguyên.
