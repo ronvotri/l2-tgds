@@ -21,6 +21,10 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
   await page.screenshot({path:path.join(work,'before-search-finds-buff.png'),fullPage:true});
   console.log('REPRODUCED: World menu missing duration, search opens duration.');
  }else{
+  const theme=()=>page.evaluate(()=>({scheme:getComputedStyle(document.documentElement).colorScheme,field:getComputedStyle(document.documentElement).getPropertyValue('--field').trim(),bg:getComputedStyle(document.querySelector('select')||document.querySelector('input')).backgroundColor}));
+  const dark=await theme();assert.equal(dark.scheme,'dark');assert(dark.field);
+  await page.locator('#themeBtn').click();const light=await theme();assert.equal(light.scheme,'light');assert.notEqual(light.field,dark.field);assert.notEqual(light.bg,dark.bg);
+  await page.reload();await page.waitForSelector('#editor:not(.hidden)');assert.equal((await theme()).scheme,'light');await page.locator('#themeBtn').click();assert.equal((await theme()).scheme,'dark');
   assert.equal(info.groups.find(g=>g.group==='World').ids.filter(x=>x==='buffduration').length,1);
   const menu=page.locator('[data-tab="buffduration"]');await menu.click();
   assert.equal(await menu.locator('..').locator('h4').textContent(),'Thế giới');

@@ -103,17 +103,17 @@
     "kind": "native",
     "source": "patch",
     "entry": "launcher/version.txt",
-    "sha256": "87974419aba4f05aa6b06828db03b3e0050bacab8e136b23282a35c562cad400"
+    "sha256": "bb8716ecd1cb057ea8859a706a5024e8c17262ff7fb5b016c4d43ac5647a4b5e"
   },
   "Du-lieu/libs/GameServer.jar": {
     "kind": "core",
-    "sha256": "2c52982d1011a937dac388d6a6b3d9e9bb9d7dd1b024f6ddfa96ce756e13d7f1"
+    "sha256": "a4df1644b37ef6bd0af8fb267379e7ab10ed8180805664b254b64070c51d5ffa"
   },
   "Du-lieu/libs/LoginServer.jar": {
     "kind": "native",
     "source": "patch",
     "entry": "libs/LoginServer.jar",
-    "sha256": "b84f6e08d3efc15afd7e6dc18d53e79dc9370ec031f2e7633d5aecc19d38280b"
+    "sha256": "fc4acab0544508dd7335685d904d00f84b0edc086036dd545426659125236cda"
   },
   "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": {
     "kind": "text",
@@ -979,10 +979,10 @@
     "kind": "patch",
     "source": "patch",
     "entry": "tools/l2admin/index.html",
-    "base_sha256": "85c93e68f9dd6fcdbdcdae015e0e50982632a4e890b3473fa95bfc776b4da454",
+    "base_sha256": "c4832852635c6bf57fee34b2c83e3f4ae0a8830d0c6feb70410cb0996a07e71d",
     "edits": "overlays/Du-lieu/tools/l2admin/index.html.edits.json",
     "newline": "lf",
-    "sha256": "206ce70bc02d59982987bcc8170a3ea3b9f14022d6f8b5521a10b7f48e36f23a"
+    "sha256": "912d39abd8eb03a9c8393fa7d0b53f2c98500cbd68dae9f952d2d276b0569a5f"
   },
   "Du-lieu/tools/l2admin/item-icons.js": {
     "kind": "native",

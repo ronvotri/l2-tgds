@@ -23,6 +23,9 @@ public class CheckMerge {
   }
   for(String q:new String[]{"move","make way","step aside","let me pass","out of the way","you're blocking"})if(!PhantomMoveAside.isRequest(q))throw new AssertionError(q);
   if(!VietnameseCommands.order("buff mana").equals("recharge"))throw new AssertionError();
+  org.l2jmobius.gameserver.modules.SupportBand healing=org.l2jmobius.gameserver.modules.SupportBand.of(60,90,25);
+  if(!healing.isOn()||healing.getStart()!=60||healing.getStop()!=90||healing.getCritical()!=25)throw new AssertionError("native support band");
+  if(org.l2jmobius.gameserver.modules.SupportBand.off().isOn()||org.l2jmobius.gameserver.modules.ModuleSupport.bandsActive())throw new AssertionError("module support must be inactive by default");
   Class<?> campCommands=Class.forName("org.l2jmobius.gameserver.managers.PhantomPartyCommands");
   Method pullSize=campCommands.getDeclaredMethod("parsePullSize",String.class);pullSize.setAccessible(true);
   for(int count=1;count<=3;count++){
