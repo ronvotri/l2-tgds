@@ -1,5 +1,9 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## Nghiên cứu 03/12/2026 — Living Worlds v0.5.12 [UPSTREAM / NOT RUN]
+[Chi tiết và checklist](docs/RESEARCH-LW-0.5.12.md) · [Issue #18](https://github.com/ronvotri/l2-tgds/issues/18). Mốc phát hành xác nhận từ releases/latest.json vẫn **1.0.7 / v0.5.11 build-9** (GM PS5.1 UTF8 BOM fix). v0.5.12 sửa radar/minimap, shop/model/interface và hồi sinh Feather/siege camp của Classic; updated client files chưa nhận, tách P110 khỏi Interlude. Module API chỉnh ngưỡng HP/MP healer/recharge từng thành viên, raid override, emergency priority; không đổi default nếu chưa có module sử dụng. Dark mode dropdown/form cần merge trên UI Việt; giữ buff 120 phút/menu fix và config bridge. Chưa tải/đối chiếu payload mới, chưa build, chưa chọn số share. Giữ cumulative 1.0, cả hash build7/8/9, save/AI, GM BOM gate, BAT CRLF, không reset hoặc micro-patch.
+
+
 ## Current1.0.7: GM UTF8/PowerShell5.1 repair — build9
 
 User correctly opened QUAN-LY-GM; GM.ps1 lacked UTF8 BOM after adding catalog button. Exact line20/21 parser errors reproduced. Only3 BOM bytes changed, all other252 payload files match build8/v0.5.11. New real PS5.1 ZIP parsing and hidden GM handler/settings/backup gate passes locally and Actions46889550298. Main/demo/separate source fixed without changing General.ini or save. Latest release build9/checksum in releases/latest.json; old build8 and renamed1.0.7.1 retained under E: history. Full cumulative1.0.7 only, no small patch. Keep nonASCII PS1 BOM and test exact powershell.exe, not only pwsh or Python syntax. Actual in-game GM must be enabled then server saved/stopped/restarted; no default GM permission change.
