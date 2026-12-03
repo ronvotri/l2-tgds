@@ -1,5 +1,10 @@
 # L2-TGDS · Lineage II Living Worlds — Sổ tay nghiên cứu & phát triển
 
+## 1.0.8 / v0.5.12 — 03/12/2026
+
+[Release build10](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.8-build-10) · [Chi tiết/QA](docs/RELEASE-SHARE-1.0.8.md). Gộp4 tệp native,26 mục core,3613 mục sau gộp;253 payload. Dark/light field fix giữ lớp dịch và menu buff. Native SupportBand API giữ default khi chưa có module dùng; không thêm slider/lệnh người chơi. Giữ GM UTF8 BOM/PS5.1 gate, AI/wiki/quest/catalog/camp-pull/craft, cấu hình và buff120 phút. Main/demo đã cài qua backup, mỗi bản437 tệp save không đổi hash; main470 protected hashes đúng. Local ZIP/QA/native/real CMD+PS5.1/browser save/theme qua. Classic client assets mới chưa cung cấp, không áp P110 vào Interlude. Actions47091710101 build/publish thành công; asset GitHub khớp checksum ZIP local. Cumulative full1.0 + một ZIP; lịch sử dưới đây giữ nguyên.
+
+
 ## 1.0.7 — đã sửa lỗi mở Quyền GM trên Windows
 
 [ZIP mới nhất build9](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-9) · [QA/nguyên nhân](docs/RELEASE-SHARE-1.0.7.md). Sửa mã hóa GM.ps1 với Windows PowerShell5.1, giữ đầy đủ v0.5.11 và tùy chỉnh/save. Người chơi đã làm đúng hướng dẫn; đây là lỗi đóng gói đã được tái hiện và thêm gate kiểm thử form/nút GM. Tải lại patch1.0.7 mới nhất; vẫn full1.0 + một ZIP. Sau cài, mở QUAN-LY-GM.bat, bật GM rồi lưu/tắt và mở lại server trước khi //admin. Các build dưới đây là lịch sử.

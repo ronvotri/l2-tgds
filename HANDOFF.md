@@ -1,5 +1,10 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## 1.0.8 / v0.5.12 — 03/12/2026
+
+[Release build10](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.8-build-10) · [Chi tiết/QA](docs/RELEASE-SHARE-1.0.8.md). Gộp4 tệp native,26 mục core,3613 mục sau gộp;253 payload. Dark/light field fix giữ lớp dịch và menu buff. Native SupportBand API giữ default khi chưa có module dùng; không thêm slider/lệnh người chơi. Giữ GM UTF8 BOM/PS5.1 gate, AI/wiki/quest/catalog/camp-pull/craft, cấu hình và buff120 phút. Main/demo đã cài qua backup, mỗi bản437 tệp save không đổi hash; main470 protected hashes đúng. Local ZIP/QA/native/real CMD+PS5.1/browser save/theme qua. Classic client assets mới chưa cung cấp, không áp P110 vào Interlude. Actions47091710101 build/publish thành công; asset GitHub khớp checksum ZIP local. Cumulative full1.0 + một ZIP; lịch sử dưới đây giữ nguyên.
+
+
 ## Nghiên cứu 03/12/2026 — Living Worlds v0.5.12 [UPSTREAM / NOT RUN]
 [Chi tiết và checklist](docs/RESEARCH-LW-0.5.12.md) · [Issue #18](https://github.com/ronvotri/l2-tgds/issues/18). Mốc phát hành xác nhận từ releases/latest.json vẫn **1.0.7 / v0.5.11 build-9** (GM PS5.1 UTF8 BOM fix). v0.5.12 sửa radar/minimap, shop/model/interface và hồi sinh Feather/siege camp của Classic; updated client files chưa nhận, tách P110 khỏi Interlude. Module API chỉnh ngưỡng HP/MP healer/recharge từng thành viên, raid override, emergency priority; không đổi default nếu chưa có module sử dụng. Dark mode dropdown/form cần merge trên UI Việt; giữ buff 120 phút/menu fix và config bridge. Chưa tải/đối chiếu payload mới, chưa build, chưa chọn số share. Giữ cumulative 1.0, cả hash build7/8/9, save/AI, GM BOM gate, BAT CRLF, không reset hoặc micro-patch.
 

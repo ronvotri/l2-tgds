@@ -1,7 +1,7 @@
 {
-  "release": "1.0.7",
+  "release": "1.0.8",
   "base_release": "1.0",
-  "upstream_version": "v0.5.11",
+  "upstream_version": "v0.5.12",
   "baseline_archive_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
   "cumulative": true,
   "includes_releases": [
@@ -16,7 +16,8 @@
     "1.0.4.1",
     "1.0.5",
     "1.0.6",
-    "1.0.7"
+    "1.0.7",
+    "1.0.8"
   ],
   "supported_upgrade_from": [
     "1.0",
@@ -31,9 +32,10 @@
     "1.0.4.1",
     "1.0.5",
     "1.0.6",
-    "1.0.7"
+    "1.0.7",
+    "1.0.8"
   ],
-  "revision": "gm-powershell51-utf8bom-20261202",
+  "revision": "living-worlds-0512-vi-20261203",
   "supported_server_versions": [
     "v0.4.5",
     "v0.4.6",
@@ -47,17 +49,18 @@
     "v0.5.8",
     "v0.5.9",
     "v0.5.10",
-    "v0.5.11"
+    "v0.5.11",
+    "v0.5.12"
   ],
-  "published_date": "2026-12-02",
-  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.7.zip",
-  "bytes": 13800085,
-  "sha256": "666b9a50d5742e568e804a1dbd97574115cb53b532d6e75de4c11aa7e1280807",
-  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.7-build-9/L2-VietHoa-Patch-1.0-len-1.0.7.zip",
-  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.7-build-9",
-  "source_commit": "c894ea4eba2a07ea16bc9391abe6b42f4bb62a0e",
-  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/46889550298",
-  "game_server_sha256": "2c52982d1011a937dac388d6a6b3d9e9bb9d7dd1b024f6ddfa96ce756e13d7f1",
+  "published_date": "2026-12-03",
+  "artifact": "L2-VietHoa-Patch-1.0-len-1.0.8.zip",
+  "bytes": 13970821,
+  "sha256": "c12b65ecdeea70bb22d1172957dcb9985d732eecff04b23f55e359e059bdd785",
+  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.0.8-build-10/L2-VietHoa-Patch-1.0-len-1.0.8.zip",
+  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.8-build-10",
+  "source_commit": "25cf26c988cce436f5d8f9f36db6fdd15e76b695",
+  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/47091710101",
+  "game_server_sha256": "a4df1644b37ef6bd0af8fb267379e7ab10ed8180805664b254b64070c51d5ffa",
   "payload_files": 253,
   "scripts_compiled": 928,
   "native_loot_inventory_cases": 23,

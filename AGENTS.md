@@ -1,5 +1,10 @@
 # AGENTS.md — Instructions for Codex / assistants
 
+## 1.0.8 / v0.5.12 — 03/12/2026
+
+[Release build10](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.8-build-10) · [Chi tiết/QA](docs/RELEASE-SHARE-1.0.8.md). Gộp4 tệp native,26 mục core,3613 mục sau gộp;253 payload. Dark/light field fix giữ lớp dịch và menu buff. Native SupportBand API giữ default khi chưa có module dùng; không thêm slider/lệnh người chơi. Giữ GM UTF8 BOM/PS5.1 gate, AI/wiki/quest/catalog/camp-pull/craft, cấu hình và buff120 phút. Main/demo đã cài qua backup, mỗi bản437 tệp save không đổi hash; main470 protected hashes đúng. Local ZIP/QA/native/real CMD+PS5.1/browser save/theme qua. Classic client assets mới chưa cung cấp, không áp P110 vào Interlude. Actions47091710101 build/publish thành công; asset GitHub khớp checksum ZIP local. Cumulative full1.0 + một ZIP; lịch sử dưới đây giữ nguyên.
+
+
 ## Current1.0.7 GM fix — gm-powershell51-utf8bom-20261202
 Build9/run46889550298 passed+published. Owner's screenshot was reproduced exactly with Windows PowerShell5.1 ParseFile on build8 GM.ps1: UTF8 BOM was lost when the catalog button was added. Restore BOM; only3 payload bytes differ,252 other files unchanged. Never strip BOM from non-ASCII PS1 executed by powershell.exe. tools/test_powershell_ui.py now gates actual ZIP syntax (9 PS1) plus hidden WinForms GM handlers, enable/disable/no-op, backup/custom setting, help/catalog targets. Dialogs/external opens are mocked; no real General.ini or save changed in tests. Builder independently rejects nonASCII PS1 without BOM. Main/demo and separate source corrected with protected hashes/backups; rights/settings remain unchanged. ZIP source/current checksum in releases/latest.json; build8 history preserved (including renamed1.0.7.1 duplicate on E:). Do not issue a micro-patch or require reset/admin-mode/Windows locale changes. Explain this was packaging regression, not user error. See release notes. Old checkpoints below are history.
 
