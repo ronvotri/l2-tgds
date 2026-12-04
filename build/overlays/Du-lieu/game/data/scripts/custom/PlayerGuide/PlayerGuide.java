@@ -3,6 +3,10 @@ import java.util.*;
 import org.l2jmobius.gameserver.handler.*;
 import org.l2jmobius.gameserver.model.actor.*;
 import org.l2jmobius.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.l2jmobius.gameserver.model.script.QuestState;
+import org.l2jmobius.gameserver.model.item.enums.ShotType;
+import org.l2jmobius.gameserver.model.item.instance.Item;
+import org.l2jmobius.gameserver.config.PlayerConfig;
 
 /** Player handbook: examples match the installed Vietnamese command parser. */
 public class PlayerGuide implements IVoicedCommandHandler {
@@ -109,6 +113,47 @@ public class PlayerGuide implements IVoicedCommandHandler {
   }
  }
  public static String page(String section){String title=section.equals("pet")?"Bắt pet":"Hướng dẫn lệnh";return frame(title,content(section)+(section.equals("home")?"":"<br><br>"+button("Mục lục lệnh game","home",200)));}
+ private static String safe(String s){return s==null?"không có":s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").replace("\"","&quot;");}
+ private static String status(boolean ok,String text){return "<font color="+(ok?"77DD77":"FFAA77")+">"+(ok?"Đạt: ":"Chưa đạt: ")+text+"</font><br>";}
+ private static String questStatus(Player p,String key,String label){
+  QuestState q=p.getQuestState(key);
+  return status(q!=null&&q.isCompleted(),label+": "+(q==null?"chưa nhận":q.isCompleted()?"đã hoàn thành":q.isStarted()?"đang làm (bước "+q.getCond()+")":"chưa hoàn thành"));
+ }
+ public static String liveStatus(String section,Player p){
+  if(p==null)return "";
+  if(section.equals("subcheck")){
+   String s="<font color=LEVEL>KIỂM TRA NHÂN VẬT HIỆN TẠI</font><br>";
+   s+="Nghề ID "+p.getPlayerClass().getId()+"; nghề chính "+p.getBaseClass()+"; ô lớp "+p.getClassIndex()+".<br>";
+   s+=status(p.getLevel()>=75,"cấp "+p.getLevel()+" / yêu cầu 75");
+   s+=questStatus(p,"Q00234_FatesWhisper","Fate's Whisper (Reorin)");
+   s+=questStatus(p,"Q00235_MimirsElixir","Mimir's Elixir (Ladd)");
+   if(p.isNoble()||PlayerConfig.ALT_GAME_SUBCLASS_WITHOUT_QUESTS)s+="Cấu hình/quyền Noblesse hiện cho phép bỏ điều kiện hai quest trên.<br>";
+   boolean previousReady=true;for(org.l2jmobius.gameserver.model.actor.holders.player.SubClassHolder sub:p.getSubClasses().values())if(sub.getLevel()<75)previousReady=false;
+   s+=status(previousReady,"các Subclass đã học đều đủ cấp 75");
+   s+=status(p.getTotalSubClasses()<PlayerConfig.MAX_SUBCLASS,"số Subclass "+p.getTotalSubClasses()+" / tối đa "+PlayerConfig.MAX_SUBCLASS);
+   s+=status(!p.hasSummon(),"đã thu hồi pet/summon");
+   s+=status(p.isInventoryUnder90(false),"túi đồ còn dưới 90% số ô");
+   s+=status(p.getWeightPenalty()<2,"không bị quá tải chặn đổi lớp");
+   s+=status(!p.isCastingNow()&&!p.isAllSkillsDisabled(),"không đang dùng kỹ năng hoặc bị khóa kỹ năng");
+   Npc last=p.getLastFolkNPC();s+="NPC vừa nói: "+(last==null?"chưa ghi nhận":safe(last.getName())+" (ID "+last.getId()+")")+".<br>";
+   s+="Reorin/Ladd trả quest, không trực tiếp chọn Subclass. Đến Grand Master/Grand Magister/High Priest/Warehouse Chief phù hợp; lần đầu chọn Học Subclass mới. Ở Giran, Hannavalt có nhóm nghề chiến binh Human/Elf; Jurek có nhóm nghề pháp sư Human/Elf. Mỗi NPC có danh sách nghề riêng.<br><br>";
+   return s+button("Làm mới kiểm tra","subcheck",100);
+  }
+  if(section.equals("shots")){
+   String s="<font color=LEVEL>TRẠNG THÁI ĐẠN HIỆN TẠI</font><br>";Item weapon=p.getActiveWeaponInstance();
+   if(weapon==null)return s+"Chưa trang bị vũ khí.<br><br>";
+   s+=safe(weapon.getName())+" (ID "+weapon.getId()+", bậc "+safe(weapon.getTemplate().getCrystalTypePlus().toString())+").<br>";
+   s+="Mỗi lần nạp: "+p.getActiveWeaponItem().getSoulShotCount()+" Soulshot / "+p.getActiveWeaponItem().getSpiritShotCount()+" Spiritshot.<br>";
+   s+="Đã nạp SS: "+(p.isChargedShot(ShotType.SOULSHOTS)?"có":"không")+"; SPS: "+(p.isChargedShot(ShotType.SPIRITSHOTS)?"có":"không")+"; BSS: "+(p.isChargedShot(ShotType.BLESSED_SPIRITSHOTS)?"có":"không")+".<br>";
+   if(p.getAutoSoulShot().isEmpty())s+="Auto Shot đang tắt. Nhấn chuột phải vào đạn trên thanh phím để bật.<br>";
+   for(int id:p.getAutoSoulShot()){
+    Item item=p.getInventory().getItemByItemId(id);s+="Auto ID "+id+": "+(item==null?"không còn trong túi":safe(item.getName())+"; còn "+item.getCount()+"; bậc "+safe(item.getTemplate().getCrystalTypePlus().toString()))+".<br>";
+   }
+   return s+"Bảng chỉ đọc trạng thái; không tiêu hao đạn hay thay cấu hình. Có thể mở lại sau khi đánh/cast để đối chiếu.<br><br>"+button("Làm mới kiểm tra","shots",100);
+  }
+  return "";
+ }
+ public static String page(String section,Player p){return frame("Hướng dẫn lệnh",liveStatus(section,p)+content(section)+(section.equals("home")?"":"<br><br>"+button("Mục lục lệnh game","home",100)));}
  public static void main(String[] args){
   PlayerGuide guide=new PlayerGuide();VoicedCommandHandler.getInstance().registerHandler(guide);
   BypassHandler.getInstance().registerHandler(new IBypassHandler(){
@@ -119,8 +164,8 @@ public class PlayerGuide implements IVoicedCommandHandler {
      String c=section.equals("shop")?"cuahangthu":"lenhadmin";IVoicedCommandHandler h=VoicedCommandHandler.getInstance().getHandler(c);
      if(h==null){p.sendMessage("Chức năng chưa sẵn sàng. Hãy kiểm tra module máy chủ.");return false;}return h.onCommand(c,p,"");
     }
-    if(!Set.of("home","team","buff","orders","wiki","trade","pet","clan","raid","alt","loot","social","tools","basic","aliases","utility","alias0","alias1","alias2","alias3","alias4","alias5","alias6","alias7").contains(section))return false;
-    p.sendPacket(new NpcHtmlMessage(0,page(section)));return true;
+    if(!Set.of("home","team","buff","orders","wiki","trade","pet","clan","raid","alt","loot","social","tools","basic","aliases","utility","alias0","alias1","alias2","alias3","alias4","alias5","alias6","alias7","items","hunting","custombots","quests","craft","subcheck","sagacheck","shots").contains(section))return false;
+    p.sendPacket(new NpcHtmlMessage(0,page(section,p)));return true;
    }
   });
  }

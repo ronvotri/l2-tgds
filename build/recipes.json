@@ -1023,7 +1023,7 @@
   "Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java": {
     "kind": "text",
     "asset": "overlays/Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java",
-    "sha256": "d0eba3c40c97cada78cfaded99725d7d5cb99c089df3c9cc6e28c569b0c59903"
+    "sha256": "339497aafd4e07523e33223f89fa3885628197da0c432c891359aa4f62831cf0"
   },
   "Du-lieu/brain/guide_support.py": {
     "kind": "text",

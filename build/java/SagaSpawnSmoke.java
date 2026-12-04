@@ -29,7 +29,7 @@ public class SagaSpawnSmoke {
  }
  static Player player(int id)throws Exception{
   Constructor<Player> c=Player.class.getDeclaredConstructor(int.class,PlayerTemplate.class,String.class,PlayerAppearance.class);c.setAccessible(true);
-  Player p=c.newInstance(id,PlayerTemplateData.getInstance().getTemplate(0),"__saga_test_unregistered",new PlayerAppearance((byte)0,(byte)0,(byte)0,false));p.setName("SagaQA"+id);return p;
+  Player p=c.newInstance(id,PlayerTemplateData.getInstance().getTemplate(0),"__saga_test_unregistered",new PlayerAppearance((byte)0,(byte)0,(byte)0,false));p.setName("SagaQA"+id);p.setLang("vi");return p;
  }
  static Map<Npc,Integer> spawns;
  static List<Npc> owned(Player p,int id){return spawns.entrySet().stream().filter(e->e.getValue()==p.getObjectId()&&e.getKey().getId()==id&&e.getKey().isSpawned()&&!e.getKey().isDead()).map(Map.Entry::getKey).toList();}
