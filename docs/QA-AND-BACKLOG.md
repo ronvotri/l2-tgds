@@ -1,5 +1,9 @@
 # QA & backlog triển khai
 
+## 1.0.9 / v0.5.13 — 05/12/2026
+
+[Patch tích lũy](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.9-build-12) · [QA và giới hạn](docs/RELEASE-SHARE-1.0.9.md). GitHub Actions build12 đã build/publish thành công từ `b145e68d64b6bcb11dd9a13a086e9e4458631c4f`; digest/size asset khớp ZIP local, không tải lại ZIP để kiểm tra. 340 payload, SHA256 `34c28d232a6c472f1d5f58c8c3b7c07ffc0805b62f38244ef66fa16c7fed212b`. Một full1.0 + một patch mới nhất; giữ save, Việt hóa, AI gemma3:12b, cấu hình riêng và buff120 phút. Upstream công bố69 sửa trên68 quest; không khẳng định đã tự chơi hết. Native31 Saga/527 ca, shot15 tổ hợp/150 vòng, Subclass8 ca; chưa tái hiện lỗi auto BSS hoặc lỗi Subclass của người báo. Không bỏ điều kiện solo/quest, không phát item. AI sửa lệch cổng Ollama, tự bật binary đã cài khi phù hợp và đồng bộ address helper cũ của main.18 ca endpoint/startup và6 kênh Flask với model giả. Main556 protected hashes và demo505 khớp;437 save files mỗi bản giữ nguyên trong lượt cập nhật offline, demo giữ437 qua delta AI cuối. Main hiện chạy lại nên không so hash DB đang hoạt động với mốc offline. Classic client mới chưa cung cấp; gameplay đầy đủ/AI chat bằng model trong game/soak chưa kiểm thử.
+
 ## 04/12/2026 — Classic map/module API [VERSION UNKNOWN / NOT RUN]
 [Issue #19](https://github.com/ronvotri/l2-tgds/issues/19) · [Chi tiết](RESEARCH-CLASSIC-MAPS-MODULE-COMBAT-20261204.md). Xác minh version và client RAR/server payload; Classic map/Party Matching/UI/assets; module combat events/PvP lifecycle, per-member buffs/cost override và SupportBand regression; Give Item enchant authorization/validation. Giữ Saga 31/403 tests, 120 phút, GM BOM, AI/save/cumulative full1.0, không reset hoặc áp P110 vào Interlude. Mốc hiện hành 1.0.8.1 / v0.5.12 build11; chưa build mới.
 
@@ -190,3 +194,4 @@ Hướng dẫn và bot chỉ lệnh đã cài main/demo, chính thức 1.0.34 th
 
 ## Hotfix 1.0.4.1 / v0.5.3 — 29/11/2026
 [OBSERVED] Main/demo v0.5.3: 928 script, 6 module, 23 native loot cases, cumulative installer/rerun/rollback qua. 15 trang Coins of Magic Việt hóa theo action native mới, 11 multisell XML hợp lệ. Giữ buff 2h/UI/AI/wiki đúng checksum 1.0.4, inventory và save; không reset. Chưa chơi hết quest hoặc test Classic client. [QA/phát hành](RELEASE-SHARE-1.0.4.1.md).
+

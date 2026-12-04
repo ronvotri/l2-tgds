@@ -1,5 +1,9 @@
 # Niên biểu cập nhật Living Worlds (tổng hợp đến 2026-11-18)
 
+## 1.0.9 / v0.5.13 — 05/12/2026
+
+[Patch tích lũy](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.9-build-12) · [QA và giới hạn](docs/RELEASE-SHARE-1.0.9.md). GitHub Actions build12 đã build/publish thành công từ `b145e68d64b6bcb11dd9a13a086e9e4458631c4f`; digest/size asset khớp ZIP local, không tải lại ZIP để kiểm tra. 340 payload, SHA256 `34c28d232a6c472f1d5f58c8c3b7c07ffc0805b62f38244ef66fa16c7fed212b`. Một full1.0 + một patch mới nhất; giữ save, Việt hóa, AI gemma3:12b, cấu hình riêng và buff120 phút. Upstream công bố69 sửa trên68 quest; không khẳng định đã tự chơi hết. Native31 Saga/527 ca, shot15 tổ hợp/150 vòng, Subclass8 ca; chưa tái hiện lỗi auto BSS hoặc lỗi Subclass của người báo. Không bỏ điều kiện solo/quest, không phát item. AI sửa lệch cổng Ollama, tự bật binary đã cài khi phù hợp và đồng bộ address helper cũ của main.18 ca endpoint/startup và6 kênh Flask với model giả. Main556 protected hashes và demo505 khớp;437 save files mỗi bản giữ nguyên trong lượt cập nhật offline, demo giữ437 qua delta AI cuối. Main hiện chạy lại nên không so hash DB đang hoạt động với mốc offline. Classic client mới chưa cung cấp; gameplay đầy đủ/AI chat bằng model trong game/soak chưa kiểm thử.
+
 ## Thông báo nhận 04/12/2026 — chưa xác định phiên bản [UPSTREAM]
 Classic: Party Matching không DC khi request bị từ chối; World Info/maps/town/dungeon, radar/shop files, font/Alt+G, party role/siege icons, bốn item models, tắt Emerge/VIP. Module API: hit/heal outcome, ignored test character, Living PvP draft, per-member Phantom buffs/skip songs/dances/opt-in cast không tốn MP/item; Give Item enchant. Có link RAR client chưa xác minh; không tự gán v0.5.13. [Chi tiết](RESEARCH-CLASSIC-MAPS-MODULE-COMBAT-20261204.md). Mốc bản Việt hóa phát hành vẫn 1.0.8.1 / v0.5.12 build11; chưa tích hợp thông báo mới.
 
@@ -103,3 +107,4 @@ Taming bật không còn làm Living bot kẹt lv1; hồi HP/MP đầy trước 
 
 ## Việt hóa 1.0.3 / Living Worlds v0.4.9 — 2026-11-17
 [OBSERVED] Đã build/cài, smoke test server/AI/UI và ba đường installer từ 1.0–1.0.2. [Báo cáo](RELEASE-SHARE-1.0.3.md). Gameplay mới và soak vẫn NOT RUN.
+

@@ -42,3 +42,4 @@ Module event PvP có thể tạo giải đấu/arena với Living bot; cần xá
 - [ ] Cumulative installer từ full 1.0 và tất cả mốc supported, giữ hash/revision cũ, bao gồm 1.0.8 và 1.0.8.1; bảo toàn save/config/AI, rollback, không reset/micro-patch. Build/validate/native smoke trước publish, ghi rõ gameplay chưa test. Không chọn số share khi chủ dự án chưa yêu cầu.
 
 Nguồn: đoạn changelog và link MediaFire do người dùng cung cấp; [metadata hiện hành](../releases/latest.json), [bản 1.0.8.1](RELEASE-SHARE-1.0.8.1.md), [nghiên cứu 0.5.12](RESEARCH-LW-0.5.12.md).
+
