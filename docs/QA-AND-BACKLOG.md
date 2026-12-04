@@ -1,5 +1,9 @@
 # QA & backlog triển khai
 
+## 04/12/2026 — Classic map/module API [VERSION UNKNOWN / NOT RUN]
+[Issue #19](https://github.com/ronvotri/l2-tgds/issues/19) · [Chi tiết](RESEARCH-CLASSIC-MAPS-MODULE-COMBAT-20261204.md). Xác minh version và client RAR/server payload; Classic map/Party Matching/UI/assets; module combat events/PvP lifecycle, per-member buffs/cost override và SupportBand regression; Give Item enchant authorization/validation. Giữ Saga 31/403 tests, 120 phút, GM BOM, AI/save/cumulative full1.0, không reset hoặc áp P110 vào Interlude. Mốc hiện hành 1.0.8.1 / v0.5.12 build11; chưa build mới.
+
+
 ## 03/12/2026 — v0.5.12 [PLAN / NOT RUN]
 [Issue #18](https://github.com/ronvotri/l2-tgds/issues/18) · [Chi tiết](RESEARCH-LW-0.5.12.md).
 - [ ] Xác minh patch và updated Classic P110 files; tách client Interlude. Radar/minimap, shop/model/interface, Feather/siege camp và các lựa chọn hồi sinh cũ.
