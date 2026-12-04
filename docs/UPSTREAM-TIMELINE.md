@@ -1,5 +1,9 @@
 # Niên biểu cập nhật Living Worlds (tổng hợp đến 2026-11-18)
 
+## Thông báo nhận 04/12/2026 — chưa xác định phiên bản [UPSTREAM]
+Classic: Party Matching không DC khi request bị từ chối; World Info/maps/town/dungeon, radar/shop files, font/Alt+G, party role/siege icons, bốn item models, tắt Emerge/VIP. Module API: hit/heal outcome, ignored test character, Living PvP draft, per-member Phantom buffs/skip songs/dances/opt-in cast không tốn MP/item; Give Item enchant. Có link RAR client chưa xác minh; không tự gán v0.5.13. [Chi tiết](RESEARCH-CLASSIC-MAPS-MODULE-COMBAT-20261204.md). Mốc bản Việt hóa phát hành vẫn 1.0.8.1 / v0.5.12 build11; chưa tích hợp thông báo mới.
+
+
 ## Living Worlds v0.5.12 — changelog nhận 03/12/2026 [UPSTREAM]
 Classic: radar/minimap, shop windows, model/texture, nút ẩn/interface/siege emblem, Feather revive tại chỗ đúng điều kiện và siege camp; cần updated client files riêng (chưa nhận). Modules: chỉnh ngưỡng bắt đầu/dừng HP và Recharge MP từng party member, tùy chọn raid, ưu tiên cứu người sắp chết; hành vi không đổi nếu module không sử dụng. Config editor: dropdown/form theo dark mode. [Chi tiết và QA](RESEARCH-LW-0.5.12.md). Bản Việt hóa hiện phát hành **1.0.7 / v0.5.11 build-9** theo metadata 02/12; chưa tích hợp 0.5.12.
 
