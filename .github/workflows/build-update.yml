@@ -34,7 +34,9 @@ jobs:
       - name: Build from pinned official archives and Vietnamese sources
         run: python -X utf8 tools/build_update.py build
       - name: Compile scripts and check locale, commands, installer and rollback
-        run: python -X utf8 tools/validate_update.py
+        run: |
+          python -m pip install --disable-pip-version-check -r tools/qa-requirements.txt
+          python -X utf8 tools/validate_update.py
       - name: Fresh isolated native server, loot and two-hour buffs
         run: python -X utf8 tools/smoke_update.py
       - name: Prepare downloadable files and build summary

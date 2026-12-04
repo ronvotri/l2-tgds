@@ -1,5 +1,5 @@
-🎮 Patch 1.0.8.1: sửa kẹt quái nhiệm vụ chuyển nghề 3!
-• Sửa lỗi Iron không xuất hiện ở nhiệm vụ Gladiator → Duelist khi trạng thái triệu hồi bị kẹt sau restart/mất quái.
-• Sửa cùng cơ chế cho các Saga, gồm Halisha và trận ở bia cuối; tránh gọi trùng, giữ lượt nhận thưởng.
-• Giữ save, Việt hóa, AI và cấu hình riêng. Chỉ cần full 1.0 + patch 1.0.8.1; không cần cài từng patch.
-Sau cập nhật, mở lại server rồi nói chuyện với bia và chọn triệu hồi lại; không cần bỏ nhiệm vụ.
+🎮 Đã có L2 Việt hóa 1.0.9!
+• Gộp Living Worlds v0.5.13 với nhiều sửa lỗi quest và đồ nhiệm vụ trong tổ đội.
+• Sửa AI chờ Ollama do lệch cổng 11434/11444.
+• Thêm cảnh báo thử thách solo của Duelist/Saga; làm rõ menu và bước hoàn tất Subclass. Bot và .lenhgame có hướng dẫn mới về Subclass, Iron/7333 và Auto SS/BSS.
+• Giữ save, Việt hóa, AI gemma3:12b, thiết lập riêng và buff120 phút. Vẫn full1.0 + một patch1.0.9, không cần cài từng bản.

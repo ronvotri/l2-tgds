@@ -932,21 +932,21 @@
   },
   "game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java": {
     "kind": "patch",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java",
-    "base_sha256": "3952173670dba490e35a781ce9d368128ec284a6955e8d10b86243f65ec8a5e8",
+    "base_sha256": "86b4577317fca8c2d3bafcfa86b053c31f129f978a7b3e08a61ec5c3d5b70f4d",
     "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java.edits.json",
     "newline": "crlf",
-    "sha256": "5d5cbf00835efb61e198b858d3ce6b878893e7fdf212d316bb5160bc1500e7d7"
+    "sha256": "efcefbd1133348809926110fc3aef0f3250d73b6cd90972303885ef59561ae7f"
   },
   "game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java": {
     "kind": "patch",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java",
-    "base_sha256": "d355d0ca42c49ff102acb9fd15f44a8d12b95f86bafe2b58cdcdda09f9667758",
+    "base_sha256": "41a122d5f5f6b3243ab28d8ad2f0e61f0ee7b006ed144fd632588efa8ea7fc71",
     "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java.edits.json",
     "newline": "crlf",
-    "sha256": "8fd4d0bda0e7610db04705dc7cac34ba9fdc1fe3e3d3c7cb6f69425a960c54cc"
+    "sha256": "6e17027f35e2573d95afca418997688a1d328d6a60ca8bd881701ca8d6759b6b"
   },
   "game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java": {
     "kind": "patch",
@@ -1199,11 +1199,11 @@
   },
   "game/data/scripts/quests/AbstractSagaQuest.java": {
     "kind": "patch",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/scripts/quests/AbstractSagaQuest.java",
-    "base_sha256": "806a621284b1198d0209b90071622dffd6004ddc793d5c2f720ef9f1e56cf288",
+    "base_sha256": "0f2cd2e9671b03c56e612c79e8fb4366670946b283f0d6d4c2ce4acd4bc36c03",
     "edits": "overlays/Du-lieu/game/data/scripts/quests/AbstractSagaQuest.java.edits.json",
     "newline": "crlf",
-    "sha256": "75cc7ef1c1c2243228998a7721d064d545ef8563b2073196a6289c69fd9396a3"
+    "sha256": "d889b949518dfa16ef58f48a8ddfe99bbc039a3b0709651acd0500878d8379af"
   }
 }

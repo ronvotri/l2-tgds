@@ -66,6 +66,7 @@ def brain_tests(runtime):
  questions={'buffduration':'tang thoi gian dance sing the nao?','warlock':'tim Warlock trong GM sao?','alt':'.alt dung the nao?','petcall':'bat pet roi goi ra sao?','loot':'bot nhat do ve tui sao?','curse':'Raid Curse la gi?','raid':'to chuc raid boss the nao?','mana':'Prophet co Empower khong?','team':'lenh !tim pt dung the nao?','admin':'lam sao bat GM?','account':'tao tai khoan the nao?','save':'lam sao luu va tat server?','custombots':'tao bot lv1 class Duelist the nao?','itemids':'list item tao do o dau?','huntsetup':'lenh pull 3 dung sao?','petawaken':'thu cung thuc tinh the nao?','subnoble':'lam nhiem vu Noblesse sao?','classquests':'nhiem vu chuyen nghe the nao?'}
  guide.address_vi.address=lambda _:'bà'
  questions['craftorders']='dat che tao gear voi bot the nao?'
+ questions.update(subclasscheck='subclass lam xong quest sao khong doi duoc?',sagacheck='duelist quest khong nhan amulet 7333 sao?',shots='blessed spiritshot chi kich lan dau la sao?')
  for topic,q in questions.items():
   row=guide.lookup(q);assert row and row['id']==topic,(q,topic,row)
   for mode in ['WHISPER','PARTY','SAY','SHOUT']:
@@ -132,7 +133,12 @@ def validate(out):
  brain_tests(runtime)
  import test_living_trade_brain
  trade_brain=test_living_trade_brain.check(runtime/'brain/fpc_brain.py')
- result={'passed':True,'full_script_compile':True,'html_cold_fallback':True,'xml_files':xml,'quest_action_pages':actions,'python_syntax':True,'model_free_handbook_wiki_personality':True,'living_trade_brain':trade_brain,'catalog':catalog_tests(out),'installer':installer_tests(out),'not_run':['client gameplay','Classic client','AI model inference','long economy soak','native loot/buff runtime (separate smoke job)']}
+ import test_ollama_endpoint
+ endpoint_tests=test_ollama_endpoint.check(runtime/'brain/ollama_endpoint.py')
+ qa_python=os.getenv('L2_TEST_PYTHON',sys.executable)
+ subprocess.run([qa_python,'-X','utf8',str(b.ROOT/'tools/test_brain_routes.py'),'--brain',str(runtime/'brain'),'--report',str(out/'brain-route-report.json')],check=True)
+ brain_routes=b.load(out/'brain-route-report.json');assert brain_routes['passed']
+ result={'passed':True,'full_script_compile':True,'html_cold_fallback':True,'xml_files':xml,'quest_action_pages':actions,'python_syntax':True,'model_free_handbook_wiki_personality':True,'living_trade_brain':trade_brain,'ollama_endpoint':endpoint_tests,'brain_routes':brain_routes,'catalog':catalog_tests(out),'installer':installer_tests(out),'not_run':['client gameplay','Classic client','AI model inference','long economy soak','native loot/buff runtime (separate smoke job)']}
  b.js(out/'qa-report.json',result);print(json.dumps(result,indent=2))
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--out',default='dist-update');a=p.parse_args();validate(a.out)

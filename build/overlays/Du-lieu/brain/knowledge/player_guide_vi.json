@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "version": "2026-12-02-v0.5.11",
+  "version": "2026-12-04-v0.5.13",
   "topics": [
+    {
+      "id": "subclasscheck",
+      "title": "Không học được Subclass",
+      "section": "quests",
+      "patterns": [
+        "subclass|sub class|nghe phu"
+      ],
+      "reply": "Subclass: nhận thưởng cuối ở Reorin rồi quay lại Ladd uống Mimir's Elixir để chốt quest. Đủ cấp 75, cất pet, túi dưới 90% và không quá tải. Lần đầu chọn Học Subclass mới; Chuyển lớp chỉ dùng khi đã học. Bot không đọc được quest hiện tại; xem .lenhgame → Nhiệm vụ.",
+      "lines": []
+    },
+    {
+      "id": "sagacheck",
+      "title": "Saga: Iron và amulet",
+      "section": "quests",
+      "patterns": [
+        "(?:quest|nhiem vu|chuyen nghe|chuyen chuc|ket).*(?:duelist|gladiator|iron|7333)|(?:duelist|gladiator|7333).*(?:quest|nhiem vu|ket|rot|roi|khong nhan)"
+      ],
+      "reply": "Bia thứ ba Saga phải tự đấu: rời đội, kể cả bot, rồi tự hạ quái. Duelist nhận amulet 7333 và quest chuyển bước cùng lúc; thêm đồ GM không đổi bước. Sau cập nhật, mở lại server và nói chuyện với bia để gọi lại. Không cần bỏ quest.",
+      "lines": []
+    },
+    {
+      "id": "shots",
+      "title": "Đạn vật lý và đạn phép",
+      "section": "combat",
+      "patterns": [
+        "soulshot|spiritshot|bless.*(?:auto|nap|kich|dung)"
+      ],
+      "reply": "Soulshot dùng cho đòn/kỹ năng vật lý; Spiritshot và Blessed Spiritshot dùng cho phép. BSS chỉ nạp một lần khi chỉ chém: nó còn nguyên điện, chưa bị tiêu thụ. Dùng đúng bậc vũ khí và bật Auto bằng chuột phải ô đạn. Đổi loại đạn thì tắt loại cũ trước.",
+      "lines": []
+    },
     {
       "id": "craftorders",
       "title": "Đặt chế tạo với Living bot",

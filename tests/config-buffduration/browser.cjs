@@ -21,6 +21,8 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
   await page.screenshot({path:path.join(work,'before-search-finds-buff.png'),fullPage:true});
   console.log('REPRODUCED: World menu missing duration, search opens duration.');
  }else{
+  assert.equal(await page.evaluate(()=>window.L2VietnameseUI.translate('Enchant')),'Cấp cường hóa');
+  assert.equal(await page.evaluate(()=>window.L2VietnameseUI.translate('The enchant must be a whole number from 0 to 30.')),'Cấp cường hóa phải là số nguyên từ 0 đến 30.');
   const theme=()=>page.evaluate(()=>({scheme:getComputedStyle(document.documentElement).colorScheme,field:getComputedStyle(document.documentElement).getPropertyValue('--field').trim(),bg:getComputedStyle(document.querySelector('select')||document.querySelector('input')).backgroundColor}));
   const dark=await theme();assert.equal(dark.scheme,'dark');assert(dark.field);
   await page.locator('#themeBtn').click();const light=await theme();assert.equal(light.scheme,'light');assert.notEqual(light.field,dark.field);assert.notEqual(light.bg,dark.bg);

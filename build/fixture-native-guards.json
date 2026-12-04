@@ -106,8 +106,8 @@
   "game/data/scripts/handlers/skill/effects/MagicalDamageMp.java": "12c8dbec7510b598262cd3e2475a60458caf9ea9718678bb9eb4bc4299fe1170",
   "game/data/scripts/handlers/skill/targets/PcBody.java": "16fbb255b552cfd743eb7229da6c847e58e790f716c6887a1834a13f5a481a33",
   "game/data/scripts/quests/Q00259_RequestFromTheFarmOwner/Q00259_RequestFromTheFarmOwner.java": "1c4e4f4f30f25db2f378903acf06cc5fc06a46431cc10b93cbe4c2a3d0c711d9",
-  "game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java": "3952173670dba490e35a781ce9d368128ec284a6955e8d10b86243f65ec8a5e8",
-  "game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java": "d355d0ca42c49ff102acb9fd15f44a8d12b95f86bafe2b58cdcdda09f9667758",
+  "game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java": "86b4577317fca8c2d3bafcfa86b053c31f129f978a7b3e08a61ec5c3d5b70f4d",
+  "game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java": "41a122d5f5f6b3243ab28d8ad2f0e61f0ee7b006ed144fd632588efa8ea7fc71",
   "game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java": "f75cf2f0325915bad86aa4b2d435e4534c808d31e01886394ad0be61a32ea7fe",
   "game/modules/taming/config/module.ini": null,
   "game/modules/taming/database/install.sql": null,
@@ -157,5 +157,5 @@
   "game/modules/taming/module.json": null,
   "game/modules/hello-world/config/module.ini": "6c07eda228405d9a849cd1b4d24cd1ce2c61686e9e68040be2837b6be0d9f281",
   "game/modules/custom-item/config/module.ini": "4c1e377ca19629b13d833c3fa0c4495ece3e82a9f1dbf28e2ab7f4ae653b4b49",
-  "game/data/scripts/quests/AbstractSagaQuest.java": "806a621284b1198d0209b90071622dffd6004ddc793d5c2f720ef9f1e56cf288"
+  "game/data/scripts/quests/AbstractSagaQuest.java": "0f2cd2e9671b03c56e612c79e8fb4366670946b283f0d6d4c2ce4acd4bc36c03"
 }

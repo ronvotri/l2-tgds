@@ -15,7 +15,7 @@ _PUBLIC = {'SAY', 'SHOUT', 'TRADE'}
 def lookup(text):
     q = fold(text).strip()
     # A real command or a short imperative must reach the native parser, never become a help reply.
-    cue = bool(re.search(r'\?|\b(?:huong dan|lam sao|the nao|sao|cach|duoc khong|duoc ko|khong duoc|khong danh|dung nhin|la gi|o dau|lenh|help|tao bot|tao tai khoan|danh sach|danh muc|list item|id item|biet lure|biet gom)\b', q))
+    cue = bool(re.search(r'\?|\b(?:huong dan|lam sao|the nao|sao|cach|duoc khong|duoc ko|khong duoc|khong danh|dung nhin|la gi|o dau|lenh|help|khong nhan|khong chuyen|khong doi|khong nap|chi kich lan dau|khong hoat dong|tao bot|tao tai khoan|danh sach|danh muc|list item|id item|biet lure|biet gom)\b', q))
     if not cue:
         return None
     if re.fullmatch(r'(?:wiki\s+)?(?:help|huong dan|huong dan lenh|lenh game)[?!. ]*', q):

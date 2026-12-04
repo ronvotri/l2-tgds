@@ -15,7 +15,7 @@
     "start": 275,
     "end": 275,
     "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "text": "\t\t\t\tif (!st.isCond(8) || (npc == null) || (npc.getId() != _npc[7]))\n\t\t\t\t{\n\t\t\t\t\treturn null;\n\t\t\t\t}\n\t\t\t\trecoverMissingSpawn(st, _mob[0]);\n"
+    "text": "\t\t\t\tif (!st.isCond(8) || (npc == null) || (npc.getId() != _npc[7]))\n\t\t\t\t{\n\t\t\t\t\treturn null;\n\t\t\t\t}\n\t\t\t\tif (player.isInParty())\n\t\t\t\t{\n\t\t\t\t\tplayer.sendMessage(\"Thử thách tại bia thứ ba phải tự đấu: hãy rời tổ đội (kể cả đội bot), rồi gọi quái và tự hạ nó. Thêm amulet bằng GM không thay thế bước nhiệm vụ.\");\n\t\t\t\t\treturn \"7-01.htm\";\n\t\t\t\t}\n\t\t\t\trecoverMissingSpawn(st, _mob[0]);\n"
   },
   {
     "start": 322,
@@ -30,20 +30,26 @@
     "text": "\t\t\t\tfinal WorldObject ally = World.getInstance().findObject(st.getInt(\"Mob_2\"));\n\t\t\t\tfinal Npc mob2 = ally == null ? null : findSpawn(player, ally.asNpc());\n"
   },
   {
-    "start": 734,
-    "end": 735,
+    "start": 666,
+    "end": 666,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "\t\t\t\t\telse if (player.isInParty())\n\t\t\t\t\t{\n\t\t\t\t\t\tplayer.sendMessage(\"Chưa nhận amulet: thử thách này yêu cầu rời tổ đội và tự hạ quái. Hãy rời đội rồi nói chuyện với bia để thử lại; không cần bỏ quest.\");\n\t\t\t\t\t}\n"
+  },
+  {
+    "start": 733,
+    "end": 734,
     "old_sha256": "2ed3705e0ac27f80db5c008043af653f5559360079284be00484c1c07126d314",
     "text": "\t\t\tfinal Player questPlayer = World.getInstance().getPlayer(SPAWN_LIST.get(npc));\n"
   },
   {
-    "start": 1059,
-    "end": 1059,
+    "start": 1058,
+    "end": 1058,
     "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "text": "\t// NPC identity and ownership are runtime facts, never the persisted flag alone.\n\tprivate boolean hasActiveSpawn(QuestState st, int npcId)\n\t{\n\t\tfor (Map.Entry<Npc, Integer> entry : SPAWN_LIST.entrySet())\n\t\t{\n\t\t\tfinal Npc actor = entry.getKey();\n\t\t\tif ((entry.getValue() == st.getPlayer().getObjectId()) && (actor.getId() == npcId)\n\t\t\t\t&& actor.isSpawned() && !actor.isDead() && (World.getInstance().findObject(actor.getObjectId()) == actor))\n\t\t\t{\n\t\t\t\treturn true;\n\t\t\t}\n\t\t}\n\t\treturn false;\n\t}\n\n\tprivate void recoverMissingSpawn(QuestState st, int npcId)\n\t{\n\t\tfinal int saved = st.getInt(\"spawned\");\n\t\tif ((saved == 0) || (saved == 1))\n\t\t{\n\t\t\tfinal int active = hasActiveSpawn(st, npcId) ? 1 : 0;\n\t\t\tif (saved != active)\n\t\t\t{\n\t\t\t\tst.set(\"spawned\", String.valueOf(active));\n\t\t\t}\n\t\t}\n\t}\n\n"
   },
   {
-    "start": 1126,
-    "end": 1126,
+    "start": 1125,
+    "end": 1125,
     "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "text": "\t\trecoverMissingSpawn(st, _mob[1]);\n"
   }

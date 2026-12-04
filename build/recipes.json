@@ -35,13 +35,9 @@
     "sha256": "301c43190d5a8bcef6cab3e7ae465000955c0572908c640fe0905f9fef55dc7b"
   },
   "Du-lieu/brain/fpc_brain.py": {
-    "kind": "patch",
-    "source": "patch",
-    "entry": "brain/fpc_brain.py",
-    "base_sha256": "266d20d3c881b69501df79816b8550e79bf7467263a60e5879c8faa0463068d0",
-    "edits": "overlays/Du-lieu/brain/fpc_brain.py.edits.json",
-    "newline": "lf",
-    "sha256": "2205bc13c726d4134c5f95f248636cc421619978c11a133325375745a96ce6fb"
+    "kind": "text",
+    "asset": "overlays/Du-lieu/brain/fpc_brain.py",
+    "sha256": "c3945cc37ef0e5516074bcffcc8e82380b572ccd12378cfbde6caf1e6bc8d3f5"
   },
   "Du-lieu/brain/social_vi.py": {
     "kind": "text",
@@ -103,17 +99,17 @@
     "kind": "native",
     "source": "patch",
     "entry": "launcher/version.txt",
-    "sha256": "bb8716ecd1cb057ea8859a706a5024e8c17262ff7fb5b016c4d43ac5647a4b5e"
+    "sha256": "46e472454a93473d31760ff74d5fe5b8764947790337210740d522bbe8bf50bc"
   },
   "Du-lieu/libs/GameServer.jar": {
     "kind": "core",
-    "sha256": "a4df1644b37ef6bd0af8fb267379e7ab10ed8180805664b254b64070c51d5ffa"
+    "sha256": "22c240eea6df2a5bd2081a8d711f0962420636777b3073669c542001cfd7a292"
   },
   "Du-lieu/libs/LoginServer.jar": {
     "kind": "native",
     "source": "patch",
     "entry": "libs/LoginServer.jar",
-    "sha256": "fc4acab0544508dd7335685d904d00f84b0edc086036dd545426659125236cda"
+    "sha256": "24b22358bdc9e293c28964eab92b8e95f43d0cccc1c35264345d1be421e5f7fd"
   },
   "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": {
     "kind": "text",
@@ -545,9 +541,9 @@
   },
   "Du-lieu/game/data/scripts/quests/Q00230_TestOfTheSummoner/Q00230_TestOfTheSummoner.java": {
     "kind": "native",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/scripts/quests/Q00230_TestOfTheSummoner/Q00230_TestOfTheSummoner.java",
-    "sha256": "311ef38eb87f16d17691af2f562c50dd3ea99f3d4745badc82c9b251a11d5ab4"
+    "sha256": "9d826313e432de60b2e3b9505c97eb3f5ab28ae200ead6dd50c33bc76db29b46"
   },
   "Du-lieu/game/data/scripts/quests/Q00247_PossessorOfAPreciousSoul4/Q00247_PossessorOfAPreciousSoul4.java": {
     "kind": "native",
@@ -979,10 +975,10 @@
     "kind": "patch",
     "source": "patch",
     "entry": "tools/l2admin/index.html",
-    "base_sha256": "c4832852635c6bf57fee34b2c83e3f4ae0a8830d0c6feb70410cb0996a07e71d",
+    "base_sha256": "e15c240965861189d1b9fb8aa559b247f4c80e7679a239a268ec50faf4262dfd",
     "edits": "overlays/Du-lieu/tools/l2admin/index.html.edits.json",
     "newline": "lf",
-    "sha256": "912d39abd8eb03a9c8393fa7d0b53f2c98500cbd68dae9f952d2d276b0569a5f"
+    "sha256": "5deb90cf18d46832914f455c5ee2d32058f37b49cd0452c0cf533deddbcfdb29"
   },
   "Du-lieu/tools/l2admin/item-icons.js": {
     "kind": "native",
@@ -1027,17 +1023,17 @@
   "Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java": {
     "kind": "text",
     "asset": "overlays/Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java",
-    "sha256": "96b4f0da84383885b356f6258c3942db7831b3a320aa5247547a947e190f86d8"
+    "sha256": "d0eba3c40c97cada78cfaded99725d7d5cb99c089df3c9cc6e28c569b0c59903"
   },
   "Du-lieu/brain/guide_support.py": {
     "kind": "text",
     "asset": "overlays/Du-lieu/brain/guide_support.py",
-    "sha256": "75cb57aafc2fd5a96bf8b08192d6a0c81b79d5d90106ed52bd39ce1ad5fe464b"
+    "sha256": "00200b6cbed13ac6314bd4a32d153029c58480fe54cf41581aabdd7c79773ad6"
   },
   "Du-lieu/brain/knowledge/player_guide_vi.json": {
     "kind": "text",
     "asset": "overlays/Du-lieu/brain/knowledge/player_guide_vi.json",
-    "sha256": "b2f17fedf151d0ecd9caf80353f3d6807de76d718a1246397ade898f19672ffa"
+    "sha256": "2401782ff6f72ae0f4861d475cd61b87f80d31489f4192e43cd9f81cf40e974a"
   },
   "Du-lieu/brain/setup_brain.bat": {
     "kind": "patch",
@@ -1352,10 +1348,10 @@
     "kind": "patch",
     "source": "patch",
     "entry": "game/data/scripts/quests/Q00501_ProofOfClanAlliance/Q00501_ProofOfClanAlliance.java",
-    "base_sha256": "78bc6b6356ba5518e5c6a96a84d71f088ecb6ed7bf8ae70255d245036f0ea07f",
+    "base_sha256": "6329f9ce4388c723ded5da97a48932b67c9b7c03b7d954b49882ad4a1234e8e4",
     "edits": "overlays/Du-lieu/game/data/scripts/quests/Q00501_ProofOfClanAlliance/Q00501_ProofOfClanAlliance.java.edits.json",
     "newline": "lf",
-    "sha256": "76c611706e837853082e43682d55b6221ebdec9c72f5c17dc1f801b5c11bd100"
+    "sha256": "5af9dc179069bb36d116237f9cdeeb2e31dca806d438ca5f7ced034fd04b0b1e"
   },
   "Du-lieu/game/data/scripts/quests/Q00242_PossessorOfAPreciousSoul2/Q00242_PossessorOfAPreciousSoul2.java": {
     "kind": "native",
@@ -1408,7 +1404,7 @@
     "kind": "native",
     "source": "patch",
     "entry": "game/modules/living-population/MODULE.md",
-    "sha256": "1ec347dedaa2ff47819a3d91e6d8861980a9526dc978e07df3bf3b0506b86a66"
+    "sha256": "cf9ed20f679938b6647b20f4cc56da52e57cdd22d7a905b6717bc6fcc867b9d0"
   },
   "Du-lieu/game/data/lang/vi/data/html/mods/SchemeBuffer/50008.htm": {
     "kind": "text",
@@ -1466,11 +1462,526 @@
   },
   "Du-lieu/game/data/scripts/quests/AbstractSagaQuest.java": {
     "kind": "patch",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/scripts/quests/AbstractSagaQuest.java",
-    "base_sha256": "806a621284b1198d0209b90071622dffd6004ddc793d5c2f720ef9f1e56cf288",
+    "base_sha256": "0f2cd2e9671b03c56e612c79e8fb4366670946b283f0d6d4c2ce4acd4bc36c03",
     "edits": "overlays/Du-lieu/game/data/scripts/quests/AbstractSagaQuest.java.edits.json",
     "newline": "crlf",
-    "sha256": "75cc7ef1c1c2243228998a7721d064d545ef8563b2073196a6289c69fd9396a3"
+    "sha256": "d889b949518dfa16ef58f48a8ddfe99bbc039a3b0709651acd0500878d8379af"
+  },
+  "Du-lieu/game/data/scripts/ai/areas/ImperialTomb/FourSepulchers/31920.html": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/ai/areas/ImperialTomb/FourSepulchers/31920.html",
+    "sha256": "bfafba840d931d56b0ee6a1508b59954b90300e96b3efec53ffed03da8572bca"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/Backstab.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/Backstab.java",
+    "sha256": "ace470fac110322e6ca71c500ec153ecc0c6d6db86826749cd133ec8b709e86e"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/DeathLink.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/DeathLink.java",
+    "sha256": "0417c0b13e449d63f0e69ccade6056856fccb8c42db06c97b577052015ef1aa8"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/EnergyDamage.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/EnergyDamage.java",
+    "sha256": "b19ee61b520f21726ee41e59773a67f43284a15c934eda80e601ecf5ef4fe786"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/FatalBlow.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/FatalBlow.java",
+    "sha256": "564cc97350d4acb1c29c9e4ffc76081620b306e6ef1ee205eea2549950c72744"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/HealOverTime.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/HealOverTime.java",
+    "sha256": "9f3e3b0538339a42e9cff45533ef2fd6b2cf6d1935bf1be8f509565170027cda"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/HpByLevel.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/HpByLevel.java",
+    "sha256": "19e13e26ba83918582617b885a4f24adbd279cd7034c79baf4291080a38376ea"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/HpDrain.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/HpDrain.java",
+    "sha256": "1ed74b363dd4b85b6d4351141816fcacb3776a087305f2c86c3c4528892eed30"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/MagicalDamage.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/MagicalDamage.java",
+    "sha256": "f03c2ff8eb14e142436ac68e1c7746f2f6c9df10e62d25304b6f6c710ed126c3"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/MagicalDamageByAbnormal.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/MagicalDamageByAbnormal.java",
+    "sha256": "50b38a4a202a0b4e6ab315299f14d8c1e2ffb3f8d4048b03691323b9e0835c64"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/PhysicalDamage.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/PhysicalDamage.java",
+    "sha256": "eafe331a3974ae889168d9dde897d98a0c4b8750f3bb075db1b7521a7e864565"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/PhysicalDamageHpLink.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/PhysicalDamageHpLink.java",
+    "sha256": "4446fb951e7c5ef4e9e66279ac603c00de521141f6697a29bac24f502fa7b036"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/StaticDamage.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/StaticDamage.java",
+    "sha256": "c554d88bd2ccf1d8cc28098a66d5bec4f445486f67bd7201eb7c4b79915a11c7"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00004_LongLiveThePaagrioLord/Q00004_LongLiveThePaagrioLord.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00004_LongLiveThePaagrioLord/Q00004_LongLiveThePaagrioLord.java",
+    "sha256": "9b51fce3794b305eba062b420b0a242c079ae86ca3c16df494b521d077016dbd"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00008_AnAdventureBegins/Q00008_AnAdventureBegins.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00008_AnAdventureBegins/Q00008_AnAdventureBegins.java",
+    "sha256": "cced42ebdb0cf23eaba6749f13f7c12221109c9e3c6db952c386e5c8c5056c5e"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00010_IntoTheWorld/Q00010_IntoTheWorld.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00010_IntoTheWorld/Q00010_IntoTheWorld.java",
+    "sha256": "4aa3352494ab8af0519e771e40c107ef01c467bc5a43506cb80e07b31a124955"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00022_TragedyInVonHellmannForest/Q00022_TragedyInVonHellmannForest.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00022_TragedyInVonHellmannForest/Q00022_TragedyInVonHellmannForest.java",
+    "sha256": "cee47c126904acba14059e41aee4e1c9b6d7e420b34ce3b91d054b99b1355407"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00025_HidingBehindTheTruth/Q00025_HidingBehindTheTruth.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00025_HidingBehindTheTruth/Q00025_HidingBehindTheTruth.java",
+    "sha256": "cc8eadb002afaa2c1a6899f9933df596ac70c5a8afbf68b6ec85f6a459adfaa7"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00111_ElrokianHuntersProof/Q00111_ElrokianHuntersProof.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00111_ElrokianHuntersProof/Q00111_ElrokianHuntersProof.java",
+    "sha256": "679617df6563bb8669b069016b8b368074fdec2c06da1de4220e881011980479"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00114_ResurrectionOfAnOldManager/Q00114_ResurrectionOfAnOldManager.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00114_ResurrectionOfAnOldManager/Q00114_ResurrectionOfAnOldManager.java",
+    "sha256": "cbc5e9d7a7297f12a9b84ca0e70305c8759e77ca099fdc1c299465984d8ed543"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00115_TheOtherSideOfTruth/Q00115_TheOtherSideOfTruth.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00115_TheOtherSideOfTruth/Q00115_TheOtherSideOfTruth.java",
+    "sha256": "63af240ba0a078aa6691dfa0fca8035a20374a5d75c9bc823cfcc5ac839ef7ca"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00116_BeyondTheHillsOfWinter/Q00116_BeyondTheHillsOfWinter.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00116_BeyondTheHillsOfWinter/Q00116_BeyondTheHillsOfWinter.java",
+    "sha256": "b15ac386dbb67a14d698e71668c00dd1ba28754bd0183c218b61f49b2b28cacf"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00117_TheOceanOfDistantStars/Q00117_TheOceanOfDistantStars.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00117_TheOceanOfDistantStars/Q00117_TheOceanOfDistantStars.java",
+    "sha256": "bef59a12826e61811ad343f3ce87abe614dc099005043a7c91bf28e61e23fb57"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00118_ToLeadAndBeLed/Q00118_ToLeadAndBeLed.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00118_ToLeadAndBeLed/Q00118_ToLeadAndBeLed.java",
+    "sha256": "3137cf097d58b6492d919b6b8634cba3b2961ad807a9e6e95318b18a5e1ff94e"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00119_LastImperialPrince/Q00119_LastImperialPrince.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00119_LastImperialPrince/Q00119_LastImperialPrince.java",
+    "sha256": "e0f9d10c7a8533759c7162d4e8322baceaf3399813b396001b47b5f08afecc5f"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00120_PavelsLastResearch/Q00120_PavelsLastResearch.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00120_PavelsLastResearch/Q00120_PavelsLastResearch.java",
+    "sha256": "2efd844462d6ee72206342ab86277ec36a7e65d974069127ffc0909d753b4ba6"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00123_TheLeaderAndTheFollower/Q00123_TheLeaderAndTheFollower.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00123_TheLeaderAndTheFollower/Q00123_TheLeaderAndTheFollower.java",
+    "sha256": "5d323786cefb9a16df046ac3e61bb97dec86a9e2d3464df527dd36deb02b009c"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00125_TheNameOfEvil1/Q00125_TheNameOfEvil1.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00125_TheNameOfEvil1/Q00125_TheNameOfEvil1.java",
+    "sha256": "3bfa0570a553867395314983c10f267a34d2fa218c195721af3f54ce822dcbb0"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00126_TheNameOfEvil2/Q00126_TheNameOfEvil2.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00126_TheNameOfEvil2/Q00126_TheNameOfEvil2.java",
+    "sha256": "915a24c11baf46ee141baa7f20a963eac0496ca8e5ab4d7f3b9494fdc144ef47"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00158_SeedOfEvil/Q00158_SeedOfEvil.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00158_SeedOfEvil/Q00158_SeedOfEvil.java",
+    "sha256": "296eaadd6e2de4d5f37561c4fba9e63e7861c9e717236ec428c3fe829c2d5796"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00166_MassOfDarkness/Q00166_MassOfDarkness.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00166_MassOfDarkness/Q00166_MassOfDarkness.java",
+    "sha256": "2a14a8c1866c74921f047e5003c9ab38951c9c0ad8038867f34b6150ac6324e2"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00212_TrialOfDuty/Q00212_TrialOfDuty.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00212_TrialOfDuty/Q00212_TrialOfDuty.java",
+    "sha256": "f3a05fcf49bd13705b437611bad59f70b725d8608dae0ad78c53b30f3f24806b"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00216_TrialOfTheGuildsman/Q00216_TrialOfTheGuildsman.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00216_TrialOfTheGuildsman/Q00216_TrialOfTheGuildsman.java",
+    "sha256": "6a540e20a3aca36f1a36166533ffe387b0011fce96f0c3a892c477921ab25716"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00218_TestimonyOfLife/Q00218_TestimonyOfLife.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00218_TestimonyOfLife/Q00218_TestimonyOfLife.java",
+    "sha256": "ef91fbbbc278337a6a6b41cacfee4cf0a84850865bcd78576213c359fa8fc196"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00219_TestimonyOfFate/Q00219_TestimonyOfFate.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00219_TestimonyOfFate/Q00219_TestimonyOfFate.java",
+    "sha256": "ed9c529e59cbce16d91f77d49a220fe3316bf64093044899982262807f429092"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00222_TestOfTheDuelist/Q00222_TestOfTheDuelist.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00222_TestOfTheDuelist/Q00222_TestOfTheDuelist.java",
+    "sha256": "ec09cee2b76f0e1247ea68d77f62964d74f856baa00ca661a327e536b235ad0e"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00226_TestOfTheHealer/Q00226_TestOfTheHealer.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00226_TestOfTheHealer/Q00226_TestOfTheHealer.java",
+    "sha256": "616a5666b810a014bbe9f97d90c0694bc6707c6a67138999bf7b2a4b83f7b754"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00229_TestOfWitchcraft/Q00229_TestOfWitchcraft.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00229_TestOfWitchcraft/Q00229_TestOfWitchcraft.java",
+    "sha256": "78602c0943841e2b581a69ec6f9fb2f031eb5628f8cccd7e19c686a15efcb0c4"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00232_TestOfTheLord/Q00232_TestOfTheLord.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00232_TestOfTheLord/Q00232_TestOfTheLord.java",
+    "sha256": "e8f621f2d00679902b1cc9b765f62c4c4b65d3c6f3c3da0579bef0bf85c2963c"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00234_FatesWhisper/Q00234_FatesWhisper.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00234_FatesWhisper/Q00234_FatesWhisper.java",
+    "sha256": "a862c84ee6030b93941c76a20eedf392906565344e6c98ce974705e191cccdd5"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00298_LizardmensConspiracy/Q00298_LizardmensConspiracy.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00298_LizardmensConspiracy/Q00298_LizardmensConspiracy.java",
+    "sha256": "a2e8032e5da28ae147106296041f27e42bc3475eccc967b3001547df342b7dec"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00330_AdeptOfTaste/Q00330_AdeptOfTaste.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00330_AdeptOfTaste/Q00330_AdeptOfTaste.java",
+    "sha256": "95b834d7c8a7f9389270d78fa4702bd5a491292cec9d0bbdfda0e6bba4323f54"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00334_TheWishingPotion/Q00334_TheWishingPotion.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00334_TheWishingPotion/Q00334_TheWishingPotion.java",
+    "sha256": "b922f7a57b5e8b645c78c007e702020ca28ec4d5f6379cb2188b3d7952de652f"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java": {
+    "kind": "patch",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java",
+    "base_sha256": "86b4577317fca8c2d3bafcfa86b053c31f129f978a7b3e08a61ec5c3d5b70f4d",
+    "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java.edits.json",
+    "newline": "crlf",
+    "sha256": "efcefbd1133348809926110fc3aef0f3250d73b6cd90972303885ef59561ae7f"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00344_1000YearsTheEndOfLamentation/Q00344_1000YearsTheEndOfLamentation.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00344_1000YearsTheEndOfLamentation/Q00344_1000YearsTheEndOfLamentation.java",
+    "sha256": "f27f3f4ff2c21d31ae5dac36bb8fec08bffd4adee03ddd8f0b50db78cd384b88"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00351_BlackSwan/Q00351_BlackSwan.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00351_BlackSwan/Q00351_BlackSwan.java",
+    "sha256": "a98d0a07a38d67a7350ebce6fba80cb6ed63c5a15b4b92865d096edbb80ac703"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00354_ConquestOfAlligatorIsland/Q00354_ConquestOfAlligatorIsland.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00354_ConquestOfAlligatorIsland/Q00354_ConquestOfAlligatorIsland.java",
+    "sha256": "5a281a3590b5bede054841dea5b789ead2b099664d33ba639acddbdcc5f56689"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00355_FamilyHonor/Q00355_FamilyHonor.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00355_FamilyHonor/Q00355_FamilyHonor.java",
+    "sha256": "21e69cf25a99a159819f28deb462f6d7dcd620f4c4913bfbfc92afff53d8ee32"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00356_DigUpTheSeaOfSpores/Q00356_DigUpTheSeaOfSpores.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00356_DigUpTheSeaOfSpores/Q00356_DigUpTheSeaOfSpores.java",
+    "sha256": "8608e8fe46b0871028044f57fac36827746bca182ee99757cb690dc6c50c7334"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00360_PlunderTheirSupplies/Q00360_PlunderTheirSupplies.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00360_PlunderTheirSupplies/Q00360_PlunderTheirSupplies.java",
+    "sha256": "c13567c860a197ed94ff89f08d495ec4f9733514c6be560542499383b18d895f"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00367_ElectrifyingRecharge/Q00367_ElectrifyingRecharge.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00367_ElectrifyingRecharge/Q00367_ElectrifyingRecharge.java",
+    "sha256": "358305f80a33d07bcecaa6fff8f814b7ad8ec818073c37da6748d4fcd8aaeb28"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00369_CollectorOfJewels/Q00369_CollectorOfJewels.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00369_CollectorOfJewels/Q00369_CollectorOfJewels.java",
+    "sha256": "1f53d63dda1d53c44c4438595c95fadf4aa8f734d20cd23cdfc5aa17ac15b16a"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00370_AnElderSowsSeeds/Q00370_AnElderSowsSeeds.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00370_AnElderSowsSeeds/Q00370_AnElderSowsSeeds.java",
+    "sha256": "288cfbce600a6ed261d418a07ce4e91e127620d2c07872392c6045da36cb1398"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00371_ShrieksOfGhosts/Q00371_ShrieksOfGhosts.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00371_ShrieksOfGhosts/Q00371_ShrieksOfGhosts.java",
+    "sha256": "b2ed2cca7cb2747893a255610302e9d3df3fcb7769d45c6c052b2ad6e0c8a16c"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00372_LegacyOfInsolence/Q00372_LegacyOfInsolence.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00372_LegacyOfInsolence/Q00372_LegacyOfInsolence.java",
+    "sha256": "fd7bd03303845722b62fe29a3b294fac8cb0ee00af7c3d9339f87283ecf6d48d"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00374_WhisperOfDreamsPart1/Q00374_WhisperOfDreamsPart1.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00374_WhisperOfDreamsPart1/Q00374_WhisperOfDreamsPart1.java",
+    "sha256": "d8d8370b370d52e18e5fb29b6295a2a4006855bc8ea2134967c59ae8ed46a391"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00375_WhisperOfDreamsPart2/Q00375_WhisperOfDreamsPart2.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00375_WhisperOfDreamsPart2/Q00375_WhisperOfDreamsPart2.java",
+    "sha256": "c88ba5a7034689fe9954cdafe76fab9d29af67c49f0e805cc0f03d5a0ad317db"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00386_StolenDignity/30843-09.html": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00386_StolenDignity/30843-09.html",
+    "sha256": "15fd3e69b6dac395da40efc83fe9c0fee1d39b098ec4b9ae60f4e13ee8b6943f"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00386_StolenDignity/Q00386_StolenDignity.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00386_StolenDignity/Q00386_StolenDignity.java",
+    "sha256": "ca9642e3abdc83823b297382d24aa2d85a474e95608f74977e048ee58a88eba0"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00402_PathOfTheHumanKnight/Q00402_PathOfTheHumanKnight.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00402_PathOfTheHumanKnight/Q00402_PathOfTheHumanKnight.java",
+    "sha256": "7ebf680235223fd40ebec6033591b713e8dd04f446c3852a71ff7f16f3124844"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00403_PathOfTheRogue/Q00403_PathOfTheRogue.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00403_PathOfTheRogue/Q00403_PathOfTheRogue.java",
+    "sha256": "2f36ac78918f5861f191e5db698f0f0458dcce9e69025decc42b07de6c0c37f7"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00405_PathOfTheCleric/Q00405_PathOfTheCleric.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00405_PathOfTheCleric/Q00405_PathOfTheCleric.java",
+    "sha256": "a6b9047d77912711e0dd791f8fa60fa24dba84754ae217cf29e304c6fbf7d730"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00409_PathOfTheElvenOracle/Q00409_PathOfTheElvenOracle.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00409_PathOfTheElvenOracle/Q00409_PathOfTheElvenOracle.java",
+    "sha256": "9835e238eb96bc92d11ef9c2ea7906b5aabc6435a7407fd63918e8e4f7afd05c"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00415_PathOfTheOrcMonk/Q00415_PathOfTheOrcMonk.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00415_PathOfTheOrcMonk/Q00415_PathOfTheOrcMonk.java",
+    "sha256": "ea4dd4c9eb7fef8975312e9daafb775f08f31bfafa7201b9418092d1003fc397"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00418_PathOfTheArtisan/Q00418_PathOfTheArtisan.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00418_PathOfTheArtisan/Q00418_PathOfTheArtisan.java",
+    "sha256": "a0dc9a18f2a37030717fa37af7adedafad5e5c0bfa4a3ed61699937db4dcda56"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00419_GetAPet/Q00419_GetAPet.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00419_GetAPet/Q00419_GetAPet.java",
+    "sha256": "b9f0566f4601a9fb3f73fd9b598abf5d45821246137407581378ae546002b488"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00421_LittleWingsBigAdventure/Q00421_LittleWingsBigAdventure.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00421_LittleWingsBigAdventure/Q00421_LittleWingsBigAdventure.java",
+    "sha256": "e49a40bca33be7f6b8f2c698ed83370b3e07d7aecdf10e5ece26039a89e2fd5f"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00503_PursuitOfClanAmbition/Q00503_PursuitOfClanAmbition.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00503_PursuitOfClanAmbition/Q00503_PursuitOfClanAmbition.java",
+    "sha256": "0098160a6bb2dcc335933d5a54c59cc21cc961a15f70d82004f72001de2c330d"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00504_CompetitionForTheBanditStronghold/35437-03.htm": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00504_CompetitionForTheBanditStronghold/35437-03.htm",
+    "sha256": "ccbab7a3a5a5a081691c49a008aaa8514835c9bfc898536253d9abf4fee687bc"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00505_BloodOffering/Q00505_BloodOffering.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00505_BloodOffering/Q00505_BloodOffering.java",
+    "sha256": "2a14d6bcba93e4c1595c29af9782fce1b1b192fa1e9604f979992b9399bd912f"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00621_EggDelivery/Q00621_EggDelivery.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00621_EggDelivery/Q00621_EggDelivery.java",
+    "sha256": "56d90f9e67ecaf5fefeaa96d728871c502087cea092254dc19b3192118de8b29"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00624_TheFinestIngredientsPart1/Q00624_TheFinestIngredientsPart1.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00624_TheFinestIngredientsPart1/Q00624_TheFinestIngredientsPart1.java",
+    "sha256": "260abf5fd35981f8f36bb11f3e22003d6cf9be9b8a2460ecb4b86258e0a4b683"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00627_HeartInSearchOfPower/Q00627_HeartInSearchOfPower.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00627_HeartInSearchOfPower/Q00627_HeartInSearchOfPower.java",
+    "sha256": "0782decc64e3dac66bdaa16c7ad25679cfc97bf68d1947a5b55c1beea5f9445d"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00632_NecromancersRequest/Q00632_NecromancersRequest.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00632_NecromancersRequest/Q00632_NecromancersRequest.java",
+    "sha256": "04094f0bfcf267014a140c0bb2c5da19410a7c505439837cbc88d0d63998cf68"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00635_IntoTheDimensionalRift/Q00635_IntoTheDimensionalRift.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00635_IntoTheDimensionalRift/Q00635_IntoTheDimensionalRift.java",
+    "sha256": "ab3e1a8f64b1004e5f63fa8cf3fdfcc8cc49176c7e7af8f857f69ccd859edfdc"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00636_TruthBeyondTheGate/Q00636_TruthBeyondTheGate.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00636_TruthBeyondTheGate/Q00636_TruthBeyondTheGate.java",
+    "sha256": "f7f168765bb5b60b92719fa5190b70232af66a6c4f5f85204eba389f306d02d4"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00639_GuardiansOfTheHolyGrail/Q00639_GuardiansOfTheHolyGrail.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00639_GuardiansOfTheHolyGrail/Q00639_GuardiansOfTheHolyGrail.java",
+    "sha256": "969eecd9f6069441f6dbdb03233962859ff1a09ec54a67f8214f6a3e8ec4d545"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00645_GhostsOfBatur/Q00645_GhostsOfBatur.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00645_GhostsOfBatur/Q00645_GhostsOfBatur.java",
+    "sha256": "b97dd2e91e522928bea3aa1cc71c35b6b725f988e5ddb1f53d8ca8305a95ae95"
+  },
+  "Du-lieu/game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java": {
+    "kind": "patch",
+    "source": "patch",
+    "entry": "game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java",
+    "base_sha256": "41a122d5f5f6b3243ab28d8ad2f0e61f0ee7b006ed144fd632588efa8ea7fc71",
+    "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java.edits.json",
+    "newline": "crlf",
+    "sha256": "6e17027f35e2573d95afca418997688a1d328d6a60ca8bd881701ca8d6759b6b"
+  },
+  "Du-lieu/game/data/lang/vi/data/scripts/ai/areas/ImperialTomb/FourSepulchers/31920.html": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/scripts/ai/areas/ImperialTomb/FourSepulchers/31920.html",
+    "sha256": "eddda10993f554454da59602e02b4ee9bd54f0773fd5f0bce36c040f58cf74f9"
+  },
+  "Du-lieu/game/data/lang/vi/data/scripts/quests/Q00386_StolenDignity/30843-09.html": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/scripts/quests/Q00386_StolenDignity/30843-09.html",
+    "sha256": "07f9a1f662d27abfdac49e6bcf114c2acf70469a057f0c2c0a5ffb71bd0947b9"
+  },
+  "Du-lieu/game/data/lang/vi/data/scripts/quests/Q00504_CompetitionForTheBanditStronghold/35437-03.htm": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/scripts/quests/Q00504_CompetitionForTheBanditStronghold/35437-03.htm",
+    "sha256": "fad7191e435b21c74ad0d5613ec62b5326421cfa245f02aa1fcea0e268f89193"
+  },
+  "Du-lieu/game/data/lang/vi/data/html/villagemaster/SubClass.htm": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/html/villagemaster/SubClass.htm",
+    "sha256": "9fdf6777ac180324cec6de77504907a784da46dcd195f2ba2f26c43ed6361073"
+  },
+  "Du-lieu/game/data/lang/vi/data/html/villagemaster/SubClass_Fail.htm": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/html/villagemaster/SubClass_Fail.htm",
+    "sha256": "c01083db9a285050f94ac3b205bf675490ac7f1c4f8d4b58dd172e0e932a85cf"
+  },
+  "Du-lieu/game/data/lang/vi/data/html/villagemaster/SubClass_ChangeNo.htm": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/html/villagemaster/SubClass_ChangeNo.htm",
+    "sha256": "b832d1a9a4fe72866fd50aebe86ec3c85b632c7f350d20aea2caa4f8b5695305"
+  },
+  "Du-lieu/brain/ollama_endpoint.py": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/brain/ollama_endpoint.py",
+    "sha256": "e428c1c5664b18fab9e8e307562643458ef5cd59ed5469ba6bcb7cfd6bbaab88"
   }
 }
