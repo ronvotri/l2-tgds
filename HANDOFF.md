@@ -1,5 +1,9 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## Nghiên cứu 04/12/2026 — Classic map/Party Matching, module combat/support/PvP [UPSTREAM / VERSION UNKNOWN]
+[Chi tiết và QA](docs/RESEARCH-CLASSIC-MAPS-MODULE-COMBAT-20261204.md) · [Issue #19](https://github.com/ronvotri/l2-tgds/issues/19). Mốc phát hành đã kiểm tra: 1.0.8.1 / v0.5.12 build11, Saga 31/403 cases. Changelog mới không ghi số phiên bản; chưa xác minh upstream feed/gói server hoặc RAR MediaFire. Classic World Info/maps, Party Matching refusal, fonts/interfaces/icons/item models; client patch riêng P110, không áp Interlude. Module hit/heal outcome, test-character ignore, Living PvP draft, per-member Phantom buffs/skip songs/dances/cost override; config Give Item enchant. Đọc API thật, giữ mặc định và không tự tạo module mới. Chưa build/tích hợp/phát hành; bảo toàn Saga recovery, GM PS5.1 BOM, buff120, AI/save và full1.0 cumulative.
+
+
 ## 1.0.8.1 — Saga encounter recovery / 04-12-2026
 
 [Release build11](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.0.8.1-build-11) · [Chi tiết](docs/RELEASE-SHARE-1.0.8.1.md). Owner chose1.0.8.1. Shared AbstractSagaQuest recovers stale persisted flags when ephemeral NPCs are gone: guardian/Iron, Halisha, final pair. Preserve live ally/reward stage, ownership and native progression; no item grants or quest reset.31 Sagas/403 native cases pass;2232 Vietnamese dialogue pages have identical actions/no missing pages. Prior253 payloads byte-identical,254 total.159 fixture guards. Local compile/CMD/PS5.1/installer rollback/native6/loot23/buff9 pass; main471 protected hashes and437 save files each main/demo unchanged after backups. Keep frozen1.0/full cumulative policy and old1.0.8 artifact immutable. Source version remainsv0.5.12; no Classic/client/config/AI changes. Actions47185810415 build/publish succeeded; published asset size/digest matches local ZIP. Client full quest playthrough untested.
