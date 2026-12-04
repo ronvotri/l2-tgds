@@ -23,3 +23,11 @@ Chỉ PlayerGuide.java trong payload thay đổi; core/config/INI/buff120/AI/mod
 Bản kiểm tra giúp người bị lỗi đọc đúng trạng thái trên chính nhân vật, không cần biết tên NPC hay gửi cả database. Nếu quest hiện hoàn thành, mọi điều kiện chung đạt mà NPC vẫn chặn, cần đối chiếu danh sách nghề NPC và phản hồi lựa chọn lớp cụ thể; không tự mở toàn bộ nghề hoặc bỏ điều kiện native.
 
 Kiểm thử mới được lưu trong build/java/SubclassFlowSmoke.java, ShotFlowSmoke.java và tích hợp tools/smoke_update.py. Native smoke nạp menu Việt hóa từ payload và bật vi; test QuestState phải startQuest trước khi kiểm tra DB reload.
+
+## Kết quả ứng viên
+
+Local ZIP SHA256 `00c172f2b49e13d9631d025af062b123965649223497acab702efedf6be05cd9`, 14.553.614 byte. Full compile, XML/HTML, brain API/model giả, installer nâng cấp/lặp/rollback,8 ca cmd.exe, PowerShell5.1 và native8 báo cáo đều qua. Native gồm loot23,buff9,Saga31/527,shot15/150,Subclass8,ma trận62 lớp,2 luồng NPC/packet,DB reload/hướng dẫn8 mục và50 lượt cast thật.
+
+[PR nháp20](https://github.com/ronvotri/l2-tgds/pull/20), source `2842a8219be97e00a0d2b030baccb774cfd2d90b`; [Actions build13](https://github.com/ronvotri/l2-tgds/actions/runs/47394725408) build/test thành công, publish skipped đúng chủ đích. Không khẳng định SHA artifact Cloud đã được đối chiếu; checksum trên là ZIP cục bộ đã kiểm thử.
+
+Ứng viên tích lũy nằm tại `E:\L2-Phat-Hanh\Thu-nghiem-1.0.9-Subclass-Shot`. Đã backup/cài đúng một file PlayerGuide trên main và demo, đồng bộ nguồn tách và active hashes; không dừng dịch vụ hoặc chạm save. Cần lưu/tắt rồi mở lại server để nạp script mới. Backup main `E:\L2\backup\diagnostics-preview-20261205-011342`; demo có thư mục backup cùng tên dưới Du-lieu. Public build12 và releases/latest.json giữ nguyên. Chỉ coi lỗi core riêng của người báo được giải quyết sau khi bảng trạng thái/nhân vật thực tế chỉ ra nguyên nhân và xác nhận lại.
