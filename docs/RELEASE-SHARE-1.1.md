@@ -4,6 +4,8 @@
 
 Gộp v0.5.14/v0.5.15 trên bản full1.0. Chỉ cần một patch mới nhất. Giữ save, AI gemma3:12b, thiết lập riêng, GM và buff120 phút.
 
+[Log đầy đủ về tính năng và sửa lỗi](../releases/LOG-1.1.txt), gồm chế tạo nguyên liệu/shots theo số lượng, shop chế tạo, đời sống bot, rate boss/spoil, dữ liệu thế giới và các sửa riêng của bản Việt hóa. Log ngắn dưới đây chỉ tóm tắt các lỗi chính.
+
 - Sửa tạo bot gửi nguyên `$cls`, chọn nghề bằng ID server và tách điều khiển trong form.
 - Sửa404 khi file hàng đợi bot chưa tồn tại; giữ xác thực và chống ghi đè revision.
 - Bot được tuyển trong party online chờ hồi sinh, không tự rời vì chết quá60 giây. Giữ hồi sinh và rời nhóm khi owner/party không còn hợp lệ.

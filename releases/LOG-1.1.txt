@@ -1,0 +1,53 @@
+🎮 L2 VIỆT HÓA 1.1 — GỘP LIVING WORLDS v0.5.14 VÀ v0.5.15
+
+CHẾ TẠO VÀ GIAO DỊCH VỚI BOT
+• Có thể đặt bot thợ chế tạo nguyên liệu, Soulshot, Spiritshot và tên, ngoài trang bị như trước.
+• Đặt số lượng qua tab Craft hoặc nhắn riêng, ví dụ: craft 50 Steel. Bot làm tròn theo số lượt chế tạo, tối đa 100 lượt cho mỗi đơn và tính giá cả đơn.
+• Nhắn open shop để thợ đến thành gần bạn và mở shop chế tạo bằng các công thức nó biết trong 30 phút; close shop để đóng sớm.
+• Yêu cầu mở shop được lưu qua lần khởi động lại server.
+
+BOT VÀ ĐỜI SỐNG TRONG THẾ GIỚI
+• Khi AI không bật hoặc không có câu trả lời, Phantom, buddy, friend và Living bot có thể trả lời từ danh sách câu dự phòng.
+• Bản Việt hóa dịch 35 luật trả lời dự phòng và thêm 10 mẫu nhận diện tiếng Việt. Có thể chỉnh game/data/FakePlayerChatData.xml rồi dùng //reload fakeplayerchat để nạp lại.
+• Bot đang làm quest chuyển nghề giữ vị trí tại khu vực nhiệm vụ khi đội tập hợp, tránh chạy qua lại giữa thành và bãi quest.
+• Living bot bớt dành dụm cho trang bị quá xa khả năng: thêm GradeSaveHours, mặc định 6 giờ, để cân nhắc mua món tốt nhất có thể chi trả.
+• Bot không còn mất EXP trong các trận đánh thử nội bộ mà server dùng để đánh giá sức mạnh.
+• Thêm thiết lập riêng cho thương nhân Ancient Adena ở Giran. Cấu hình Town crowd/Trade chat đang dùng được giữ lại khi nâng cấp.
+
+TỈ LỆ EXP, SPOIL VÀ VẬT PHẨM
+• Thêm mức EXP/SP riêng cho raid boss và grand boss, tránh một boss cho quá nhiều cấp khi rate chung cao. Giá trị -1 dùng rate thông thường.
+• Thêm tùy chọn tính số lượng Spoil theo từng vật phẩm.
+• Recipe rơi/thu hoạch từng bản khi bật Amount for stacks only, thay vì bị nhân như vật phẩm xếp chồng.
+• Sửa giá các bộ trang sức C–S trên Community Board theo tổng giá từng món.
+
+BẢN ĐỒ, QUÁI VÀ NPC
+• Theo bản gốc, sửa khoảng 1.700 vị trí quái bị chìm dưới đất hoặc lơ lửng, gồm Mithril Mines, Forest of the Dead và nhiều khu vực khác; điểm săn của bot được điều chỉnh theo.
+• Sửa vị trí để tiếp cận Mennon và bốn lính Border Outpost.
+• Sửa dịch chuyển Ancient Battleground của quản gia thành Oren gây rơi xuống dưới đất.
+• Sửa một số liên kết NPC, gồm các trang hội thoại/bypass đã được đối chiếu lại với bản Việt hóa.
+
+SỬA RIÊNG TRONG BẢN VIỆT HÓA 1.1
+• Sửa tạo bot tùy chỉnh báo Unknown class $cls: chọn nghề bằng ID được server kiểm tra.
+• Sửa bố cục biểu mẫu tạo bot; tách các ô giới tính, mặt và tóc để dễ thao tác.
+• Sửa lỗi 404 khi lưu bot vì file hàng đợi chưa được tạo; vẫn giữ kiểm tra quyền và chống ghi đè cấu hình.
+• Bot được tuyển vào nhóm không tự rời sau một phút nằm chết khi chủ nhóm còn online và vẫn cùng đội. Bot tiếp tục chờ hồi sinh; không tự cấp HP hay hồi sinh miễn phí.
+• Bổ sung hướng dẫn tạo bot, xin PT và hồi sinh. Living bot vẫn cần đồng ý trước khi nhận lời mời, cùng các điều kiện cấp độ/đội/quan hệ của bản gốc.
+• Gộp các menu chẩn đoán Subclass, Saga/Iron 7333 và Auto SS/BSS đã chuẩn bị sau 1.0.9.
+
+DÀNH CHO NGƯỜI LÀM MODULE
+• Module có thể thay thế/ẩn trang Community Board gốc và đặt trang chủ riêng.
+• Module có thể đọc số Adena từng bot đóng góp cho bang.
+
+PHẦN CỦA BẢN GỐC CHƯA ĐƯA VÀO GÓI INTERLUDE NÀY
+• Launcher .exe mới và cơ chế tự cập nhật riêng của LivingWorldLauncher chưa thay launcher Việt hóa đang chia sẻ.
+• Client Classic có nhiều nâng cấp: macro/icon, pet/servitor, thuyền, hiệu ứng buff/cooldown, siege/spectate, enchant skill, manor, bộ đếm Adena, cửa sổ tiện ích, dữ liệu vật phẩm/kỹ năng/NPC và dấu quest. Đây là phần client Classic riêng, không coi là tính năng đã có trong client Interlude của gói 1.1.
+• Bốn chỉnh tọa độ raid boss trong database cũ chưa được tự chạy. Patch không reset bảng raid hoặc thời gian hồi sinh để áp các chỉnh sửa này.
+
+LƯU Ý VÀ CÁCH CẬP NHẬT
+• Báo cáo bless chỉ kích hoạt lần đầu và Subclass làm xong quest vẫn không đổi: chưa tái hiện được đúng ca của người báo, nên chưa xác nhận đã sửa.
+• Không khẳng định đã giải quyết toàn bộ chất lượng trò chuyện AI hoặc hiện tượng buff cấp 1 trên client của người báo.
+• Giữ save, tài khoản, bot, AI gemma3:12b, cấu hình riêng, quyền GM và buff mặc định 120 phút.
+• Chỉ cần full 1.0 + một patch 1.1, không phải cài lần lượt các patch cũ.
+• Build/QA Windows và server với database riêng đã qua; chưa chơi thử toàn bộ nội dung trên client thật.
+
+Tải: https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.1-build-15
