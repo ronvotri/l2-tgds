@@ -1,5 +1,15 @@
 # AGENTS.md — Instructions for Codex / assistants
 
+## Luật bắt buộc về log phát hành — yêu cầu chủ dự án 06/12/2026
+
+- Log phải rõ ràng, đủ nội dung người chơi cần biết; không chỉ liệt kê vài lỗi vừa sửa rồi bỏ qua các tính năng của bản gốc đã gộp.
+- Trước khi viết, đối chiếu changelog của tất cả phiên bản upstream nằm trong gói. Nêu đúng phiên bản gốc và nhóm các thay đổi đáng kể theo chức năng: bot/AI, chế tạo/giao dịch, chiến đấu/vật phẩm, thế giới/NPC, giao diện/cấu hình và các mục liên quan khác.
+- Chỉ đưa vào log những tính năng đã tích hợp và những sửa lỗi đã thực hiện trong gói phát hành; phân biệt tính năng từ bản gốc với sửa riêng của bản Việt hóa khi cần. Không suy ra một lỗi đã hết chỉ vì build hoặc kiểm tra tự động qua.
+- Mỗi mục giải thích cụ thể người chơi được thêm gì hoặc hành vi nào thay đổi. Với tính năng cần thao tác, thêm lệnh, ví dụ hoặc vị trí thiết lập phù hợp; tránh ghi chung chung như “nhiều cải tiến”, “sửa nhiều lỗi”.
+- Theo yêu cầu chủ dự án, log cho người chơi không cần phần “chưa đưa vào” hoặc danh sách “lỗi chưa xác nhận”. Các tình trạng đó được theo dõi trong tài liệu QA/handoff kỹ thuật, không bắt buộc chèn vào log phát hành.
+- Có thể viết bản thông báo Discord ngắn, nhưng phải có log đầy đủ đi kèm; bản ngắn không thay thế log đầy đủ. Dùng [log 1.1](releases/LOG-1.1.txt) làm ví dụ về mức độ chi tiết của các tính năng, không sao chép các mục ngoài phạm vi log mà chủ dự án đã bỏ yêu cầu.
+- Giữ nội dung tính năng/sửa lỗi nhất quán giữa ghi chú GitHub Release, tài liệu phát hành và tệp LOG giao cho người chơi. Sửa câu chữ của log không phải lý do để đổi số bản hoặc dựng lại ZIP đã phát hành.
+
 ## 1.1 / v0.5.15 — 06/12/2026
 
 [Patch tích lũy](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.1-build-15) · [Chi tiết và giới hạn](docs/RELEASE-SHARE-1.1.md). Windows Actions build15/run47595882439 đã build/publish thành công từ `7395a43ffdcbbf9a137a3e64e0d53c2613b4d551`; asset GitHub khớp ZIP local qua digest/size, không tải lại ZIP. 387 payload, SHA256 `39b8e39815b3ebe204035316e8a0ce62543f12187811c5ad7c12510783a5d32f`. Sửa custom bot `$cls`, bố cục form, bridge404 missing queue, giữ bot chết trong party online chờ hồi sinh; Việt hóa fallback. Native93 thiết kế/4 bộ học buff, party death5, Saga31/527, shot150 +50 cast, Subclass8 +62 lớp/2 HTML packet flows đều qua. Gemma3:12b thật trả PARTY/ASSIST tags trong bộ nhớ tạm; chưa kiểm tra client thật. Main601 protected hashes và441 tệp save giữ nguyên; demo437 tệp save giữ nguyên, đã sao lưu và cài1.1, cả hai vẫn đóng như trước lượt cài. Separate source v0.5.15-vi. Một full1.0 + một patch1.1; giữ AI/config/GM/buff120. Không khẳng định đã sửa báo cáo bless/Subclass, không reset world/quest hoặc tự chạy raid SQL. Classic client và launcher riêng chưa tích hợp.
