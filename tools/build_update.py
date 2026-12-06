@@ -86,7 +86,7 @@ def constants(b):
 def core(runtime,work,home,reference=True):
  runtime=Path(runtime);work=Path(work);classes=work/'classes';classes.mkdir(parents=True,exist_ok=True)
  cp=os.pathsep.join([str(runtime/'libs/GameServer.jar'),str(runtime/'libs/*')])
- source_names=['PatchActions','VietnameseActions','PatchBotChat','BotChatVietnamese','PatchChatMode','PatchNullLocale','PatchLoot','LootToPlayers','PatchHtml','HtmlLanguageFallback']
+ source_names=['PatchActions','VietnameseActions','PatchBotChat','BotChatVietnamese','PatchChatMode','PatchNullLocale','PatchLoot','LootToPlayers','PatchHtml','HtmlLanguageFallback','PatchPartyDeath']
  java('javac',home,'-encoding','UTF-8','-cp',cp,'-d',classes,*[DATA/'java'/(n+'.java') for n in source_names])
  spec=importlib.util.spec_from_file_location('strings',DATA/'constant_strings.py');mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
  mod.MAP=load(DATA/'core-strings.json');mod.found=set()
@@ -96,7 +96,8 @@ def core(runtime,work,home,reference=True):
   'org/l2jmobius/gameserver/data/xml/NpcNameLocalisationData.class':[('PatchNullLocale',[])],
   'org/l2jmobius/gameserver/model/groups/Party.class':[('PatchLoot',['party'])],
   'org/l2jmobius/gameserver/config/custom/FakePlayersConfig.class':[('PatchLoot',['config'])],
-  'org/l2jmobius/gameserver/cache/HtmCache.class':[('PatchHtml',[])]}
+  'org/l2jmobius/gameserver/cache/HtmCache.class':[('PatchHtml',[])],
+  'org/l2jmobius/gameserver/managers/PhantomPartyManager.class':[('PatchPartyDeath',[])]}
  entries={};info={}
  with zipfile.ZipFile(runtime/'libs/GameServer.jar') as z:
   for entry in z.infolist():

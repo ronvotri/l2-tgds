@@ -57,7 +57,7 @@
   "Du-lieu/launcher/config_bridge.js": {
     "kind": "text",
     "asset": "overlays/Du-lieu/launcher/config_bridge.js",
-    "sha256": "36656cca474b8dd6c060411a0fe8b251a3b6f48d9ce9c6a855711f19e4db6d7b"
+    "sha256": "6343e49969c65068d9cf80a10b549a51183bbd6b503eba3529c2c32e52667265"
   },
   "Du-lieu/launcher/config_server.py": {
     "kind": "text",
@@ -99,17 +99,17 @@
     "kind": "native",
     "source": "patch",
     "entry": "launcher/version.txt",
-    "sha256": "46e472454a93473d31760ff74d5fe5b8764947790337210740d522bbe8bf50bc"
+    "sha256": "55af481028af2a8f8aa82b8b802a5871cc26c237b897703d33dcab473ba1a576"
   },
   "Du-lieu/libs/GameServer.jar": {
     "kind": "core",
-    "sha256": "22c240eea6df2a5bd2081a8d711f0962420636777b3073669c542001cfd7a292"
+    "sha256": "d6270a2bb93b856d0a1f0a5f1a912a4bebe0272a8aa3c192e2f9557f3ac726a5"
   },
   "Du-lieu/libs/LoginServer.jar": {
     "kind": "native",
     "source": "patch",
     "entry": "libs/LoginServer.jar",
-    "sha256": "24b22358bdc9e293c28964eab92b8e95f43d0cccc1c35264345d1be421e5f7fd"
+    "sha256": "8e22b25d130b2345f7adee43bb32f93a9da4f7f229b49ea6127eed236188375b"
   },
   "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": {
     "kind": "text",
@@ -183,7 +183,7 @@
   },
   "Du-lieu/game/config/NPC.ini": {
     "kind": "native",
-    "source": "patch",
+    "source": "previous",
     "entry": "config-updates/game/config/NPC.ini",
     "sha256": "9e8199a40c646332a38327413c950d2327efcda9ef40bc503da965fcef193181"
   },
@@ -191,16 +191,19 @@
     "kind": "patch",
     "source": "patch",
     "entry": "config-updates/game/config/Player.ini",
-    "base_sha256": "540df9cb94217f0933e0cca908d2bfc800d78d4c7151ebe53806f8d29ae9d735",
+    "base_sha256": "9ca4b8c615b5b1ccc167cab290c3e5121a5a930c7bca413dfab7bf6d1312812e",
     "edits": "overlays/Du-lieu/game/config/Player.ini.edits.json",
-    "newline": "lf",
-    "sha256": "66d254bab1e64ce4bc8b5d418340e6d8acaa47664b9addd470c40d8e9bcd4159"
+    "newline": "crlf",
+    "sha256": "b0090dd4b0bc7f076aab8039076e1f0214dfcf866b36f4a1391448382d48e8ea"
   },
   "Du-lieu/game/config/Rates.ini": {
-    "kind": "native",
+    "kind": "patch",
     "source": "patch",
     "entry": "config-updates/game/config/Rates.ini",
-    "sha256": "046102fe5b14ee2d3c3d456d6ef06784f6e9c60b108d93900ef496b21c0c17ac"
+    "base_sha256": "789f0339e47aee2aa20e71314ae12c799c9965b6098daddd5a5cc97b815414e7",
+    "edits": "overlays/Du-lieu/game/config/Rates.ini.edits.json",
+    "newline": "crlf",
+    "sha256": "fc2c431f7e52dfdbb64872b711b545c18755504ad6409700a553f2c7a4ec5a0b"
   },
   "Du-lieu/game/data/EnchantSkillTreeData.xml": {
     "kind": "native",
@@ -209,9 +212,13 @@
     "sha256": "65a8fef4153b7d62782279a1d1dc884d68a74e076af705e69eb7323bab423734"
   },
   "Du-lieu/game/config/Custom/FakePlayers.ini": {
-    "kind": "text",
-    "asset": "overlays/Du-lieu/game/config/Custom/FakePlayers.ini",
-    "sha256": "4ca6a46553357e780adfe3d9939cf9bc588b9d9aa9b62bbc121560e66a96359f"
+    "kind": "patch",
+    "source": "patch",
+    "entry": "config-updates/game/config/Custom/FakePlayers.ini",
+    "base_sha256": "ff241b0a2e0be94ac2262e5e2304f5807e6e03d7c810510fc27c839f4db45d7e",
+    "edits": "overlays/Du-lieu/game/config/Custom/FakePlayers.ini.edits.json",
+    "newline": "crlf",
+    "sha256": "3033bfba31ad308c6a399ce9dacea200ba1de918e916b735390a78bed1b9bf57"
   },
   "Du-lieu/game/data/buylists/3008200.xml": {
     "kind": "native",
@@ -931,21 +938,24 @@
   },
   "Du-lieu/game/modules/living-population/config/clans.ini": {
     "kind": "native",
-    "source": "patch",
+    "source": "previous",
     "entry": "config-updates/game/modules/living-population/config/clans.ini",
     "sha256": "9e6da6ee4adc2ba187a3fad072dd23b4ec65bf91f1cbd5e017884d5b39a2d316"
   },
   "Du-lieu/game/modules/living-population/config/module.ini": {
-    "kind": "native",
+    "kind": "patch",
     "source": "patch",
     "entry": "config-updates/game/modules/living-population/config/module.ini",
-    "sha256": "e1f65ba768dcc18b102ff35d561a5161edbdf47ada011ada7676f9a9bd2c6095"
+    "base_sha256": "4f39865d43666016005256decc2138bf1e12edab9508dc4144b2891d5094074f",
+    "edits": "overlays/Du-lieu/game/modules/living-population/config/module.ini.edits.json",
+    "newline": "crlf",
+    "sha256": "7010295c02b163462aa98b25336e7d22a00d16ebd2d821b536380c7f6b5524df"
   },
   "Du-lieu/game/modules/living-population/data/zones.xml": {
     "kind": "native",
     "source": "patch",
     "entry": "game/modules/living-population/data/zones.xml",
-    "sha256": "23167eeb49477dfdbaa2500343fbd713f456b402816909436a9f246e8f921f4e"
+    "sha256": "fc480c8f3605fe348224e0d0df0510b92748562458d09139b69457d3f4a8b791"
   },
   "Du-lieu/game/modules/living-population/data/zone_combat.tsv": {
     "kind": "native",
@@ -960,10 +970,9 @@
     "sha256": "5fd236b97e42db1fd33510374e988c3580e170b2dcf248faa2423d73eccaa2d1"
   },
   "Du-lieu/game/modules/living-population/scripts/LivingPopulationModule.java": {
-    "kind": "native",
-    "source": "patch",
-    "entry": "game/modules/living-population/scripts/LivingPopulationModule.java",
-    "sha256": "3e5c13abf06e8ef7eef5acd74966ebc57a96c374bbb43620c949028de6ec440d"
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/modules/living-population/scripts/LivingPopulationModule.java",
+    "sha256": "e8c8e038832316c32c4d771578d27844ffbacc3e8266785346a6feff31a1d5eb"
   },
   "Du-lieu/game/modules/living-population/data/fight/side_quests.tsv": {
     "kind": "native",
@@ -975,10 +984,10 @@
     "kind": "patch",
     "source": "patch",
     "entry": "tools/l2admin/index.html",
-    "base_sha256": "e15c240965861189d1b9fb8aa559b247f4c80e7679a239a268ec50faf4262dfd",
+    "base_sha256": "bcda477164e1f71ba278da89dce1bff8243e8dd2a0dd159e00c9d960b4c503db",
     "edits": "overlays/Du-lieu/tools/l2admin/index.html.edits.json",
-    "newline": "lf",
-    "sha256": "5deb90cf18d46832914f455c5ee2d32058f37b49cd0452c0cf533deddbcfdb29"
+    "newline": "crlf",
+    "sha256": "a0d58ba2e32fc12bbbb26bbc7a286fc49e9c6d0fe24905cfa0176a463839fa42"
   },
   "Du-lieu/tools/l2admin/item-icons.js": {
     "kind": "native",
@@ -1004,26 +1013,26 @@
   },
   "Du-lieu/game/config/Custom/CommunityBoard.ini": {
     "kind": "native",
-    "source": "patch",
+    "source": "previous",
     "entry": "config-updates/game/config/Custom/CommunityBoard.ini",
     "sha256": "b0b05e2bda74ac31312c3c2c2f1d45cb63e88dab3f21e4ca7612308601df5c6d"
   },
   "Du-lieu/game/config/Custom/PhantomOlympiad.ini": {
     "kind": "native",
-    "source": "patch",
+    "source": "previous",
     "entry": "config-updates/game/config/Custom/PhantomOlympiad.ini",
     "sha256": "c1af6d49af70dcc0e32034ae6012d7d50f36c6c371900786ea1a9a4943fbba22"
   },
   "Du-lieu/game/modules/core-modules.txt": {
     "kind": "native",
-    "source": "patch",
+    "source": "previous",
     "entry": "game/modules/core-modules.txt",
     "sha256": "072dd5654504488592695393bb5a03db33d1d6394c69c7a180932c6ce24003f8"
   },
   "Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java": {
     "kind": "text",
     "asset": "overlays/Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java",
-    "sha256": "339497aafd4e07523e33223f89fa3885628197da0c432c891359aa4f62831cf0"
+    "sha256": "98128f2ae5369537fb0baaef4e615007eecc28adbcc840f05c928d9cc812bf0e"
   },
   "Du-lieu/brain/guide_support.py": {
     "kind": "text",
@@ -1037,7 +1046,7 @@
   },
   "Du-lieu/brain/setup_brain.bat": {
     "kind": "patch",
-    "source": "patch",
+    "source": "previous",
     "entry": "brain/setup_brain.bat",
     "base_sha256": "6e3be9531cef83ddb06f368098a15d9881cf795bc889d3bdbf3d414fdcaccc18",
     "edits": "overlays/Du-lieu/brain/setup_brain.bat.edits.json",
@@ -1046,19 +1055,19 @@
   },
   "Du-lieu/game/config/Custom/NpcStatMultipliers.ini": {
     "kind": "native",
-    "source": "patch",
+    "source": "previous",
     "entry": "config-updates/game/config/Custom/NpcStatMultipliers.ini",
     "sha256": "089714bc21c728f349b636ed1abc35b4169a093a8b843970ea211fa0654b5519"
   },
   "Du-lieu/login/config/Server.ini": {
     "kind": "native",
-    "source": "patch",
+    "source": "previous",
     "entry": "config-updates/login/config/Server.ini",
     "sha256": "aa5395472115a5fc626d6addd2e4ad66c6c74585456ab49f387127647617c640"
   },
   "Du-lieu/game/data/scripts/ai/areas/PlainsOfDion/PlainsOfDion.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "previous",
     "entry": "game/data/scripts/ai/areas/PlainsOfDion/PlainsOfDion.java",
     "sha256": "1e72ccb46e2aa7d3aa7c2256372265298ceb10ecca38f8f6efcd0859d307bf2b"
   },
@@ -1404,7 +1413,7 @@
     "kind": "native",
     "source": "patch",
     "entry": "game/modules/living-population/MODULE.md",
-    "sha256": "cf9ed20f679938b6647b20f4cc56da52e57cdd22d7a905b6717bc6fcc867b9d0"
+    "sha256": "8d5057e5d7cd6f0a41c7eb1769584312076e5601009bac4dea3300ccc1701616"
   },
   "Du-lieu/game/data/lang/vi/data/html/mods/SchemeBuffer/50008.htm": {
     "kind": "text",
@@ -1983,5 +1992,288 @@
     "kind": "text",
     "asset": "overlays/Du-lieu/brain/ollama_endpoint.py",
     "sha256": "e428c1c5664b18fab9e8e307562643458ef5cd59ed5469ba6bcb7cfd6bbaab88"
+  },
+  "Du-lieu/game/data/FakePlayerChatData.xml": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/FakePlayerChatData.xml",
+    "sha256": "142c6be8e13825b4840e86d49c7891460a968e0f71f23c0195a441857ae8aa7b"
+  },
+  "Du-lieu/game/data/Seeds.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/Seeds.xml",
+    "sha256": "649e4595273453c852ef950c9e5131fc61159b16c1dceb10b4071f5541dd791e"
+  },
+  "Du-lieu/game/data/SellBuffData.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/SellBuffData.xml",
+    "sha256": "37ab7381aa91ae43e20e8e3b8f1a839274595bef3c888a943d74201ee742e135"
+  },
+  "Du-lieu/game/data/html/default/30949.htm": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/html/default/30949.htm",
+    "sha256": "13342c666418fc0454c15280a89e83e1ccae500d611a63021cc106de6cce0651"
+  },
+  "Du-lieu/game/data/multisell/697.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/multisell/697.xml",
+    "sha256": "14885b68fe8e766a4ff5e9ab33260f155fe2d85ee7094e2bbf90547302029459"
+  },
+  "Du-lieu/game/data/multisell/custom/600010.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/multisell/custom/600010.xml",
+    "sha256": "2dfcdd77f061d87bf8dc7b0a9a31ce635ba3abd09af3839332609cc8a5cbb8a3"
+  },
+  "Du-lieu/game/data/multisell/custom/600016.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/multisell/custom/600016.xml",
+    "sha256": "fbcf3a6c476838ca8f4702982ea29420dc90676e4784b925527c623985f2cfc6"
+  },
+  "Du-lieu/game/data/scripts/ai/bosses/Core/899099.html": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/ai/bosses/Core/899099.html",
+    "sha256": "5c8f1467834bc7ff5d57d16514a17ca03a4e9f9b455597ee32a45cd16707a425"
+  },
+  "Du-lieu/game/data/scripts/ai/others/CastleChamberlain/35555-du.html": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/ai/others/CastleChamberlain/35555-du.html",
+    "sha256": "4969e754142e69c5fcba9e4ddbfa89cb680aca0b1650e820702bdf1e283c30ed"
+  },
+  "Du-lieu/game/data/scripts/ai/others/CastleChamberlain/chamberlain-23.html": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/ai/others/CastleChamberlain/chamberlain-23.html",
+    "sha256": "2c800fee8c8d25476ee75e2a4153221bb2e73d237d4d5947deccabce921067e2"
+  },
+  "Du-lieu/game/data/scripts/ai/others/ValakasTeleporters/ValakasTeleporters.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/ai/others/ValakasTeleporters/ValakasTeleporters.java",
+    "sha256": "8054caed16eedb3969648aa5b50f72d83de80ad37d428c3fd70d37e2a81df56f"
+  },
+  "Du-lieu/game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java": {
+    "kind": "patch",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java",
+    "base_sha256": "4fbb79b3b0807fc07960b449f36c3f64c1a3846da07b982dc19dc1c13268d86e",
+    "edits": "overlays/Du-lieu/game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java.edits.json",
+    "newline": "crlf",
+    "sha256": "48680b8d6cb9ea373f31d650e9f5c4bd0e56130f7dc6de6330e7f24d8ed48e2f"
+  },
+  "Du-lieu/game/data/scripts/handlers/bypass/npc/NpcViewMod.java": {
+    "kind": "patch",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/bypass/npc/NpcViewMod.java",
+    "base_sha256": "6a05ece0a8a11c519b5e089d3b99d1608375262caaf810db1e08699b52f37a61",
+    "edits": "overlays/Du-lieu/game/data/scripts/handlers/bypass/npc/NpcViewMod.java.edits.json",
+    "newline": "crlf",
+    "sha256": "e2f89a06c1ee9f4f9230477867af9beda8d92e7d68d151b77a94943fa1a25025"
+  },
+  "Du-lieu/game/data/spawns/DwarvenTerritory/MithrilMines.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/DwarvenTerritory/MithrilMines.xml",
+    "sha256": "699c3c9a92051e120f16a8b64cc3fc49d174f5d3a258b0a514fbe49c496835fd"
+  },
+  "Du-lieu/game/data/spawns/Others/17_20.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/17_20.xml",
+    "sha256": "d832020f29609f58cc664ef118fc60a93dc0491b822906503fdd79e1bd60d845"
+  },
+  "Du-lieu/game/data/spawns/Others/17_21.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/17_21.xml",
+    "sha256": "a59ed1ad89c9d089868ea31a658a7013b8dadaa368ab8e533538699d173b02d8"
+  },
+  "Du-lieu/game/data/spawns/Others/17_22.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/17_22.xml",
+    "sha256": "ae1c5604f24c64f20f563f50a346fd372d8136cedd1b8818c8b907d0c2a3dd48"
+  },
+  "Du-lieu/game/data/spawns/Others/17_23.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/17_23.xml",
+    "sha256": "15cb733f224b82dabe764e9974e021a6a21d683a0b3bd17d8d8167374a4e40d4"
+  },
+  "Du-lieu/game/data/spawns/Others/18_21.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/18_21.xml",
+    "sha256": "637f095a24f2b3a7417a089b34f3c2085dc9f70cea464d7395947f7c2c32dcde"
+  },
+  "Du-lieu/game/data/spawns/Others/18_22.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/18_22.xml",
+    "sha256": "148e63e37126d6979144abbc5d44d213aa20c394fcd260590a9a5452a05a2cd5"
+  },
+  "Du-lieu/game/data/spawns/Others/18_23.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/18_23.xml",
+    "sha256": "60707faea19db80088df713249bd8960fca83e1e98b437926387e5b63813581a"
+  },
+  "Du-lieu/game/data/spawns/Others/18_24.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/18_24.xml",
+    "sha256": "ed4b40d5efeb4946369e0ba1fe1a0500d244f274bf2520d19439e798eff1514d"
+  },
+  "Du-lieu/game/data/spawns/Others/19_21.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/19_21.xml",
+    "sha256": "cce9883a8e7af45f0aa1e14361ae270c0df051b9b67294ad7e386c942ded328c"
+  },
+  "Du-lieu/game/data/spawns/Others/19_22.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/19_22.xml",
+    "sha256": "8fcb064aa889e39a52cf9cae471a779dba0cecfe85b3322c698affc2bdae2063"
+  },
+  "Du-lieu/game/data/spawns/Others/19_23.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/19_23.xml",
+    "sha256": "0db9ea50f3ae5d67446c06355ad254f0cd7e1355adbc83328a2e0654280b47f9"
+  },
+  "Du-lieu/game/data/spawns/Others/19_24.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/19_24.xml",
+    "sha256": "4490cdddd678df0fa47a47389d5f7120c0723253c5f44ad7efd53d84e9b214c2"
+  },
+  "Du-lieu/game/data/spawns/Others/20_22.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/20_22.xml",
+    "sha256": "1d13a92b4f07367cf1fc0cba1f1e4ee6dc861a234bd2cb5de52771fff66f90cb"
+  },
+  "Du-lieu/game/data/spawns/Others/21_16.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/21_16.xml",
+    "sha256": "2e17535a695c83c0a36a46e39e12f8c31c9e01d70af47b549df3f449b629fdd5"
+  },
+  "Du-lieu/game/data/spawns/Others/23_15.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/23_15.xml",
+    "sha256": "8f26bcbf9c924d2a2ebbbf41f1640b2fedc844c758fc17ac33c69c5d49d45367"
+  },
+  "Du-lieu/game/data/spawns/Others/23_17.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/23_17.xml",
+    "sha256": "814a01ea45ecd18c2013f2a11988dad4eb0a31d43e4afb8fa68a6695e89db08f"
+  },
+  "Du-lieu/game/data/spawns/Others/23_18.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/23_18.xml",
+    "sha256": "be8bcd805a3221a9d7fed544fd44191ddbc9ee92047488fe2cd35f1078aba4ae"
+  },
+  "Du-lieu/game/data/spawns/Others/23_20.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/23_20.xml",
+    "sha256": "9858854e5ce9a35eafad22737c2cc5a38f3413ccb551a613f77c2ea882cec7ba"
+  },
+  "Du-lieu/game/data/spawns/Others/24_20.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/24_20.xml",
+    "sha256": "066a52bab8ca118f5568fe0a0bdf0551c095a49e09aedf41e50c65aeef6092e8"
+  },
+  "Du-lieu/game/data/spawns/Others/25_16.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/25_16.xml",
+    "sha256": "74c31240913baf5966fa4ae9d2e203089154ba3d6880fcee019cc95c189ce285"
+  },
+  "Du-lieu/game/data/spawns/Others/25_19.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/25_19.xml",
+    "sha256": "08e9429ca75956e2c5e28c8dacafc271cf6ca2fb8f86063fb3137fecd6735759"
+  },
+  "Du-lieu/game/data/spawns/Others/BorderOutpostNPCs.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/BorderOutpostNPCs.xml",
+    "sha256": "83a6e0dd72231bb318f71e71f661d23617892b39e5fd30985a83235ba5d9bf3b"
+  },
+  "Du-lieu/game/data/spawns/Others/FakePlayers.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Others/FakePlayers.xml",
+    "sha256": "1515b318275671dec09187b36f109f20fdad02bb325bea293633c20476a04ee7"
+  },
+  "Du-lieu/game/data/spawns/Rune/StakatoNest.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/spawns/Rune/StakatoNest.xml",
+    "sha256": "a13df3e1add6872ea8e981c8da79be48e9ab1603ec8b4ae7ad905d01259cc755"
+  },
+  "Du-lieu/game/data/stats/items/04600-04699.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/items/04600-04699.xml",
+    "sha256": "679bfac475d6f30b59600a38f99603f7fe795d6d6955d44273acce421a659141"
+  },
+  "Du-lieu/game/data/stats/items/04700-04799.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/items/04700-04799.xml",
+    "sha256": "b5b47ead887f17da20581d047d21d3b05eb6b11087da10ceeb7ea8e0ce9cc475"
+  },
+  "Du-lieu/game/data/stats/items/04800-04899.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/items/04800-04899.xml",
+    "sha256": "095bc9399df4a33667ac58eb4d6fff0b2c42502a6b4093a54e5e0fd568d86b1f"
+  },
+  "Du-lieu/game/data/stats/items/05600-05699.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/items/05600-05699.xml",
+    "sha256": "9b715d7e893a60b6d225fa86ae953f6eb62cd5433177c3744e28d585d33ffd62"
+  },
+  "Du-lieu/game/data/teleporters/chamberlain/35226.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/teleporters/chamberlain/35226.xml",
+    "sha256": "4a2cd2bdf12ce7761d121f2ad750435961d396342b718e0dfaae66701d402afe"
+  },
+  "Du-lieu/game/data/lang/vi/data/html/default/30949.htm": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/html/default/30949.htm",
+    "sha256": "e9290240766ef391c31dae97234f18568c6c82ac4c6ec184cf59caefe1df3765"
+  },
+  "Du-lieu/game/data/lang/vi/data/scripts/ai/bosses/Core/899099.html": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/scripts/ai/bosses/Core/899099.html",
+    "sha256": "6522d30c66800f3b2735ee15824f6b143526bae7f5b27077b1f643027f90c0ae"
+  },
+  "Du-lieu/game/data/lang/vi/data/scripts/ai/others/CastleChamberlain/35555-du.html": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/scripts/ai/others/CastleChamberlain/35555-du.html",
+    "sha256": "fc3e24f885423bd1a02a187d452aa543324cb50944af49729297a4618a88c9e3"
+  },
+  "Du-lieu/game/data/lang/vi/data/scripts/ai/others/CastleChamberlain/chamberlain-23.html": {
+    "kind": "text",
+    "asset": "overlays/Du-lieu/game/data/lang/vi/data/scripts/ai/others/CastleChamberlain/chamberlain-23.html",
+    "sha256": "d00eb844276a2a41b63d097b4d8365196704e9c2c65ab5faed6f2879f067c166"
   }
 }
