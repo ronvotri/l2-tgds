@@ -301,12 +301,12 @@
   },
   "game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java": {
     "kind": "patch",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java",
-    "base_sha256": "789afd578e24274d417859cb125d4b4fac6d866ad58ebc30f7fa61cc3e539b9e",
-    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java.edits.json",
+    "base_sha256": "4fbb79b3b0807fc07960b449f36c3f64c1a3846da07b982dc19dc1c13268d86e",
+    "edits": "overlays/Du-lieu/game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java.edits.json",
     "newline": "crlf",
-    "sha256": "ca6c2c42f5caa014db25e8a097e86ec5df14a8f5feb07f62c49afa9692a7e6d8"
+    "sha256": "48680b8d6cb9ea373f31d650e9f5c4bd0e56130f7dc6de6330e7f24d8ed48e2f"
   },
   "game/data/scripts/handlers/bypass/communityboard/FriendsBoard.java": {
     "kind": "patch",
@@ -337,12 +337,12 @@
   },
   "game/data/scripts/handlers/bypass/npc/NpcViewMod.java": {
     "kind": "patch",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/scripts/handlers/bypass/npc/NpcViewMod.java",
-    "base_sha256": "1f5238bd01b4976e03f057c82001afd6f0d2963cea7d6abd839734767da3669f",
-    "edits": "fixtures/Du-lieu/game/data/scripts/handlers/bypass/npc/NpcViewMod.java.edits.json",
+    "base_sha256": "6a05ece0a8a11c519b5e089d3b99d1608375262caaf810db1e08699b52f37a61",
+    "edits": "overlays/Du-lieu/game/data/scripts/handlers/bypass/npc/NpcViewMod.java.edits.json",
     "newline": "crlf",
-    "sha256": "b52a64286b1d80b9c38ae5480650adfa9564024d46b5c506107966ccc8f338d2"
+    "sha256": "e2f89a06c1ee9f4f9230477867af9beda8d92e7d68d151b77a94943fa1a25025"
   },
   "game/data/scripts/handlers/bypass/npc/Observation.java": {
     "kind": "patch",

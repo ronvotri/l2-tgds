@@ -3,6 +3,7 @@
  const token=new URLSearchParams(location.hash.slice(1)).get('token')||'';
  async function api(url,options={}){
   const r=await fetch(url,{...options,headers:{'X-L2-Token':token,...options.headers}});
+  if(r.status===404)throw new DOMException('Chưa có tệp hoặc thư mục này.','NotFoundError');
   if(!r.ok)throw new Error('Không đọc/lưu được cấu hình ('+r.status+'). Mở lại CAU-HINH.bat.');
   return r;
  }

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 195,
+    "end": 199,
+    "old_sha256": "15074854fc3dbb2b7779ec31f8fd0e45ce1b814f4c735900994ed88e8753885a",
+    "text": "\t\t\t\tbuilder.append(\"<td width=180>NPCName</td>\");\n\t\t\t\tbuilder.append(\"<td width=100 align=CENTER>Số lượng</td>\");\n\t\t\t\tbuilder.append(\"<td width=80 align=CENTER>Cơ hội.</td>\");\n\t\t\t\tbuilder.append(\"<td width=80 align=CENTER>Loại</td>\");\n"
+  },
+  {
+    "start": 380,
+    "end": 381,
+    "old_sha256": "dfea7e88521e5bfec14bdcd74939fe737a4a09ef490bf6f7f5207aea2764635f",
+    "text": "\t\t\t\t\tbuilder.append(\"<tr><td width=100 align=CENTER>Không tìm thấy bất kỳ sinh vật nào. Có lẽ là do một boss hay quái vật thực thể.</td></tr>\");\n"
+  },
+  {
+    "start": 440,
+    "end": 441,
+    "old_sha256": "72fb8a0a19d66cbb81e5257aca82b7d87b66dfc2467642f8f8944e8f94554398",
+    "text": "\t\t\treturn \"<tr><td width=100 align=CENTER>Không khớp</td></tr>\";\n"
+  },
+  {
+    "start": 463,
+    "end": 464,
+    "old_sha256": "731241eaeb8ea0b73427762db37f6de86ccf1dcc7493ee0c0344a389b7668735",
+    "text": "\t\t\tbuilder.append(\"<button value=\\\".\\\" action=\\\"bypass _bbs_search_drop \" + item.getId() + \" 1 $order$cấp\\\"width=32 cao=32 back=\\\"\" + icon + \"\\\"fore=\\\"\" + icon + \"\\\">\");\n"
+  }
+]

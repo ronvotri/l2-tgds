@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="xsd/FakePlayerChatData.xsd">
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="wtf;doing" answers="Hôm nay tôi đánh hơi tệ;Vừa có việc nhà, xin lỗi nhé;Cho tôi tập trung chút;Tôi đang lag quá" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="what are you doing" answers="Tôi đang farm;Đang luyện cấp chút;Vẫn đánh quái thôi;Không có gì mới, còn bạn?" />
+	<fakePlayerChat fpcName="ALL" searchMethod="STARTS_WITH" searchText="how are you" answers="Tôi ổn, còn bạn?;Cũng được, bạn sao rồi?;Hơi mệt nhưng vẫn ổn;Mọi chuyện vẫn ổn" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="you;afk" answers="Tôi vẫn đây;Tôi quay lại rồi;Vừa đi lấy nước chút" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="you;bot" answers="Haha, sao bạn hỏi vậy?;Bạn đoán xem;Bíp bíp;Mải nói chuyện thế này thì lên cấp sao nổi" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="noob" answers="Ừ;Thôi vậy;Ai cũng từng là người mới mà;Nói vậy hơi quá đấy" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="sorry" answers="Không sao;Ổn mà;Đừng lo nhé" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="good job" answers="Cảm ơn bạn;Cảm ơn nhé;Bạn cũng đánh tốt mà" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="gj" answers="Cảm ơn;Cảm ơn nhé;Làm tốt lắm" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="gg" answers="Trận này hay đấy;Đánh tốt lắm" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="lol" answers="Haha;Buồn cười thật;:D" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="ty" answers="Không có gì;Không sao đâu;Khi nào cần cứ gọi" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="thanks" answers="Không có gì;Không sao đâu;Khi nào cần cứ gọi" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="thank you" answers="Không có gì;Không sao đâu;Khi nào cần cứ gọi" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="bye" answers="Tạm biệt;Hẹn gặp lại;Gặp sau nhé" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="cya" answers="Gặp sau nhé;Tạm biệt;Hẹn gặp lại" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="hi" answers="Chào bạn;Chào nhé;Bạn khỏe không?;Chào, có chuyện gì thế?" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="hey" answers="Chào nhé;Chào bạn;Ơ, chào bạn" />
+	<fakePlayerChat fpcName="ALL" searchMethod="EQUALS" searchText="hello" answers="Chào bạn;Chào nhé;Bạn khỏe không?;Chào, có chuyện gì thế?" />
+	<fakePlayerChat fpcName="Evi" searchMethod="EQUALS" searchText="here?" answers="Có, tôi đây;Tôi đang bận chút;Tôi đang tìm vài thứ" />
+	<fakePlayerChat fpcName="Evi" searchMethod="EQUALS" searchText="whats up?" answers="Vẫn tốt;Đang bận chút;Tôi đang tìm vài thứ" />
+	<fakePlayerChat fpcName="Evi" searchMethod="EQUALS" searchText="what?" answers="Vài thứ thôi;Một món tôi đang cần" />
+	<fakePlayerChat fpcName="Evi" searchMethod="EQUALS" searchText="why?" answers="Vì thế đó;Tôi không rõ;Sao cơ?" />
+	<fakePlayerChat fpcName="Evi" searchMethod="EQUALS" searchText="really" answers="Thật đấy;Ừ;Tất nhiên rồi" />
+	<fakePlayerChat fpcName="Evi" searchMethod="EQUALS" searchText="thanks" answers=":);:D;:*" />
+	<fakePlayerChat fpcName="Evi" searchMethod="EQUALS" searchText="thank you" answers=":);:D;:*" />
+	<fakePlayerChat fpcName="Evi" searchMethod="STARTS_WITH" searchText="how are you" answers="Tôi ổn;Vẫn tốt;Đang bận chút" />
+	<fakePlayerChat fpcName="Evi" searchMethod="STARTS_WITH" searchText="do you know" answers="Tôi không biết;Chưa rõ nữa;Tôi cũng không biết" />
+	<fakePlayerChat fpcName="Evi" searchMethod="STARTS_WITH" searchText="where can i" answers="Tôi không rõ;Tôi chưa biết nữa;Bạn thử hỏi người khác xem" />
+	<fakePlayerChat fpcName="Evi" searchMethod="STARTS_WITH" searchText="can i ask you" answers="Ừ, bạn hỏi đi;Chuyện gì thế?;Bạn nói đi" />
+	<fakePlayerChat fpcName="Evi" searchMethod="CONTAINS" searchText="server;ha;problem" answers="Tôi thấy vẫn ổn;Tôi không rõ;Tôi không nghĩ vậy..." />
+	<fakePlayerChat fpcName="Evi" searchMethod="CONTAINS" searchText="server;ha;bug" answers="Tôi thấy vẫn ổn;Tôi không rõ;Tôi không nghĩ vậy..." />
+	<fakePlayerChat fpcName="Evi" searchMethod="CONTAINS" searchText="is th;server;good" answers="Cũng tốt đấy;Tôi thích ở đây;Ừ, đúng rồi" />
+	<fakePlayerChat fpcName="Evi" searchMethod="CONTAINS" searchText="where;you;go;?" answers="Tôi đang tìm vài thứ;Đi xem quanh đây;Tìm người trò chuyện chút" />
+	<fakePlayerChat fpcName="Evi" searchMethod="CONTAINS" searchText="are;you;kidding" answers="^^;:D;:P" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="chào" answers="Chào bạn;Chào nhé" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="chao" answers="Chào bạn;Bạn khỏe không?" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="cảm ơn" answers="Không có gì;Khi nào cần cứ gọi" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="cam on" answers="Không có gì;Không sao đâu" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="tạm biệt" answers="Gặp sau nhé;Tạm biệt" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="tam biet" answers="Gặp sau nhé;Hẹn gặp lại" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="đang làm gì" answers="Tôi đang farm chút;Đang luyện cấp thôi, còn bạn?" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="dang lam gi" answers="Tôi đang farm chút;Đang luyện cấp thôi, còn bạn?" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="khỏe không" answers="Tôi ổn, còn bạn?;Hơi mệt nhưng vẫn chơi được" />
+	<fakePlayerChat fpcName="ALL" searchMethod="CONTAINS" searchText="khoe khong" answers="Tôi ổn, còn bạn?;Mọi chuyện vẫn ổn" />
+</list>

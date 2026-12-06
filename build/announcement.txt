@@ -1,5 +1,7 @@
-🎮 Đã có L2 Việt hóa 1.0.9!
-• Gộp Living Worlds v0.5.13 với nhiều sửa lỗi quest và đồ nhiệm vụ trong tổ đội.
-• Sửa AI chờ Ollama do lệch cổng 11434/11444.
-• Thêm cảnh báo thử thách solo của Duelist/Saga; làm rõ menu và bước hoàn tất Subclass. Bot và .lenhgame có hướng dẫn mới về Subclass, Iron/7333 và Auto SS/BSS.
-• Giữ save, Việt hóa, AI gemma3:12b, thiết lập riêng và buff120 phút. Vẫn full1.0 + một patch1.0.9, không cần cài từng bản.
+🎮 L2 Việt hóa 1.1
+• Gộp Living Worlds v0.5.14 và v0.5.15.
+• Sửa tạo bot tùy chỉnh báo “Unknown class $cls”, bố cục biểu mẫu và lỗi 404 khi lưu cấu hình bot.
+• Bot chết trong nhóm tiếp tục chờ hồi sinh khi chủ nhóm còn online, không tự rời sau một phút.
+• Việt hóa câu trả lời dự phòng khi AI không trả lời; bổ sung hướng dẫn xin PT và tạo bot.
+• Giữ save, AI gemma3:12b, cấu hình riêng và buff 120 phút. Full 1.0 + một patch 1.1.
+Chưa xác nhận hết lỗi bless/Subclass của người báo; không ghi các mục này là đã sửa.

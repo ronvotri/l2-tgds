@@ -1,0 +1,32 @@
+[
+  {
+    "start": 347,
+    "end": 348,
+    "old_sha256": "2c07b733942fc45ef80812b75e68c3f23a9b4f3eeabb1b5b9d8bf9761a7bb286",
+    "text": "\t\t\t\tsb.append(\"<td align=center><button value=\\\"Hiển thị dấu chấm\\\" width=95 height=21 action=\\\"bypass NpcViewMod dropList DROP \" + npc.getObjectId() + \"\\\" back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td>\");\n"
+  },
+  {
+    "start": 352,
+    "end": 353,
+    "old_sha256": "b471787d4bb53315f91cf4329e64be993519c4dae01a0fc652d72a9c2be0e983",
+    "text": "\t\t\t\tsb.append(\"<td align=center><button value=\\\"Hiện Spoil\\\" width=95 height=21 action=\\\"bypass NpcViewMod dropList SPOIL \" + npc.getObjectId() + \"\\\" back=\\\"bigbutton_over\\\" fore=\\\"bigbutton\\\"></td>\");\n"
+  },
+  {
+    "start": 414,
+    "end": 415,
+    "old_sha256": "b9e043c31cbd1521cb64bbd22f2c3e79de7fd74f482e1b19058e22c9f9a097b9",
+    "text": "\t\t\t\tpagesSb.append(\"<td align=center><button value=\\\"\" + (i + 1) + \"\\\" width=20 height= 15 action=\\\"bypass NpcViewMod dropList \" + dropType + \" \" + npc.getObjectId() + \" \" + i + \"\\\" back=\\\"sek.cbui94\\\" fore=\\\"sek.cbui92\\\"></td>\");\n"
+  },
+  {
+    "start": 565,
+    "end": 566,
+    "old_sha256": "430b499957515131ae5931b64c3412c4eda3dc85b7c5fd731f6b68d06367110a",
+    "text": "\t\t\tsb.append(\"<tr><td width=48 align=right valign=top><font color=\\\"LEVEL\\\">Số lượng:</font></td>\");\n"
+  },
+  {
+    "start": 591,
+    "end": 592,
+    "old_sha256": "6e5fb54acc299846a10abb835491960efaa5a072d20223424ad031ae298b6555",
+    "text": "\t\t\t\tlimitReachedMsg = \"<br><center>Quá nhiều giọt! Không thể hiển thị tất cả chúng!</center>\";\n"
+  }
+]

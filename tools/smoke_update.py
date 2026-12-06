@@ -1,6 +1,6 @@
 """Fresh throwaway DB + native server startup/loot/buff regression. Windows only."""
 from pathlib import Path
-import argparse,subprocess,socket,time,re,os,json
+import argparse,subprocess,socket,time,re,os,json,shutil
 import build_update as b
 def port():
  with socket.socket() as s:s.bind(('127.0.0.1',0));return s.getsockname()[1]
@@ -15,10 +15,18 @@ def smoke(out):
  import uuid
  dbdir=runtime/'mariadb'/('ci-data-'+uuid.uuid4().hex[:10]);assert not dbdir.exists(),'Fresh isolated DB required'
  dbdir.parent.mkdir(exist_ok=True);dbport,gameport,loginport,linkport=port(),port(),port(),port()
- for name in ['LootPolicySmoke','BuffDurationSmoke','SagaSpawnSmoke','ShotCycleSmoke','SubclassSmoke','BuildSmoke']:
+ for name in ['LootPolicySmoke','BuffDurationSmoke','SagaSpawnSmoke','ShotCycleSmoke','SubclassSmoke','SubclassFlowSmoke','ShotFlowSmoke','CustomBotsFlowSmoke','PartyDeathSmoke','BuildSmoke']:
   b.write(runtime/'game/data/scripts/custom'/name/(name+'.java'),(b.DATA/'java'/(name+'.java')).read_bytes())
   (runtime/'game/log'/(name+'.json')).unlink(missing_ok=True)
- ini(runtime/'game/modules/living-population/config/module.ini',{'PopulationSize':0})
+ # Exercise the delivered Vietnamese handbook/menu, not only native English callbacks.
+ payload=out/('Patch-'+b.load(out/'build-report.json')['share_version'])/'payload/Du-lieu'
+ for src in (payload/'game/data/lang/vi').rglob('*'):
+  if src.is_file():
+   dst=runtime/src.relative_to(payload);dst.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dst)
+ src=payload/'game/data/scripts/custom/PlayerGuide/PlayerGuide.java'
+ dst=runtime/'game/data/scripts/custom/PlayerGuide/PlayerGuide.java';dst.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dst)
+ ini(runtime/'game/config/Custom/MultilingualSupport.ini',{'MultiLangEnable':'True','MultiLangDefault':'vi','MultiLangAllowed':'en;vi'})
+ ini(runtime/'game/modules/living-population/config/module.ini',{'PopulationSize':0,'CustomBotsBoard':'True'})
  ini(runtime/'game/config/Custom/FakePlayers.ini',{'FakePlayerDeployCount':0,'FakePlayerTownCrowd':'False'})
  ini(runtime/'game/config/Server.ini',{'GameserverHostname':'127.0.0.1','GameserverPort':gameport,'LoginHost':'127.0.0.1','LoginPort':linkport})
  for f in (runtime/'game/config').rglob('*.ini'):
@@ -51,7 +59,7 @@ def smoke(out):
   game=processes[-1];deadline=time.monotonic()+420
   while game.poll() is None and time.monotonic()<deadline:time.sleep(2)
   assert game.poll()==0,'Game startup/QA/shutdown failed or timed out; inspect smoke logs'
-  tests={n:b.load(runtime/'game/log'/(n+'.json')) for n in ['BuildSmoke','LootPolicySmoke','BuffDurationSmoke','SagaSpawnSmoke','ShotCycleSmoke','SubclassSmoke']}
+  tests={n:b.load(runtime/'game/log'/(n+'.json')) for n in ['BuildSmoke','LootPolicySmoke','BuffDurationSmoke','SagaSpawnSmoke','ShotCycleSmoke','SubclassSmoke','SubclassFlowSmoke','ShotFlowSmoke','CustomBotsFlowSmoke','PartyDeathSmoke']}
   assert all(v['passed'] for v in tests.values()),tests
   text=(logs/'game.txt').read_text(encoding='utf-8',errors='replace')
   assert '[Modules] 6 module(s) enabled, 0 refused.' in text,'Expected six modules including taming'

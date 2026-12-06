@@ -3,6 +3,10 @@ import java.util.*;
 import org.l2jmobius.gameserver.handler.*;
 import org.l2jmobius.gameserver.model.actor.*;
 import org.l2jmobius.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.l2jmobius.gameserver.model.script.QuestState;
+import org.l2jmobius.gameserver.model.item.enums.ShotType;
+import org.l2jmobius.gameserver.model.item.instance.Item;
+import org.l2jmobius.gameserver.config.PlayerConfig;
 
 /** Player handbook: examples match the installed Vietnamese command parser. */
 public class PlayerGuide implements IVoicedCommandHandler {
@@ -27,7 +31,7 @@ public class PlayerGuide implements IVoicedCommandHandler {
 
    case "items":return line("//itemcreate / //create_item ID SO_LUONG","Bật GM và mở lại server trước. //create_item 57 1000000 tạo 1 triệu Adena. Vũ khí/giáp nên tạo 1 món. Không nhập dấu phân cách hàng nghìn.")+line("Tra ID vật phẩm","Bảng Quyền GM / Tạo đồ có nút Tra ID vật phẩm. Hoặc mở DANH-MUC-VAT-PHAM.html cạnh CHOI-NGAY.bat: tìm ID/tên tiếng Anh, lọc loại/grade rồi sao chép lệnh. Có CSV. Gồm cả đồ quest/NPC/module; không phải món nào cũng dùng được.")+line("Tặng đồ cho Living bot","Trong bảng cấu hình, mở thẻ Living bot → Tặng vật phẩm. Đây là tặng bot, khác //create_item tạo vào túi nhân vật GM.");
    case "hunting":return line("Camp + Pull (gom quái)","Đứng chỗ tập kết, chat Tổ đội: camp hoặc lap trai. Whisper bot tank/đấu sĩ/DD trong đội: pull 1, pull 2 hoặc pull 3; cũng có thể nhắn TenBot pull 3 trong Tổ đội. Tiếng Việt riêng bot: gom quai 3. Native giới hạn 1–3, support từ chối kéo.")+line("Dừng gom / Giải tán","stop pull hoặc dung gom quai dừng người kéo; break camp hoặc giai tan trai bỏ trại. Thử pull 1 trên bãi có đường đi trước, rồi tăng khi đủ tank/heal/AOE. tank pull / pull boss là nhánh kéo boss, khác gom quái thường.")+line("Chỉnh bãi quái","GM dùng //spawn mở công cụ. //spawn_once NPC_ID 1 tạo thử không lưu. Spawn mới không tự dời bãi cũ. Xem HUONG-DAN-ITEM-BAI-QUAI.txt; điểm săn bot khác spawn quái thật. Sao lưu trước khi sửa.");
-   case "custombots":return line("Living bot tự thiết kế","Cấu hình → Living Population → Bot tùy chỉnh: tên, race, giới tính, class đích nghề 3, quê và cấp 1–80. GM: .livingpop create name=BanDongHanh class=Duelist level=1, rồi .livingpop on BanDongHanh. Mới tạo mặc định tắt, bật sẽ chờ slot.")+line("Phân biệt với .alt","Living bot có đời sống/quest riêng, chiếm slot trong PopulationSize và không tự tăng dân số. .alt là nhân vật phụ đã tự tạo. Alt+B cho người chơi thiết kế cần CustomBotsBoard, mặc định tắt, giới hạn 2 mỗi tài khoản.")+line("Tên bot / danh hiệu","names.txt và titles.txt trong config Living Population, một dòng mỗi tên. Server tạo file nếu thiếu. Tên áp dụng bot sinh mới, không đổi tên bot cũ và không cần reset world.");
+   case "custombots":return line("Chọn nghề khi tạo bot","Trong Alt+B, chọn nghề bằng liên kết trước rồi nhập tên, ngoại hình và cấp. Bot sẽ học đúng nhánh nghề khi lên cấp. Tạo trong bảng cấu hình cần mở bằng CAU-HINH.bat của đúng bản game.") + line("Living bot tự thiết kế","Cấu hình → Living Population → Bot tùy chỉnh: tên, race, giới tính, class đích nghề 3, quê và cấp 1–80. GM: .livingpop create name=BanDongHanh class=Duelist level=1, rồi .livingpop on BanDongHanh. Mới tạo mặc định tắt, bật sẽ chờ slot.")+line("Phân biệt với .alt","Living bot có đời sống/quest riêng, chiếm slot trong PopulationSize và không tự tăng dân số. .alt là nhân vật phụ đã tự tạo. Alt+B cho người chơi thiết kế cần CustomBotsBoard, mặc định tắt, giới hạn 2 mỗi tài khoản.")+line("Tên bot / danh hiệu","names.txt và titles.txt trong config Living Population, một dòng mỗi tên. Server tạo file nếu thiếu. Tên áp dụng bot sinh mới, không đổi tên bot cũ và không cần reset world.");
 
    case "alt":return button("Living bot tùy chỉnh","custombots",100)+"<font color=E4D4A2>.alt TenNhanVat</font><br>Tạo nhân vật ở màn hình chọn nhân vật để tự chọn tên, race và nghề khởi đầu, bắt đầu cấp 1. Đăng xuất nhân vật phụ, vào nhân vật chính rồi gõ lệnh này.<br><br><font color=E4D4A2>Điều kiện gọi</font><br>Nhân vật phụ phải đang offline, còn sống, không phải bot tạo sẵn. Nếu đã có đội, bạn phải là đội trưởng và đội còn chỗ.<br><br><font color=E4D4A2>Lên cấp và học kỹ năng</font><br>Nhân vật AI nhận phần EXP riêng và lên cấp. Không tự học skill: đăng nhập nhân vật phụ, gặp NPC dạy kỹ năng và làm chuyển chức khi đủ điều kiện.<br><br><font color=E4D4A2>Trang bị và tiếp tế</font><br>Dùng đồ, shots, bình HP và Adena của chính nhân vật đó; không được tặng vật phẩm miễn phí. Có mất EXP khi chết.<br><br><font color=E4D4A2>Cất nhân vật AI</font><br>Loại khỏi đội hoặc đăng xuất nhân vật chính để lưu/cất đồng đội. Đăng nhập tài khoản của nhân vật phụ cũng khiến nó rời đội. Không xóa nhân vật khi muốn cất.<br><br>";
    case "loot":return "<font color=E4D4A2>Bot nhặt đồ, người chơi nhận</font><br>Trong bảng cấu hình → Bot đồng hành → Tổ đội của bạn. Bật và lưu; dùng //reload config nếu có quyền GM, hoặc lưu/tắt và mở lại server.<br><br><font color=E4D4A2>Phạm vi</font><br>Chia vật phẩm/Adena nhặt mới cho người chơi đủ điều kiện theo luật đội. Không chuyển đồ đã nằm trong túi bot. Đội chỉ gồm bot vẫn giữ kinh tế riêng.<br><br><font color=E4D4A2>Cho bot nhặt đồ sau trận đánh</font><br>Bot chỉ nhặt đồ gần đội khi không còn bị tấn công. Nếu túi người chơi đầy hoặc không ai đủ điều kiện, vật phẩm có thể còn trên đất.<br><br><font color=E4D4A2>EXP và vật phẩm là hai thiết lập khác nhau</font><br>Không suy ra chia đồ từ nút chia EXP. Nhân vật .alt vẫn có phần EXP riêng theo module.<br><br>";
@@ -44,7 +48,7 @@ public class PlayerGuide implements IVoicedCommandHandler {
    case "alias5":return "<font color=E4D4A2>/allyinvite = /moilienminh</font><br>Mời vào liên minh.<br><br><font color=E4D4A2>/allyleave = /roilienminh</font><br>Rời liên minh.<br><br><font color=E4D4A2>/allydismiss = /duoilienminh</font><br>Loại khỏi liên minh.<br><br><font color=E4D4A2>/allyinfo = /lienminh</font><br>Xem thông tin liên minh.<br><br><font color=E4D4A2>/allycrest = /hieulienminh</font><br>Đặt huy hiệu liên minh.<br><br>" + button("Nhóm lệnh Việt","aliases",100);
    case "alias6":return "<font color=E4D4A2>/Time = /gio</font><br>Xem giờ trong game.<br><br><font color=E4D4A2>/delay = /cho</font><br>Chờ trong macro; giữ nguyên tham số lệnh gốc.<br><br><font color=E4D4A2>/nick = /danhhieu</font><br>Đổi danh hiệu theo quyền của nhân vật.<br><br><font color=E4D4A2>/olympiadstat = /thongkeolympiad</font><br>Xem thống kê Olympiad.<br><br>" + button("Nhóm lệnh Việt","aliases",100);
    case "alias7":return "<font color=E4D4A2>/socialhello = /chao</font><br>Chào.<br><br><font color=E4D4A2>/socialvictory = /chienthang</font><br>Ăn mừng chiến thắng.<br><br><font color=E4D4A2>/socialyes = /dongy</font><br>Cử chỉ đồng ý; không thay lời nhắn chốt mua bán với bot.<br><br><font color=E4D4A2>/socialno = /khongdongy</font><br>Cử chỉ không đồng ý.<br><br><font color=E4D4A2>/socialbow = /cuichao</font><br>Cúi chào.<br><br><font color=E4D4A2>/sociallaugh = /cuoiemote</font><br>Cười (cử chỉ).<br><br><font color=E4D4A2>/socialapplause = /votay</font><br>Vỗ tay.<br><br><font color=E4D4A2>/socialdance = /nhay</font><br>Nhảy múa.<br><br><font color=E4D4A2>/socialsad = /buon</font><br>Cử chỉ buồn.<br><br>" + button("Nhóm lệnh Việt","aliases",100);
-   case "team":return line("Lời mời đội từ bot (v0.3.9)","Bot hỏi trước khi mời. Trả lời yes để đồng ý hoặc no để từ chối; bỏ qua thì bot sẽ không tự gửi lời mời.") +  line("!tim doi / !tim team / !tim pt","Tìm đội bot đi farm. Mặc định tìm cấp 60; số thành viên phụ thuộc cấp đội và bot sẵn có, trần là 9 người.")
+   case "team":return line("Xin PT với Living bot","Nhắn riêng hỏi bot có muốn đi nhóm, chờ bot đồng ý rồi mới mời. Có thể cần nói rõ bãi farm và trả lời thêm một câu; mời liên tục trước khi đồng ý sẽ bị từ chối. Model AI cần được nạp xong.")+line("Bot chết trong nhóm","Bot nằm chờ hồi sinh khi chủ nhóm còn online và vẫn cùng nhóm. Không tự rời chỉ vì nằm chết quá một phút. Hồi sinh, đuổi khỏi nhóm và chủ nhóm thoát vẫn xử lý bình thường.") + line("Lời mời đội từ bot (v0.3.9)","Bot hỏi trước khi mời. Trả lời yes để đồng ý hoặc no để từ chối; bỏ qua thì bot sẽ không tự gửi lời mời.") +  line("!tim doi / !tim team / !tim pt","Tìm đội bot đi farm. Mặc định tìm cấp 60; số thành viên phụ thuộc cấp đội và bot sẵn có, trần là 9 người.")
     +line("!tim doi lv 56","Tìm đội farm cấp 56. Có thể viết !tim pt farm lv 56.")
     +line("!tim do don lv 56","Tìm tank. Các vai trò khác: hoi mau, phap su, cung thu, sat thuong.")
     +line("/moi TênNhânVật","Mời nhân vật vào đội. /roinhom để rời đội; /duoinhom để trưởng đội loại thành viên.")
@@ -109,6 +113,47 @@ public class PlayerGuide implements IVoicedCommandHandler {
   }
  }
  public static String page(String section){String title=section.equals("pet")?"Bắt pet":"Hướng dẫn lệnh";return frame(title,content(section)+(section.equals("home")?"":"<br><br>"+button("Mục lục lệnh game","home",200)));}
+ private static String safe(String s){return s==null?"không có":s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").replace("\"","&quot;");}
+ private static String status(boolean ok,String text){return "<font color="+(ok?"77DD77":"FFAA77")+">"+(ok?"Đạt: ":"Chưa đạt: ")+text+"</font><br>";}
+ private static String questStatus(Player p,String key,String label){
+  QuestState q=p.getQuestState(key);
+  return status(q!=null&&q.isCompleted(),label+": "+(q==null?"chưa nhận":q.isCompleted()?"đã hoàn thành":q.isStarted()?"đang làm (bước "+q.getCond()+")":"chưa hoàn thành"));
+ }
+ public static String liveStatus(String section,Player p){
+  if(p==null)return "";
+  if(section.equals("subcheck")){
+   String s="<font color=LEVEL>KIỂM TRA NHÂN VẬT HIỆN TẠI</font><br>";
+   s+="Nghề ID "+p.getPlayerClass().getId()+"; nghề chính "+p.getBaseClass()+"; ô lớp "+p.getClassIndex()+".<br>";
+   s+=status(p.getLevel()>=75,"cấp "+p.getLevel()+" / yêu cầu 75");
+   s+=questStatus(p,"Q00234_FatesWhisper","Fate's Whisper (Reorin)");
+   s+=questStatus(p,"Q00235_MimirsElixir","Mimir's Elixir (Ladd)");
+   if(p.isNoble()||PlayerConfig.ALT_GAME_SUBCLASS_WITHOUT_QUESTS)s+="Cấu hình/quyền Noblesse hiện cho phép bỏ điều kiện hai quest trên.<br>";
+   boolean previousReady=true;for(org.l2jmobius.gameserver.model.actor.holders.player.SubClassHolder sub:p.getSubClasses().values())if(sub.getLevel()<75)previousReady=false;
+   s+=status(previousReady,"các Subclass đã học đều đủ cấp 75");
+   s+=status(p.getTotalSubClasses()<PlayerConfig.MAX_SUBCLASS,"số Subclass "+p.getTotalSubClasses()+" / tối đa "+PlayerConfig.MAX_SUBCLASS);
+   s+=status(!p.hasSummon(),"đã thu hồi pet/summon");
+   s+=status(p.isInventoryUnder90(false),"túi đồ còn dưới 90% số ô");
+   s+=status(p.getWeightPenalty()<2,"không bị quá tải chặn đổi lớp");
+   s+=status(!p.isCastingNow()&&!p.isAllSkillsDisabled(),"không đang dùng kỹ năng hoặc bị khóa kỹ năng");
+   Npc last=p.getLastFolkNPC();s+="NPC vừa nói: "+(last==null?"chưa ghi nhận":safe(last.getName())+" (ID "+last.getId()+")")+".<br>";
+   s+="Reorin/Ladd trả quest, không trực tiếp chọn Subclass. Đến Grand Master/Grand Magister/High Priest/Warehouse Chief phù hợp; lần đầu chọn Học Subclass mới. Ở Giran, Hannavalt có nhóm nghề chiến binh Human/Elf; Jurek có nhóm nghề pháp sư Human/Elf. Mỗi NPC có danh sách nghề riêng.<br><br>";
+   return s+button("Làm mới kiểm tra","subcheck",100);
+  }
+  if(section.equals("shots")){
+   String s="<font color=LEVEL>TRẠNG THÁI ĐẠN HIỆN TẠI</font><br>";Item weapon=p.getActiveWeaponInstance();
+   if(weapon==null)return s+"Chưa trang bị vũ khí.<br><br>";
+   s+=safe(weapon.getName())+" (ID "+weapon.getId()+", bậc "+safe(weapon.getTemplate().getCrystalTypePlus().toString())+").<br>";
+   s+="Mỗi lần nạp: "+p.getActiveWeaponItem().getSoulShotCount()+" Soulshot / "+p.getActiveWeaponItem().getSpiritShotCount()+" Spiritshot.<br>";
+   s+="Đã nạp SS: "+(p.isChargedShot(ShotType.SOULSHOTS)?"có":"không")+"; SPS: "+(p.isChargedShot(ShotType.SPIRITSHOTS)?"có":"không")+"; BSS: "+(p.isChargedShot(ShotType.BLESSED_SPIRITSHOTS)?"có":"không")+".<br>";
+   if(p.getAutoSoulShot().isEmpty())s+="Auto Shot đang tắt. Nhấn chuột phải vào đạn trên thanh phím để bật.<br>";
+   for(int id:p.getAutoSoulShot()){
+    Item item=p.getInventory().getItemByItemId(id);s+="Auto ID "+id+": "+(item==null?"không còn trong túi":safe(item.getName())+"; còn "+item.getCount()+"; bậc "+safe(item.getTemplate().getCrystalTypePlus().toString()))+".<br>";
+   }
+   return s+"Bảng chỉ đọc trạng thái; không tiêu hao đạn hay thay cấu hình. Có thể mở lại sau khi đánh/cast để đối chiếu.<br><br>"+button("Làm mới kiểm tra","shots",100);
+  }
+  return "";
+ }
+ public static String page(String section,Player p){return frame("Hướng dẫn lệnh",liveStatus(section,p)+content(section)+(section.equals("home")?"":"<br><br>"+button("Mục lục lệnh game","home",100)));}
  public static void main(String[] args){
   PlayerGuide guide=new PlayerGuide();VoicedCommandHandler.getInstance().registerHandler(guide);
   BypassHandler.getInstance().registerHandler(new IBypassHandler(){
@@ -119,8 +164,8 @@ public class PlayerGuide implements IVoicedCommandHandler {
      String c=section.equals("shop")?"cuahangthu":"lenhadmin";IVoicedCommandHandler h=VoicedCommandHandler.getInstance().getHandler(c);
      if(h==null){p.sendMessage("Chức năng chưa sẵn sàng. Hãy kiểm tra module máy chủ.");return false;}return h.onCommand(c,p,"");
     }
-    if(!Set.of("home","team","buff","orders","wiki","trade","pet","clan","raid","alt","loot","social","tools","basic","aliases","utility","alias0","alias1","alias2","alias3","alias4","alias5","alias6","alias7").contains(section))return false;
-    p.sendPacket(new NpcHtmlMessage(0,page(section)));return true;
+    if(!Set.of("home","team","buff","orders","wiki","trade","pet","clan","raid","alt","loot","social","tools","basic","aliases","utility","alias0","alias1","alias2","alias3","alias4","alias5","alias6","alias7","items","hunting","custombots","quests","craft","subcheck","sagacheck","shots").contains(section))return false;
+    p.sendPacket(new NpcHtmlMessage(0,page(section,p)));return true;
    }
   });
  }

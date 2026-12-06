@@ -32,10 +32,10 @@ public class SubclassSmoke {
   try{
    p=player();VillageMasterFighter master=new VillageMasterFighter(NpcData.getInstance().getTemplate(30109));Method gate=VillageMaster.class.getDeclaredMethod("checkQuests",Player.class);gate.setAccessible(true);
    check(!(Boolean)gate.invoke(master,p),"Unfinished quests accepted");cases++;
-   Quest q234=ScriptManager.getInstance().getQuest(234);QuestState fate=new QuestState(q234,p,(byte)1);fate.setInternal("weaponId","78");fate.setInternal("bypass","1");Quest.giveItems(p,78,1);
+   Quest q234=ScriptManager.getInstance().getQuest(234);QuestState fate=new QuestState(q234,p,(byte)0);fate.startQuest();fate.setInternal("weaponId","78");fate.setInternal("bypass","1");Quest.giveItems(p,78,1);
    q234.onEvent("selectAGrade_80",new Npc(NpcData.getInstance().getTemplate(31002)),p);check(fate.isCompleted()&&p.getInventory().getItemByItemId(5011)!=null,"Reorin turn-in did not complete");cases++;
    check(!(Boolean)gate.invoke(master,p),"One quest only accepted");cases++;
-   Quest q235=ScriptManager.getInstance().getQuest(235);QuestState mimir=new QuestState(q235,p,(byte)1);Quest.giveItems(p,6319,1);Quest.giveItems(p,5905,1);
+   Quest q235=ScriptManager.getInstance().getQuest(235);QuestState mimir=new QuestState(q235,p,(byte)0);mimir.startQuest();Quest.giveItems(p,6319,1);Quest.giveItems(p,5905,1);
    check(!(Boolean)gate.invoke(master,p),"Elixir in bag incorrectly counts as completed quest");cases++;
    q235.onEvent("30721-16.htm",new Npc(NpcData.getInstance().getTemplate(30721)),p);check(mimir.isCompleted()&&p.getInventory().getItemByItemId(6319)==null,"Ladd final turn-in did not complete");cases++;
    check((Boolean)gate.invoke(master,p),"Both completed quests rejected");cases++;
