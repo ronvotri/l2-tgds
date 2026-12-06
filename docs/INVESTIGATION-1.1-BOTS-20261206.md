@@ -1,6 +1,6 @@
 # Việt hóa 1.1 — cập nhật và điều tra bot
 
-Trạng thái: ứng viên, chưa phát hành. Bản công khai trước đó là 1.0.9 build12. Số bản mới do chủ dự án sửa thành **1.1**, vẫn một patch cộng dồn từ full 1.0.
+Trạng thái: đã phát hành1.1 build15; Windows QA/publish qua, digest khớp local. Bản công khai trước đó là 1.0.9 build12. Số bản mới do chủ dự án sửa thành **1.1**, vẫn một patch cộng dồn từ full 1.0.
 
 ## Nền cập nhật
 
@@ -22,7 +22,7 @@ Rà 55 tệp native đổi/mới, 175 mục core đổi/mới và một class b�
 
 Hook chỉ vô hiệu hóa thời hạn chờ chết trong đúng phương thức này. Giữ kiểm tra owner/party, nhận hồi sinh và hồi sinh cờ siege. Bot vẫn chết và chờ hồi sinh; không cấp HP, EXP hoặc vật phẩm. Rà core yêu cầu đúng một class khác với mốc đã duyệt và đúng một hằng thời gian được đổi.
 
-`PartyDeathSmoke` kiểm tra chờ 1 giây, 61 giây, một giờ, hồi sinh giữ nhóm và chủ offline vẫn giải phóng bot. Cần ghi kết quả thực chạy sau khi gate hoàn tất; không coi việc biên dịch hook là đã qua gameplay.
+`PartyDeathSmoke` kiểm tra chờ 1 giây, 61 giây, một giờ, hồi sinh giữ nhóm và chủ offline vẫn giải phóng bot. Cả5 ca native đã qua; client gameplay chưa chạy.
 
 ## Xin PT và AI
 
@@ -42,8 +42,8 @@ Giữ điều tra Subclass/Auto Shot từ PR20: hai luồng HTML/packet Subclass
 
 ## Các giới hạn cần giữ rõ
 
-- Chưa cài ứng viên lên main/demo hoặc công bố release.
+- Main/demo đã cài qua backup, save giữ nguyên; release1.1 build15 đã công bố.
 - Chưa kiểm tra client Interlude trực quan, chơi hết quest hay soak dài.
 - Bốn chỉnh tọa độ raid cho database cũ trong ghi chú upstream chưa được tự động di trú; không được reset bảng raid/timer thay cho migration.
 - Không gọi updater launcher mới hoặc payload Classic là đã tích hợp.
-- Chỉ cập nhật trạng thái phát hành và checkpoint sau khi build/QA/CI và backup/cài đặt thực tế hoàn tất.
+- Các báo cáo cũ không tái hiện vẫn giữ trạng thái chưa xác nhận, dù những bài QA liệt kê ở trên đã qua.

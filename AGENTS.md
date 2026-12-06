@@ -1,8 +1,8 @@
 # AGENTS.md — Instructions for Codex / assistants
 
-## 1.1 candidate / v0.5.15 — 06/12/2026, not published
+## 1.1 / v0.5.15 — 06/12/2026
 
-Owner corrected 1.0.10 to **1.1**. Work is on `release/1.1`; see [current investigation](docs/INVESTIGATION-1.1-BOTS-20261206.md). Public 1.0.9 build12 below remains the published release. Source now pins base0.5.0 + previous0.5.13 + patch0.5.15, reviewed native/core updates, fixes custom bot class form and bridge404, translates fallback chat, and removes only the party death60s release timeout while retaining owner/party/resurrection checks. Candidate4 has not been installed or published. Final native party test, validation, Windows CI and deployment evidence must be recorded before marking complete. Never reset production or silently apply raid DB SQL; four upstream old-DB raid position updates remain separate. Preserve all previous release hashes.
+[Patch tích lũy](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.1-build-15) · [Chi tiết và giới hạn](docs/RELEASE-SHARE-1.1.md). Windows Actions build15/run47595882439 đã build/publish thành công từ `7395a43ffdcbbf9a137a3e64e0d53c2613b4d551`; asset GitHub khớp ZIP local qua digest/size, không tải lại ZIP. 387 payload, SHA256 `39b8e39815b3ebe204035316e8a0ce62543f12187811c5ad7c12510783a5d32f`. Sửa custom bot `$cls`, bố cục form, bridge404 missing queue, giữ bot chết trong party online chờ hồi sinh; Việt hóa fallback. Native93 thiết kế/4 bộ học buff, party death5, Saga31/527, shot150 +50 cast, Subclass8 +62 lớp/2 HTML packet flows đều qua. Gemma3:12b thật trả PARTY/ASSIST tags trong bộ nhớ tạm; chưa kiểm tra client thật. Main601 protected hashes và441 tệp save giữ nguyên; demo437 tệp save giữ nguyên, đã sao lưu và cài1.1, cả hai vẫn đóng như trước lượt cài. Separate source v0.5.15-vi. Một full1.0 + một patch1.1; giữ AI/config/GM/buff120. Không khẳng định đã sửa báo cáo bless/Subclass, không reset world/quest hoặc tự chạy raid SQL. Classic client và launcher riêng chưa tích hợp.
 
 ## 1.0.9 / v0.5.13 — 05/12/2026
 
