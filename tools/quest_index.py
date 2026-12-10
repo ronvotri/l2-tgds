@@ -1,7 +1,7 @@
 """Quest facts, not inferred event order: starters, declared levels and reference dialogue."""
 from pathlib import Path
 import re,json,gzip,base64,html
-def build(zips,baseline):
+def build(zips,baseline,overrides=None):
     sources={n:z.read(n) for z in zips.values() for n in z.namelist() if n.startswith('game/data/') and n.endswith(('.java','.htm','.html','.xml'))}
     names={}
     import xml.etree.ElementTree as ET
@@ -14,6 +14,8 @@ def build(zips,baseline):
         for line in gzip.decompress(base64.b64decode(file.read_bytes())).decode().splitlines():
             row=json.loads(line);path=row['path']
             if '/quests/Q' in path and path.endswith(('.htm','.html')):translated[path[path.index('data/scripts/quests/'):]]=row['text']
+    # Delivered page corrections take precedence over the frozen reference translation.
+    translated.update(overrides or {})
     result=[]
     for name,raw in sorted(sources.items()):
         found=re.fullmatch(r'game/data/scripts/quests/(Q(\d+)_([^/]+))/\1\.java',name)

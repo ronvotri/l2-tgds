@@ -36,7 +36,9 @@ def materialize(recipe,zips):
  kind=recipe['kind']
  if kind=='questindex':
   import quest_index
-  b=quest_index.build(zips,DATA/'baseline')
+  prefix='Du-lieu/game/data/lang/vi/'
+  overrides={name.removeprefix(prefix):materialize(item,zips).decode('utf-8-sig') for name,item in load(DATA/'recipes.json').items() if name.startswith(prefix+'data/scripts/quests/') and name.endswith(('.htm','.html'))}
+  b=quest_index.build(zips,DATA/'baseline',overrides)
  elif kind=='catalog':
   import item_catalog
   extras=[]

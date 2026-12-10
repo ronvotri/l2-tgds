@@ -1461,7 +1461,7 @@
   },
   "Du-lieu/brain/knowledge/quest_index_vi.json": {
     "kind": "questindex",
-    "sha256": "0b6e1c9d5b22e9bc8f04812e43448517d7f67e432ace438c9ce74e775ab8984d"
+    "sha256": "68a436786af1dfbddc4cf49d82dc0d92374e47bfa72ce334be9242f5ef95ac8e"
   },
   "Du-lieu/brain/quest_support.py": {
     "kind": "text",

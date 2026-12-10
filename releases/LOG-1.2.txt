@@ -26,6 +26,7 @@ NHIỆM VỤ, THẾ GIỚI VÀ CỬA HÀNG
 • Tutorial không tiếp tục rơi Blue Gemstone sau khi đã nộp; Newbie Helper nhận viên còn thừa.
 • Bỏ liên kết quay về danh sách bị lặp trong sách Tutorial.
 • Gộp chỉnh sửa hội thoại ở khu vực khởi đầu, Tutorial, Newbie Guide và Miss Queen. Bản Việt hóa đồng bộ lại liên kết Tutorial và các thông tin giá, SP, cấp nhận phép hỗ trợ theo dữ liệu mới.
+• Đồng bộ dữ liệu hướng dẫn quest của AI theo hội thoại Việt đã cập nhật, gồm thông tin hỗ trợ tân thủ trong Tutorial.
 • Quái không có hướng cố định sẽ quay ngẫu nhiên khi sinh ra; vị trí hồi sinh trong vùng được giãn ra để tránh tụ thành một chỗ.
 • Zweihander và các vũ khí cùng nhóm trước đây bị thiếu được bán tại cửa hàng vũ khí cấp hai.
 • Chức năng tìm vũ khí bị nguyền hiển thị vị trí người cầm kể cả khi người cầm là Living bot.
