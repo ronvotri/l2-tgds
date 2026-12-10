@@ -1,0 +1,122 @@
+[
+  {
+    "start": 496,
+    "end": 497,
+    "old_sha256": "f6e8692a2f8094999395f2e756529316b464667213c85f0dbf7a9b7915f1d33e",
+    "text": "\t\t\t\tcontext.handlers().registerBoardTab(\"Bot tùy chỉnh\", CustomBotsBoard.COMMAND);\n"
+  },
+  {
+    "start": 500,
+    "end": 501,
+    "old_sha256": "c05341b3bd26b5c31ab93e3f55234d3772b716ba52ab1d6f83d3d7774f045caa",
+    "text": "\t\t\t\tcontext.logging().warning(\"Bot tùy chỉnh board not added: \" + e.getMessage());\n"
+  },
+  {
+    "start": 507,
+    "end": 508,
+    "old_sha256": "8478e7ff9718c6c7c609c94716db49343d06a01d3d359a904095d38fad6ac52b",
+    "text": "\t * Bot tùy chỉnh on the Community Board, for regular players (module.ini CustomBotsBoard, off by default): a player lists, makes,\n"
+  },
+  {
+    "start": 536,
+    "end": 536,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "\t\t\tint selectedClass = -1;\n"
+  },
+  {
+    "start": 538,
+    "end": 538,
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text": "\t\t\t\tcase \"choose\":\n\t\t\t\t{\n\t\t\t\t\ttry { selectedClass = Integer.parseInt(args); } catch (NumberFormatException ex) { selectedClass = -1; }\n\t\t\t\t\tif (selectedClass < 0 || selectedClass > 118 || ClassPath.tier(selectedClass) != CustomBots.FINAL_TIER) selectedClass = -1;\n\t\t\t\t\tbreak;\n\t\t\t\t}\n"
+  },
+  {
+    "start": 560,
+    "end": 561,
+    "old_sha256": "ba469576b55fe48ec72660e6df920068c057bd49aa31891b1cdc57e713a0cab6",
+    "text": "\t\t\tCommunityBoardHandler.separateAndSend(page(manager, account, note, editing, selectedClass), player);\n"
+  },
+  {
+    "start": 564,
+    "end": 565,
+    "old_sha256": "eb2eec1c058f215a0f94f8a1b7fa0149d4ebb98b28c1c91b0be5f173139802a9",
+    "text": "\t\tprivate String page(LivingPopulationManager manager, String account, String note, CustomBots.Design editing, int selectedClass)\n"
+  },
+  {
+    "start": 566,
+    "end": 567,
+    "old_sha256": "ea51763169b9b5232d807e01a831921369adfc7024371425af6237dada99fa30",
+    "text": "\t\t\tfinal StringBuilder html = new StringBuilder(\"<html><body><br><center><table width=560><tr><td><font color=\\\"LEVEL\\\">Bot tùy chỉnh</font> - thiết kế bot của bạn (tối đa \").append(_limit).append(\")</td></tr>\");\n"
+  },
+  {
+    "start": 571,
+    "end": 572,
+    "old_sha256": "37fe24f466a7363e59b68ac39814c8af4912cc47a740d2b8506deeff1a8eee8f",
+    "text": "\t\t\thtml.append(\"</table><br><table width=560><tr><td width=80>Tên</td><td width=170>Nhánh nghề</td><td width=50>Cấp</td><td width=120>Trạng thái</td><td width=140></td></tr>\");\n"
+  },
+  {
+    "start": 582,
+    "end": 583,
+    "old_sha256": "41a1ebf48004cce1778be0a3afc053e3eb6141afbb86806e0f5321fc27af3a4d",
+    "text": "\t\t\tform(html, manager, editing, selectedClass);\n"
+  },
+  {
+    "start": 587,
+    "end": 588,
+    "old_sha256": "e8e045605f9d66aac12838cf92f934500052fb60c9f0c0ddf19a46925480c4f3",
+    "text": "\t\tprivate void form(StringBuilder html, LivingPopulationManager manager, CustomBots.Design d, int selectedClass)\n"
+  },
+  {
+    "start": 589,
+    "end": 596,
+    "old_sha256": "8ab55b6a7bace7e45fcc37f31bbdf41b367e0291fdcd8e3a8c04ebabb2b185aa",
+    "text": "\t\t\tfinal int chosen = d != null ? d.classId() : selectedClass;\n\t\t\tif (chosen < 0) {\n\t\t\t\thtml.append(\"<table width=560><tr><td><font color=LEVEL>Chọn nghề cuối cho bot</font><br>Bot sẽ học theo nhánh nghề này khi lên cấp.</td></tr>\");\n\t\t\t\tfor (int id=0; id<=118; id++) if (ClassPath.tier(id)==CustomBots.FINAL_TIER) html.append(\"<tr><td><a action=\\\"bypass \").append(COMMAND).append(\" choose \").append(id).append(\"\\\">\").append(ClassPath.name(id)).append(\"</a></td></tr>\");\n\t\t\t\thtml.append(\"</table>\");return;\n"
+  },
+  {
+    "start": 600,
+    "end": 606,
+    "old_sha256": "8526bca8f34c85c4a7d578d5eb8b02e3bb057530f7e40ef2cc9cd94319343bff",
+    "text": "\t\t\thtml.append(\"<table width=560><tr><td colspan=2><font color=\\\"LEVEL\\\">\").append((d == null) ? \"Thiết kế mới\" : (\"Edit \" + d.name() + \": chủng tộc, giới tính và nghề được khóa sau khi sinh; cấp khởi đầu chỉ áp dụng lúc sinh\")).append(\"</font></td></tr>\");\n\t\t\thtml.append(\"<tr><td width=200>Tên (1-16 chữ/số)</td><td width=360><edit var=name width=180></td></tr><tr><td>Nghề cuối</td><td>\").append(ClassPath.name(chosen)).append(\"</td></tr>\");\n\t\t\thtml.append(\"<tr><td>Giới tính</td><td><combobox width=80 height=17 var=sex list=\\\"\").append(list(List.of(\"m\", \"f\"), d==null ? null : (d.female() ? \"f\" : \"m\"))).append(\"\\\"></td></tr>\");\n\t\t\thtml.append(\"<tr><td>Mặt</td><td><combobox width=80 height=17 var=face list=\\\"\").append(list(List.of(\"0\", \"1\", \"2\"), d==null ? null : (String.valueOf(d.face())))).append(\"\\\"></td></tr>\");\n\t\t\thtml.append(\"<tr><td>Kiểu tóc</td><td><combobox width=80 height=17 var=hair list=\\\"\").append(list(List.of(\"0\", \"1\", \"2\"), d==null ? null : (String.valueOf(d.hairStyle())))).append(\"\\\"></td></tr>\");\n\t\t\thtml.append(\"<tr><td>Màu tóc</td><td><combobox width=80 height=17 var=color list=\\\"\").append(list(List.of(\"0\", \"1\", \"2\", \"3\"), d==null ? null : (String.valueOf(d.hairColor())))).append(\"\\\"></td></tr>\");\n\t\t\thtml.append(\"<tr><td>Ưu tiên Adena 0–100 (mặc định 50)</td><td><edit var=greed width=60></td></tr><tr><td>Thành xuất phát</td><td><combobox var=town width=150 list=\\\"\").append(list(towns, (d == null) ? null : (d.town().isEmpty() ? \"Starting_village\" : d.town().replace(' ', '_')))).append(\"\\\"></td></tr>\");\n\t\t\thtml.append(\"<tr><td>Cấp khởi đầu 1–80 (mặc định 1)</td><td><edit var=level width=60></td></tr><tr><td></td><td>\");\n\t\t\tfinal String fields = \" class=\" + chosen + \" sex=$sex face=$face hair=$hair color=$color greed=$greed town=$town level=$level\";\n"
+  },
+  {
+    "start": 608,
+    "end": 609,
+    "old_sha256": "054599924144e66383ed3e935296789bf361532162278d312d7b0f489a8cfaa8",
+    "text": "\t\t\t\thtml.append(\"<button value=\\\"Tạo bot\\\" action=\\\"bypass \").append(COMMAND).append(\" create name=$name\").append(fields).append(\"\\\" width=90 height=21 back=\\\"L2UI_ch3.smallbutton2_down\\\" fore=\\\"L2UI_ch3.smallbutton2\\\">\");\n"
+  },
+  {
+    "start": 612,
+    "end": 613,
+    "old_sha256": "8d3a70e5cffe79d92dac496d0a96db6a668b2e685bf5c2a92b898388eb9ecfdc",
+    "text": "\t\t\t\thtml.append(\"<button value=\\\"Lưu\\\" action=\\\"bypass \").append(COMMAND).append(\" save \").append(d.name()).append(\" name=$name\").append(fields).append(\"\\\" width=90 height=21 back=\\\"L2UI_ch3.smallbutton2_down\\\" fore=\\\"L2UI_ch3.smallbutton2\\\">\");\n"
+  },
+  {
+    "start": 614,
+    "end": 615,
+    "old_sha256": "12a15e983bf5f779974cfc3ba148f35181e4782674b47bc9812cbb33b31744ea",
+    "text": "\t\t\thtml.append(\"</td></tr><tr><td colspan=2>Để trống tên, ưu tiên Adena hoặc cấp để giữ giá trị cũ khi sửa, hoặc dùng mặc định khi tạo. Bot sống cùng các bot khác, được tính trong tổng số bot của server, chết rồi trở lại và không tự nghỉ hưu.</td></tr></table>\");\n"
+  },
+  {
+    "start": 724,
+    "end": 725,
+    "old_sha256": "3547df7251f0fc08a0c025544a6f2aade5ab152ae1ab794e946a013664e9bc64",
+    "text": "\t\t\tfinal StringBuilder html = new StringBuilder(\"<html><body><br><center><table width=560><tr><td><font color=\\\"LEVEL\\\">Work Orders</font> - how each B grade or better piece can be had on this server</td></tr><tr><td>\");\n"
+  },
+  {
+    "start": 755,
+    "end": 756,
+    "old_sha256": "542a8627d5de1e261f9edab88e173fe3a9e506e0b3bc380b515a906acf095567",
+    "text": "\t\t\thtml.append(\"<table width=560><tr><td width=250>\").append(GRADES[grade]).append(\" grade: \").append(entries.size()).append(\" pieces</td><td width=360>Best of each kind</td></tr>\");\n"
+  },
+  {
+    "start": 780,
+    "end": 781,
+    "old_sha256": "cd3fabf2e382e8679d3ba9819c25c3c9924eedc02e6048ab901fae8ec3597b95",
+    "text": "\t\t\thtml.append(\"<table width=560><tr><td><font color=\\\"LEVEL\\\">\").append(clean(entry.name())).append(\"</font> (\").append(entry.grade() > 0 ? GRADES[entry.grade()] + \" grade\" : \"recipe\").append(\")</td></tr>\");\n"
+  },
+  {
+    "start": 1125,
+    "end": 1127,
+    "old_sha256": "62353ed0a9058e7fe04428ff096fbdddbde45850bf5dd1bcf572edca597a74e1",
+    "text": "\t\t\t// Bot tùy chỉnh: \".livingpop create name=.. class=.. [race= sex=m|f face= hair= color= greed= town= level=]\", \"edit <name> key=value ...\",\n\t\t\t// \"list\", \"on <name>\", \"off <name>\", \"delete <name>\" (the control panel's Bot tùy chỉnh page and the board use the same rules).\n"
+  }
+]

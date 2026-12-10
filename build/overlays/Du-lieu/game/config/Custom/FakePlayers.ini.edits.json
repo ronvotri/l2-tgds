@@ -1,19 +1,19 @@
 [
   {
-    "start": 33,
-    "end": 34,
+    "start": 35,
+    "end": 36,
     "old_sha256": "3c24c4f0c56370615c5ab1d25710bf2c023def3110a8ea1919c12136f774129a",
     "text": "FakePlayerTownCrowd = True\n"
   },
   {
-    "start": 303,
-    "end": 304,
+    "start": 305,
+    "end": 306,
     "old_sha256": "4341741e2ca99fa5629acac38f0ec0bb4b92a2365abfc72978d07d74dea496f5",
     "text": "FakePlayerTradeChat = True\n"
   },
   {
-    "start": 471,
-    "end": 471,
+    "start": 473,
+    "end": 473,
     "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "text": "\nFakePlayerPartyLootToPlayers = False\n"
   }

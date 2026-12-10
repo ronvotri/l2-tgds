@@ -1,0 +1,14 @@
+[
+  {
+    "start": 327,
+    "end": 328,
+    "old_sha256": "2fa9c78a169f1ab5ec8232c8f74b95dd4ef5e1313f5577fc6adf4a5717cc2bb6",
+    "text": "\t\t\t\t\t\t\t\t\thtmltext = \"<html><body>Tôi xin lỗi. Tôi chỉ giúp những chiến binh. Xin hãy đến chỗ Newbie Helper khác có thể giúp anh.</body></html>\";\n"
+  },
+  {
+    "start": 337,
+    "end": 338,
+    "old_sha256": "61ac2167bad71671680990ee302e112af334b191617862a42674cc0c7df5f012",
+    "text": "\t\t\t\t\t\t\t\t\thtmltext = \"<html><body>Tôi xin lỗi. Tôi chỉ giúp những người thần bí. Xin hãy đến chỗ Newbie Helper khác có thể giúp anh.</body></html>\";\n"
+  }
+]

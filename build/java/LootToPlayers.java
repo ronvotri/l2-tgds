@@ -16,6 +16,7 @@ import org.l2jmobius.gameserver.model.actor.Creature;
 import org.l2jmobius.gameserver.model.actor.Player;
 import org.l2jmobius.gameserver.model.groups.Party;
 import org.l2jmobius.gameserver.model.groups.PartyDistributionType;
+import org.l2jmobius.gameserver.modules.ModuleLoot;
 import org.l2jmobius.gameserver.model.item.instance.Item;
 import org.l2jmobius.gameserver.util.LocationUtil;
 
@@ -38,12 +39,13 @@ public final class LootToPlayers {
         return human&&bot;
     }
     public static boolean eligible(boolean nativeResult,Party party,Player p) {
-        return applies(party)?p!=null&&!p.isDead()&&!ai(p):nativeResult;
+        return applies(party)?nativeResult&&p!=null&&!p.isDead()&&!ai(p):nativeResult;
     }
     private static List<Player> candidates(Party party,int itemId,int count,Creature source) {
         List<Player> out=new ArrayList<>();
         for(Player p:party.getMembers()) {
             if(p==null||ai(p)||p.isDead()||!LocationUtil.checkIfInRange(PlayerConfig.ALT_PARTY_RANGE,source,p,true))continue;
+            if(!ModuleLoot.mayShare(p,party,itemId,true))continue;
             if(itemId!=57) {
                 var template=ItemData.getInstance().getTemplate(itemId);
                 if(template==null||!p.getInventory().validateCapacityByItemId(itemId)||!p.getInventory().validateWeight((long)template.getWeight()*Math.max(1,count)))continue;
