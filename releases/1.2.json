@@ -1,0 +1,155 @@
+{
+  "release": "1.2",
+  "base_release": "1.0",
+  "upstream_version": "v0.5.19",
+  "baseline_archive_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
+  "cumulative": true,
+  "includes_releases": [
+    "1.0.1",
+    "1.0.2",
+    "1.0.3",
+    "1.0.31",
+    "1.0.32",
+    "1.0.33",
+    "1.0.34",
+    "1.0.4",
+    "1.0.4.1",
+    "1.0.5",
+    "1.0.6",
+    "1.0.7",
+    "1.0.8",
+    "1.0.8.1",
+    "1.0.9",
+    "1.1",
+    "1.2"
+  ],
+  "supported_upgrade_from": [
+    "1.0",
+    "1.0.1",
+    "1.0.2",
+    "1.0.3",
+    "1.0.31",
+    "1.0.32",
+    "1.0.33",
+    "1.0.34",
+    "1.0.4",
+    "1.0.4.1",
+    "1.0.5",
+    "1.0.6",
+    "1.0.7",
+    "1.0.8",
+    "1.0.8.1",
+    "1.0.9",
+    "1.1",
+    "1.2"
+  ],
+  "supported_server_versions": [
+    "v0.4.5",
+    "v0.4.6",
+    "v0.4.7",
+    "v0.4.9",
+    "v0.4.10",
+    "v0.5.2",
+    "v0.5.3",
+    "v0.5.6",
+    "v0.5.7",
+    "v0.5.8",
+    "v0.5.9",
+    "v0.5.10",
+    "v0.5.11",
+    "v0.5.12",
+    "v0.5.13",
+    "v0.5.15",
+    "v0.5.19"
+  ],
+  "revision": "living-worlds-0519-vi-20261211",
+  "published_date": "2026-12-11",
+  "artifact": "L2-VietHoa-Patch-1.0-len-1.2.zip",
+  "bytes": 15434291,
+  "sha256": "5627d6a45ba7e2f45ff405e663db7cfeecd9705b238da7f54f88c0b94186311e",
+  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.2-build-19/L2-VietHoa-Patch-1.0-len-1.2.zip",
+  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.2-build-19",
+  "source_commit": "2c1f39d759f3b9f4000de02c29c7f03b3ca4a3fd",
+  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/48612807552",
+  "game_server_sha256": "432d54dc462bd2c6794cc40ae600a511b6304c58a9bf785cf781c991e1b5a741",
+  "payload_files": 644,
+  "full_script_compile": true,
+  "native_tests": {
+    "BuildSmoke": {
+      "passed": true
+    },
+    "LootPolicySmoke": {
+      "passed": true,
+      "native_inventory_cases": 25,
+      "phantom_and_living": true,
+      "all_modes_and_spoil": true,
+      "adena_and_no_receiver": true,
+      "off_restores_native": true
+    },
+    "BuffDurationSmoke": {
+      "passed": true,
+      "native_skill_checks": 9,
+      "error": ""
+    },
+    "SagaSpawnSmoke": {
+      "passed": true,
+      "saga_quests": 31,
+      "cases": 527,
+      "error": ""
+    },
+    "ShotCycleSmoke": {
+      "passed": true,
+      "grade_kind_combinations": 15,
+      "native_repeat_cycles": 150,
+      "error": ""
+    },
+    "SubclassSmoke": {
+      "passed": true,
+      "native_cases": 8,
+      "error": ""
+    },
+    "SubclassFlowSmoke": {
+      "passed": true,
+      "class_matrix": 62,
+      "packet_flows": 2,
+      "error": ""
+    },
+    "ShotFlowSmoke": {
+      "passed": true,
+      "casts": 50,
+      "error": ""
+    },
+    "CustomBotsFlowSmoke": {
+      "passed": true,
+      "design_cases": 93,
+      "error": ""
+    },
+    "PartyDeathSmoke": {
+      "passed": true,
+      "native_cases": 5,
+      "error": ""
+    },
+    "Update12Smoke": {
+      "passed": true,
+      "native_cases": 26,
+      "error": ""
+    },
+    "RecorderFilterSmoke": {
+      "passed": true,
+      "native_cases": 10,
+      "error": ""
+    }
+  },
+  "buff_default_minutes": 120,
+  "recorder_enabled_by_default": false,
+  "client_gameplay_tested": false,
+  "main_protected": 861,
+  "main_save_files_unchanged": 441,
+  "demo_save_files_unchanged": 437,
+  "limitations": [
+    "Client gameplay and long soak not run",
+    "Classic client and standalone launcher separate",
+    "Reported auto bless/Subclass incidents not independently reproduced",
+    "Old-database raid SQL from .15 not automatically applied"
+  ]
+}

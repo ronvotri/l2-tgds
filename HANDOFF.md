@@ -1,5 +1,9 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## 1.2 / v0.5.19 — 11/12/2026
+
+[Patch tích lũy](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.2-build-19) · [Log đầy đủ](releases/LOG-1.2.txt) · [QA và phạm vi](docs/RELEASE-SHARE-1.2.md). Build19/run48612807552 đã build/publish thành công từ `2c1f39d759f3b9f4000de02c29c7f03b3ca4a3fd`; asset GitHub khớp digest/size ZIP local, không tải lại ZIP. 644 payload, SHA256 `5627d6a45ba7e2f45ff405e663db7cfeecd9705b238da7f54f88c0b94186311e`. Gộp .16–.19, giữ các sửa1.1 và save/config/model/buff120; Recorder tắt mặc định. Rebase97 trang Việt, UI/module và165 native core entries; nhặt hộ giữ ModuleLoot deny, AI grounding dùng trang Việt thực giao. Native loot25, update26, recorder10, buff9, Saga31/527, shots150+50 cast, Subclass8/62/2, custom bot93, party death5 đều qua. Main861 protected hashes và441 tệp save, demo437 tệp save giữ nguyên qua backup/cài; nguồn riêng v0.5.19-vi. Cả hai vẫn đóng như trước lượt cài. Windows full compile/CMD/PS5.1/installer/cap95-vs-custom/rollback qua. Không coi đây là client gameplay/soak hoặc xác nhận ca bless/Subclass người báo đã hết. Một full1.0 + một patch1.2; các ZIP/hash cũ giữ nguyên.
+
 ## Kiểm tra mới 11/12/2026 — upstream v0.5.19
 
 [Kết quả feed/ZIP và các điểm cần gộp](docs/RESEARCH-LW-0.5.19.md): đã xác minh bốn patch .16–.19; ZIP .19 10.066.981 byte/CRC qua,179 tệp native đổi/mới và165 mục core khác so với nền1.1. Combat Recorder mới mặc định tắt. Source lock/game/save vẫn ở1.1/v0.5.15; chưa công bố tích hợp. Nghiên cứu .16–.18 bên dưới giữ làm lịch sử và gate chi tiết.

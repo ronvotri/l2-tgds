@@ -1,7 +1,7 @@
 {
-  "release": "1.1",
+  "release": "1.2",
   "base_release": "1.0",
-  "upstream_version": "v0.5.15",
+  "upstream_version": "v0.5.19",
   "baseline_archive_sha256": "5d4618000ea00cc59d8ddd779a5905536e0e72b33805c576a624f5a6e624c2e5",
   "cumulative": true,
   "includes_releases": [
@@ -20,7 +20,8 @@
     "1.0.8",
     "1.0.8.1",
     "1.0.9",
-    "1.1"
+    "1.1",
+    "1.2"
   ],
   "supported_upgrade_from": [
     "1.0",
@@ -39,7 +40,8 @@
     "1.0.8",
     "1.0.8.1",
     "1.0.9",
-    "1.1"
+    "1.1",
+    "1.2"
   ],
   "supported_server_versions": [
     "v0.4.5",
@@ -57,19 +59,20 @@
     "v0.5.11",
     "v0.5.12",
     "v0.5.13",
-    "v0.5.15"
+    "v0.5.15",
+    "v0.5.19"
   ],
-  "revision": "living-worlds-0515-vi-20261205",
-  "published_date": "2026-12-06",
-  "artifact": "L2-VietHoa-Patch-1.0-len-1.1.zip",
-  "bytes": 14919355,
-  "sha256": "39b8e39815b3ebe204035316e8a0ce62543f12187811c5ad7c12510783a5d32f",
-  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.1-build-15/L2-VietHoa-Patch-1.0-len-1.1.zip",
-  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.1-build-15",
-  "source_commit": "7395a43ffdcbbf9a137a3e64e0d53c2613b4d551",
-  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/47595882439",
-  "game_server_sha256": "d6270a2bb93b856d0a1f0a5f1a912a4bebe0272a8aa3c192e2f9557f3ac726a5",
-  "payload_files": 387,
+  "revision": "living-worlds-0519-vi-20261211",
+  "published_date": "2026-12-11",
+  "artifact": "L2-VietHoa-Patch-1.0-len-1.2.zip",
+  "bytes": 15434291,
+  "sha256": "5627d6a45ba7e2f45ff405e663db7cfeecd9705b238da7f54f88c0b94186311e",
+  "download_url": "https://github.com/ronvotri/l2-tgds/releases/download/vi-1.2-build-19/L2-VietHoa-Patch-1.0-len-1.2.zip",
+  "release_url": "https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.2-build-19",
+  "source_commit": "2c1f39d759f3b9f4000de02c29c7f03b3ca4a3fd",
+  "workflow_run": "https://github.com/ronvotri/l2-tgds/actions/runs/48612807552",
+  "game_server_sha256": "432d54dc462bd2c6794cc40ae600a511b6304c58a9bf785cf781c991e1b5a741",
+  "payload_files": 644,
   "full_script_compile": true,
   "native_tests": {
     "BuildSmoke": {
@@ -77,7 +80,7 @@
     },
     "LootPolicySmoke": {
       "passed": true,
-      "native_inventory_cases": 23,
+      "native_inventory_cases": 25,
       "phantom_and_living": true,
       "all_modes_and_spoil": true,
       "adena_and_no_receiver": true,
@@ -125,21 +128,28 @@
       "passed": true,
       "native_cases": 5,
       "error": ""
+    },
+    "Update12Smoke": {
+      "passed": true,
+      "native_cases": 26,
+      "error": ""
+    },
+    "RecorderFilterSmoke": {
+      "passed": true,
+      "native_cases": 10,
+      "error": ""
     }
   },
   "buff_default_minutes": 120,
+  "recorder_enabled_by_default": false,
   "client_gameplay_tested": false,
-  "real_model_test": {
-    "model": "gemma3:12b",
-    "isolated_memory": true,
-    "party_agreement_tag": true,
-    "assist_tag": true,
-    "client_invite_not_tested": true
-  },
+  "main_protected": 861,
+  "main_save_files_unchanged": 441,
+  "demo_save_files_unchanged": 437,
   "limitations": [
-    "Reported bless/Subclass incidents not reproduced",
-    "No client gameplay or long soak",
-    "Official standalone launcher and Classic assets not included",
-    "Four upstream old-database raid coordinate migrations not automatically applied"
+    "Client gameplay and long soak not run",
+    "Classic client and standalone launcher separate",
+    "Reported auto bless/Subclass incidents not independently reproduced",
+    "Old-database raid SQL from .15 not automatically applied"
   ]
 }

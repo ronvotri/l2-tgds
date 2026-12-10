@@ -1,6 +1,6 @@
 # Gộp Việt hóa 1.2 / Living Worlds v0.5.19
 
-Chủ dự án chốt1.2 ngày11/12/2026, yêu cầu giữ save/các sửa cũ và log đầy đủ. [Log cho người chơi](../releases/LOG-1.2.txt). Trạng thái hiện tại: ứng viên, chưa phát hành hoặc cài vào main/demo.
+Chủ dự án chốt1.2 ngày11/12/2026, yêu cầu giữ save/các sửa cũ và log đầy đủ. [Log cho người chơi](../releases/LOG-1.2.txt). Trạng thái: đã phát hành1.2 build19 và cài main/demo qua backup; digest/size asset khớp ZIP local.
 
 ## Nguồn và gộp dữ liệu
 
@@ -21,10 +21,14 @@ Update12Smoke26 ca: accuracy880/1000 ở độ chính xác ngang nhau, sàn275/t
 
 RecorderFilterSmoke10 ca dùng đúng source module trong test script loader: default off không tạo thư mục; lọc client rỗng/phantom; ID không theo tên; state không có tên/account fixture; quota dừng capture và native writer không mở thêm file khi hết chỗ. Writer/thread/files chỉ trong thế giới thử, không bật module trên game người chơi. Source copy thử được xóa sau smoke để không trùng class khi full compile.
 
-Full compile, Windows CMD/PS5.1, XML/locale, brain routes, installer/repeat/drift/downgrade/rollback và cap config migration đang chạy local/CI; chỉ ghi PASS khi có report thật. Native safety tests không thay việc chơi client hay soak dài. Các ca bless/Subclass người báo chưa tái hiện vẫn theo dõi kỹ thuật, không đưa thành thành quả đã sửa trong log.
+Full compile, Windows CMD/PS5.1, XML/locale, brain routes, installer/repeat/drift/downgrade/rollback và cap config migration đã qua local và Windows CI18/19. Dữ liệu quest cuối chỉ đổi một knowledge payload; local xác minh delta/brain và giữ bằng chứng binary/UI/installer không đổi, Windows CI18/19 chạy lại toàn bộ từ nguồn sạch. Native safety tests không thay việc chơi client hay soak dài. Các ca bless/Subclass người báo chưa tái hiện vẫn theo dõi kỹ thuật, không đưa thành thành quả đã sửa trong log.
 
 ## Phạm vi
 
 Server/Interlude đang chia sẻ; không thay bằng standalone launcher hoặc Classic client khác. Recorder giữ tắt, không thu/gửi dữ liệu người chơi tự động. Không reset save/quest hoặc tự mở database LAN. Chưa chạy bốn câu SQL vị trí raid từ .15; log1.2 không nhận các thay đổi đó là đã áp vào DB cũ.
 
 Chỉ sau khi artifact/QA/CI qua mới cập nhật metadata release. Cài main/demo cần xác minh dịch vụ đóng đúng cách, backup/đọc lại archive và so save hash trước/sau. Giữ mọi ZIP/checksum cũ.
+
+## Phát hành và cài đặt đã xác minh
+
+[Release1.2 build19](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.2-build-19), [Actions](https://github.com/ronvotri/l2-tgds/actions/runs/48612807552). SHA256 `5627d6a45ba7e2f45ff405e663db7cfeecd9705b238da7f54f88c0b94186311e`, 15434291 byte. Main861 protected hashes,441 tệp save và demo437 tệp save giữ nguyên; RecorderFalse ở cả hai. Snapshot trước gộp1.1 và backup delta quest-data được giữ. Bản ứng viên chưa công bố được lưu lịch sử riêng; không thay ZIP công khai cũ.
