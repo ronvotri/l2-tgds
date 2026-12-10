@@ -1,5 +1,9 @@
 # HANDOFF — L2-TGDS / Living Worlds
 
+## Kiểm tra mới 11/12/2026 — upstream v0.5.19
+
+[Kết quả feed/ZIP và các điểm cần gộp](docs/RESEARCH-LW-0.5.19.md): đã xác minh bốn patch .16–.19; ZIP .19 10.066.981 byte/CRC qua,179 tệp native đổi/mới và165 mục core khác so với nền1.1. Combat Recorder mới mặc định tắt. Source lock/game/save vẫn ở1.1/v0.5.15; chưa công bố tích hợp. Nghiên cứu .16–.18 bên dưới giữ làm lịch sử và gate chi tiết.
+
 ## Nghiên cứu 10/12/2026 — v0.5.16–v0.5.18 [UPSTREAM / NOT RUN]
 [Đối chiếu/QA](docs/RESEARCH-LW-0.5.16-0.5.18.md) · [Issue #22](https://github.com/ronvotri/l2-tgds/issues/22). Mốc đã kiểm tra vẫn 1.1 / v0.5.15 build15, 387 payload; releases/latest.json và source lock là mốc hiện hành, latest-build.json cũ. Nâng thẳng .18 sau khi xác minh đủ .16/.17 payload. .18 giới hạn Soulshot skill power về whitelist retail, bỏ broad doubling của .17; giữ thay đổi hit rate, debuff cap 25→95 (custom giữ), shield block/Skill Mastery theo native diff. Bot gear đúng nghề, Heal/whisper/stalls, 38 repeatable quest, ClassChangeAtMaster OFF, BridgeWeapon removal, attack freely adds. Merge INI/UI/HTML Việt, giữ các sửa 1.1 và regression shots, party death, custom bot, Saga, loot, AI, config/buff120. DB loopback đổi với launcher kế tiếp; Classic client assets chưa có. Chưa kiểm tra ZIP/feed hoặc build. Không đổi metadata/số share; 1.2 chỉ là đề xuất. Cumulative full1.0 và log đầy đủ theo AGENTS.md.
 
