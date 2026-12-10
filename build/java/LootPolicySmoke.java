@@ -48,6 +48,15 @@ public class LootPolicySmoke extends Script {
    }
    int coins=count(human,57);Item adena=ItemManager.createItem(ItemProcessType.LOOT,57,101,bot);loose.add(adena);party.distributeItem(bot,adena);cases++;
    check(count(human,57)==coins+101&&count(bot,57)==0,"Adena split real inventory");
+   java.util.concurrent.atomic.AtomicBoolean denied=new java.util.concurrent.atomic.AtomicBoolean(true);
+   Constructor<org.l2jmobius.gameserver.modules.ModuleLoot> moduleCtor=org.l2jmobius.gameserver.modules.ModuleLoot.class.getDeclaredConstructor(org.l2jmobius.gameserver.modules.ModuleHandles.class);moduleCtor.setAccessible(true);
+   org.l2jmobius.gameserver.modules.ModuleLoot module=moduleCtor.newInstance(new org.l2jmobius.gameserver.modules.ModuleHandles("LootPolicySmoke"));
+   module.onLootShare((receiver,team,id)->denied.get()&&receiver==human?Boolean.FALSE:null);
+   for(int id:new int[]{17,57}){
+    int before=count(human,id);Item blocked=ItemManager.createItem(ItemProcessType.LOOT,id,7,bot);loose.add(blocked);party.distributeItem(bot,blocked);
+    check(blocked.isSpawned()&&blocked.getCount()==7&&count(human,id)==before&&count(bot,id)==0,"Module denial ignored for "+id);blocked.decayMe();cases++;
+   }
+   denied.set(false);
    human.setXYZ(5000,0,-3000);Item far=ItemManager.createItem(ItemProcessType.LOOT,17,7,bot);loose.add(far);party.distributeItem(bot,far);cases++;
    check(far.isSpawned()&&far.getCount()==7&&count(bot,17)==0,"No receiver: restored ground item");far.decayMe();
    human.setXYZ(0,0,-3000);enabled.setBoolean(null,false);field(Party.class,"_distributionType").set(party,PartyDistributionType.FINDERS_KEEPERS);

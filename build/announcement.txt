@@ -1,7 +1,54 @@
-🎮 L2 Việt hóa 1.1
-• Gộp Living Worlds v0.5.14 và v0.5.15.
-• Sửa tạo bot tùy chỉnh báo “Unknown class $cls”, bố cục biểu mẫu và lỗi 404 khi lưu cấu hình bot.
-• Bot chết trong nhóm tiếp tục chờ hồi sinh khi chủ nhóm còn online, không tự rời sau một phút.
-• Việt hóa câu trả lời dự phòng khi AI không trả lời; bổ sung hướng dẫn xin PT và tạo bot.
-• Giữ save, AI gemma3:12b, cấu hình riêng và buff 120 phút. Full 1.0 + một patch 1.1.
-Chưa xác nhận hết lỗi bless/Subclass của người báo; không ghi các mục này là đã sửa.
+🎮 L2 VIỆT HÓA 1.2 — LIVING WORLDS v0.5.19
+Gộp các cập nhật v0.5.16, v0.5.17, hotfix v0.5.18 và v0.5.19 vào một patch tích lũy từ full 1.0.
+
+BOT HỒI MÁU, TRÒ CHUYỆN VÀ NGOẠI HÌNH
+• Cleric dưới cấp 40, gồm cả nhân vật .alt, dùng Heal cho sát thương thông thường và dành Battle Heal cho tình huống khẩn cấp.
+• Living bot nhận và trả lời tin nhắn riêng cả khi EnableFakePlayers đang tắt.
+• Hình nhân bán hàng sao chép đúng ngoại hình, trang bị và huy hiệu bang của bot, tránh cùng một bot xuất hiện với hai bộ đồ khác nhau ở hai thành.
+
+TRANG BỊ VÀ CHUYỂN NGHỀ CỦA BOT
+• Bot chọn, mua và bán vũ khí, giáp, trang sức theo nghề, cấp trang bị và số Adena thực có; lên kế hoạch về thành phù hợp túi tiền.
+• Phiếu Miss Queen chỉ được dùng khi món vũ khí đổi được mạnh hơn; bot đang tay không có thể mua vũ khí tạm rẻ hợp lý khi gần lên grade mới.
+• Bot dưới cấp 20 ưu tiên các nhiệm vụ tân thủ thưởng shots.
+• Sửa bot cận chiến cầm cung sai nghề: bot theo nhánh cung dùng cung, Treasure Hunter/Plainswalker/Abyss Walker dùng dao găm. Bot đang cầm sai sẽ đổi trong lần về thành tiếp theo.
+• Miss Queen không còn cung cấp Traveler's Long Bow, và bot không chọn món này nữa.
+• Thêm tùy chọn ClassChangeAtMaster trong cấu hình Living Population, mặc định tắt. Khi bật cùng ClassChanges, bot đủ cấp 20/40/76 tới Class Master để chuyển nghề, bỏ qua quest chuyển nghề; vẫn nhận phiếu Shadow nhưng không nhận phần thưởng riêng của quest bị bỏ qua.
+
+CHIẾN ĐẤU VÀ RAID
+• Điều chỉnh tỉ lệ đánh trúng: accuracy và evasion ngang nhau đạt 88%; mức thấp nhất khoảng 28%.
+• Soulshot tăng power của các skill vật lý thuộc nhóm retail Interlude hỗ trợ, như Power Strike, Triple Slash, Power Shot, Stun Attack và Hammer Crush. Gộp hotfix .18 để tránh nhân power tràn sang các skill khác hoặc làm skill quái/raid mạnh ngoài ý muốn.
+• Trần xác suất hiệu ứng bất lợi mặc định tăng từ 25% lên 95%; xác suất thực tế vẫn phụ thuộc kỹ năng và điều kiện. Giá trị người chơi tự chỉnh được giữ khi cập nhật.
+• Khiên chặn tên với tỉ lệ bằng 2,5 lần mức chặn thông thường; sửa Skill Mastery hoạt động.
+• Trong raid, lệnh attack freely cho bot phân tán đánh các lính phụ, xử lý healer của địch sau và đánh boss sau khi dọn adds. Có thể đổi ưu tiên bằng lệnh khác như focus boss.
+
+NHIỆM VỤ, THẾ GIỚI VÀ CỬA HÀNG
+• Hệ số vật phẩm quest áp dụng thêm cho đồ rơi từ quái trong 38 nhiệm vụ farm lặp lại; các nhiệm vụ yêu cầu đếm chính xác giữ cách tính riêng.
+• Tutorial không tiếp tục rơi Blue Gemstone sau khi đã nộp; Newbie Helper nhận viên còn thừa.
+• Bỏ liên kết quay về danh sách bị lặp trong sách Tutorial.
+• Gộp chỉnh sửa hội thoại ở khu vực khởi đầu, Tutorial, Newbie Guide và Miss Queen. Bản Việt hóa đồng bộ lại liên kết Tutorial và các thông tin giá, SP, cấp nhận phép hỗ trợ theo dữ liệu mới.
+• Đồng bộ dữ liệu hướng dẫn quest của AI theo hội thoại Việt đã cập nhật, gồm thông tin hỗ trợ tân thủ trong Tutorial.
+• Quái không có hướng cố định sẽ quay ngẫu nhiên khi sinh ra; vị trí hồi sinh trong vùng được giãn ra để tránh tụ thành một chỗ.
+• Zweihander và các vũ khí cùng nhóm trước đây bị thiếu được bán tại cửa hàng vũ khí cấp hai.
+• Chức năng tìm vũ khí bị nguyền hiển thị vị trí người cầm kể cả khi người cầm là Living bot.
+
+GIAO DIỆN VÀ CẤU HÌNH
+• Cửa sổ thông tin quái dùng thanh HP/MP rõ hơn, số nằm riêng cạnh thanh và các chỉ số được căn theo cột.
+• Herb có hình trong danh sách đồ rơi; sửa biểu tượng kiếm hai tay Shadow trong bảng cấu hình.
+• Sửa thẻ bot cấp cao để biểu tượng trang bị không che tên; bỏ mục Your party thừa trong bảng điều khiển.
+• Việt hóa thiết lập chuyển nghề mới và bổ sung hướng dẫn trong .lenhgame về hồi máu, đánh raid, Class Master và Combat Recorder.
+
+COMBAT RECORDER — GHI DỮ LIỆU CHIẾN ĐẤU
+• Thêm module Combat Recorder, mặc định tắt, ghi cách người chơi dùng skill, bình, chọn mục tiêu, di chuyển và kết quả giao chiến để làm dữ liệu huấn luyện bot về sau.
+• Để dùng: đặt Enabled=True trong game/modules/combat-recorder/config/module.ini rồi khởi động lại server. Dữ liệu được lưu tại game/log/combat-recordings dưới dạng jsonl.gz.
+• Không ghi bot, nhân vật autopilot, companion hoặc nhân vật bán hàng offline; không ghi tên tài khoản, tên nhân vật hay nội dung chat.
+• Mỗi tệp tối đa khoảng 25 MB; ghi tạm dừng khi thư mục đạt 500 MB. Dọn các tệp ghi để có thể tiếp tục. Giữ recorder-id.txt tại máy, không gửi kèm bản ghi.
+
+MODULE VÀ CÁC SỬA CŨ
+• Bổ sung API cho module chỉnh đóng góp bang, người được chia đồ trong nhóm, spawn/điểm dịch chuyển, phần thưởng quest, hiệu ứng vũ khí và danh sách dye.
+• Sửa tương thích tính năng nhặt hộ với luật chia đồ mới của module: khi module chặn người nhận, vật phẩm vẫn được giữ lại thay vì bị chuyển sai hoặc mất.
+• Giữ các sửa tạo bot tùy chỉnh, lỗi lưu cấu hình 404, bot chết chờ hồi sinh trong nhóm, Saga/Iron, menu chẩn đoán Subclass/SS/BSS, GM, wiki, lệnh bot, thú và chế tạo.
+
+CẬP NHẬT
+• Giữ save, tài khoản, nhân vật, bot, thú, bộ nhớ AI, model gemma3:12b, cấu hình riêng và quyền GM.
+• Giữ thời lượng buff/Dance/Sing mặc định 120 phút.
+• Chỉ cần full 1.0 và một patch 1.2; không phải cài lần lượt các patch cũ. Trình cài sao lưu các tệp được thay và gộp cấu hình.

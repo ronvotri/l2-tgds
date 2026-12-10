@@ -301,7 +301,7 @@
   },
   "game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior",
     "entry": "game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java",
     "base_sha256": "4fbb79b3b0807fc07960b449f36c3f64c1a3846da07b982dc19dc1c13268d86e",
     "edits": "overlays/Du-lieu/game/data/scripts/handlers/bypass/communityboard/DropSearchBoard.java.edits.json",
@@ -339,10 +339,10 @@
     "kind": "patch",
     "source": "patch",
     "entry": "game/data/scripts/handlers/bypass/npc/NpcViewMod.java",
-    "base_sha256": "6a05ece0a8a11c519b5e089d3b99d1608375262caaf810db1e08699b52f37a61",
+    "base_sha256": "4c018a08642730248eea863b2fc7154de065427c23698ae52cd03be9f8857980",
     "edits": "overlays/Du-lieu/game/data/scripts/handlers/bypass/npc/NpcViewMod.java.edits.json",
     "newline": "crlf",
-    "sha256": "e2f89a06c1ee9f4f9230477867af9beda8d92e7d68d151b77a94943fa1a25025"
+    "sha256": "45303f9571d12a78da6ff1cbef66aa187d5daace977e5b5a09fbf0e62bb89ac8"
   },
   "game/data/scripts/handlers/bypass/npc/Observation.java": {
     "kind": "patch",
@@ -932,7 +932,7 @@
   },
   "game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior",
     "entry": "game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java",
     "base_sha256": "86b4577317fca8c2d3bafcfa86b053c31f129f978a7b3e08a61ec5c3d5b70f4d",
     "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00335_TheSongOfTheHunter/Q00335_TheSongOfTheHunter.java.edits.json",
@@ -941,7 +941,7 @@
   },
   "game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior",
     "entry": "game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java",
     "base_sha256": "41a122d5f5f6b3243ab28d8ad2f0e61f0ee7b006ed144fd632588efa8ea7fc71",
     "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00663_SeductiveWhispers/Q00663_SeductiveWhispers.java.edits.json",
@@ -950,12 +950,12 @@
   },
   "game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java": {
     "kind": "patch",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java",
-    "base_sha256": "f75cf2f0325915bad86aa4b2d435e4534c808d31e01886394ad0be61a32ea7fe",
-    "edits": "fixtures/Du-lieu/game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java.edits.json",
+    "base_sha256": "7051971d098002d0af4a59fe3d3f37fe19436d51bc2100dc0f2cd13c89c4d608",
+    "edits": "overlays/Du-lieu/game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java.edits.json",
     "newline": "crlf",
-    "sha256": "2d22c24800e7dc7391df793651d7c3ca82fcc8c1edae57d870fd23c32e89111a"
+    "sha256": "4b8c210a1e5330b0e05673ab53bd8dd619e02b5b3cbc0c88856efa0c6f9a7f43"
   },
   "game/modules/taming/config/module.ini": {
     "kind": "text",
@@ -1199,7 +1199,7 @@
   },
   "game/data/scripts/quests/AbstractSagaQuest.java": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior",
     "entry": "game/data/scripts/quests/AbstractSagaQuest.java",
     "base_sha256": "0f2cd2e9671b03c56e612c79e8fb4366670946b283f0d6d4c2ce4acd4bc36c03",
     "edits": "overlays/Du-lieu/game/data/scripts/quests/AbstractSagaQuest.java.edits.json",

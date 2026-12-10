@@ -15,9 +15,12 @@ def smoke(out):
  import uuid
  dbdir=runtime/'mariadb'/('ci-data-'+uuid.uuid4().hex[:10]);assert not dbdir.exists(),'Fresh isolated DB required'
  dbdir.parent.mkdir(exist_ok=True);dbport,gameport,loginport,linkport=port(),port(),port(),port()
- for name in ['LootPolicySmoke','BuffDurationSmoke','SagaSpawnSmoke','ShotCycleSmoke','SubclassSmoke','SubclassFlowSmoke','ShotFlowSmoke','CustomBotsFlowSmoke','PartyDeathSmoke','BuildSmoke']:
+ for name in ['LootPolicySmoke','BuffDurationSmoke','SagaSpawnSmoke','ShotCycleSmoke','SubclassSmoke','SubclassFlowSmoke','ShotFlowSmoke','CustomBotsFlowSmoke','PartyDeathSmoke','Update12Smoke','RecorderFilterSmoke','BuildSmoke']:
   b.write(runtime/'game/data/scripts/custom'/name/(name+'.java'),(b.DATA/'java'/(name+'.java')).read_bytes())
   (runtime/'game/log'/(name+'.json')).unlink(missing_ok=True)
+ # Test the delivered recorder source with synthetic actors while its real module remains off.
+ src=runtime/'game/modules/combat-recorder/scripts/CombatRecorderModule.java'
+ b.write(runtime/'game/data/scripts/custom/RecorderFilterSmoke/CombatRecorderModule.java',src.read_bytes())
  # Exercise the delivered Vietnamese handbook/menu, not only native English callbacks.
  payload=out/('Patch-'+b.load(out/'build-report.json')['share_version'])/'payload/Du-lieu'
  for src in (payload/'game/data/lang/vi').rglob('*'):
@@ -59,7 +62,7 @@ def smoke(out):
   game=processes[-1];deadline=time.monotonic()+420
   while game.poll() is None and time.monotonic()<deadline:time.sleep(2)
   assert game.poll()==0,'Game startup/QA/shutdown failed or timed out; inspect smoke logs'
-  tests={n:b.load(runtime/'game/log'/(n+'.json')) for n in ['BuildSmoke','LootPolicySmoke','BuffDurationSmoke','SagaSpawnSmoke','ShotCycleSmoke','SubclassSmoke','SubclassFlowSmoke','ShotFlowSmoke','CustomBotsFlowSmoke','PartyDeathSmoke']}
+  tests={n:b.load(runtime/'game/log'/(n+'.json')) for n in ['BuildSmoke','LootPolicySmoke','BuffDurationSmoke','SagaSpawnSmoke','ShotCycleSmoke','SubclassSmoke','SubclassFlowSmoke','ShotFlowSmoke','CustomBotsFlowSmoke','PartyDeathSmoke','Update12Smoke','RecorderFilterSmoke']}
   assert all(v['passed'] for v in tests.values()),tests
   text=(logs/'game.txt').read_text(encoding='utf-8',errors='replace')
   assert '[Modules] 6 module(s) enabled, 0 refused.' in text,'Expected six modules including taming'
@@ -75,6 +78,9 @@ def smoke(out):
    try:p.wait(timeout=30)
    except subprocess.TimeoutExpired:p.kill();p.wait()
   for h in handles:h.close()
+  # The native module source was copied only to exercise it in the test script loader.
+  # Remove that duplicate before any later full compile of scripts + module sources.
+  (runtime/'game/data/scripts/custom/RecorderFilterSmoke/CombatRecorderModule.java').unlink(missing_ok=True)
  print('PASS: fresh native server, loot, buffs and graceful shutdown' if success else 'Native smoke failed')
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--out',default='dist-update');a=p.parse_args();smoke(a.out)

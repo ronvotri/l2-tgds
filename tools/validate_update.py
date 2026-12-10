@@ -38,6 +38,16 @@ def installer_tests(out):
   with tempfile.TemporaryDirectory(prefix='L2 CI installer ') as tmp,contextlib.redirect_stdout(io.StringIO()):
    for version in versions:
     root=Path(tmp)/('thử '+version);data=fixture(root,version);m.apply(root,True);m.apply(root);m.apply(root);verify(data)
+   # New 0.5.17 default must advance, while a user's explicit custom cap stays intact.
+   for cap in ['25','50']:
+    root=Path(tmp)/('cap-'+cap);data=fixture(root,'1.1');f=data/'game/config/Player.ini'
+    text=f.read_text(encoding='utf-8-sig');text=re.sub(r'(?m)^MaxAbnormalStateSuccessRate\s*=.*$','MaxAbnormalStateSuccessRate = '+cap,text);b.write(f,text)
+    m.apply(root);text=f.read_text(encoding='utf-8-sig')
+    assert re.search(r'(?m)^MaxAbnormalStateSuccessRate\s*=\s*'+('95' if cap=='25' else cap)+r'\s*$',text),cap
+    module=(data/'game/modules/living-population/config/module.ini').read_text(encoding='utf-8-sig')
+    assert re.search(r'(?m)^ClassChangeAtMaster\s*=\s*False\s*$',module)
+    recorder=(data/'game/modules/combat-recorder/config/module.ini').read_text(encoding='utf-8-sig')
+    assert re.search(r'(?m)^Enabled\s*=\s*False\s*$',recorder)
    b.js(data/'share-release.json',{'release':'9.0'})
    try:m.apply(root,True);raise RuntimeError('Downgrade accepted')
    except AssertionError:pass
@@ -82,6 +92,10 @@ def brain_tests(runtime):
  for q in ['pull 3','camp','gom quai 3','dung gom quai']:assert guide.lookup(q) is None,q
  import quest_support
  assert len(quest_support.DATA)==344
+ grounded=b.load(runtime/'brain/knowledge/quest_index_vi.json')['quests']
+ tutorial=next(q for q in grounded if q['id']==255)
+ corrected=next(page['text'] for page in tutorial['pages'] if page['page']=='tutorial_human009.htm')
+ assert 'từ cấp 8 đến 25' in corrected,'AI quest facts must use delivered corrected Vietnamese pages'
  row=quest_support.lookup('quest 235 bat dau o dau?');assert row and row['starters']
  assert 'GAME QUEST FACTS' in quest_support.instruction('quest 235 bat dau o dau?')
  assert quest_support.lookup('quest 99999 bat dau o dau?') is None
