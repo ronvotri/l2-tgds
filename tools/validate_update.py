@@ -92,7 +92,7 @@ def brain_tests(runtime):
  for q in ['pull 3','camp','gom quai 3','dung gom quai']:assert guide.lookup(q) is None,q
  import quest_support
  assert len(quest_support.DATA)==344
- grounded=b.load(runtime/'brain/knowledge/quest_index.json')['quests']
+ grounded=b.load(runtime/'brain/knowledge/quest_index_vi.json')['quests']
  tutorial=next(q for q in grounded if q['id']==255)
  corrected=next(page['text'] for page in tutorial['pages'] if page['page']=='tutorial_human009.htm')
  assert 'từ cấp 8 đến 25' in corrected,'AI quest facts must use delivered corrected Vietnamese pages'
