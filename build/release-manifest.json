@@ -239,7 +239,7 @@
     "Du-lieu/game/config/Custom/PhantomOlympiad.ini": "c1af6d49af70dcc0e32034ae6012d7d50f36c6c371900786ea1a9a4943fbba22",
     "Du-lieu/game/modules/core-modules.txt": "d2f76601ff1b352a53baf21342349d48d2decc9753f26d124183917af32584ac",
     "Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java": "3f0fdc17668c9a594db8a9a97877238864149ee232fb5dc21e7fd7425c24bbbe",
-    "Du-lieu/brain/guide_support.py": "00200b6cbed13ac6314bd4a32d153029c58480fe54cf41581aabdd7c79773ad6",
+    "Du-lieu/brain/guide_support.py": "fa272a067bbee8ee8e09ded0782cc4d067f9bb839969344d9257f47c7635eb94",
     "Du-lieu/brain/knowledge/player_guide_vi.json": "2401782ff6f72ae0f4861d475cd61b87f80d31489f4192e43cd9f81cf40e974a",
     "Du-lieu/brain/setup_brain.bat": "87043d6d97f5d8428755535804c6c861d7bf67d07d2a73344bde3e4dac8b21c5",
     "Du-lieu/game/config/Custom/NpcStatMultipliers.ini": "089714bc21c728f349b636ed1abc35b4169a093a8b843970ea211fa0654b5519",

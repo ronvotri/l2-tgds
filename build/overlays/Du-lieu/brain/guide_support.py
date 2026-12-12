@@ -12,8 +12,22 @@ _TOPICS = [(row, [re.compile(p) for p in row['patterns']]) for row in DATA['topi
 _PRIVATE = {'WHISPER', 'PARTY', 'BUDDY', 'FRIEND'}
 _PUBLIC = {'SAY', 'SHOUT', 'TRADE'}
 
+def asks_about_visibility(q):
+    if q.startswith('/') or re.search(r'\b(?:quai|boss|skill|ky nang|pet|npc)\b', q):
+        return False
+    if re.search(r'\b(?:(?:tat|bo|het) tang hinh|hien (?:nguyen )?hinh)\b|//vis\b', q):
+        return True
+    hidden = re.search(r'\b(?:tang hinh|invis(?:ible|ble)?|an than)\b', q)
+    return bool(hidden and re.search(r'\?|\b(?:gm|admin|bi|sao|lenh|nhan vat|tren dau|tat|go|mat)\b', q))
+
+
 def lookup(text):
     q = fold(text).strip()
+    if asks_about_visibility(q):
+        return {
+            'id': 'gmvisibility',
+            'reply': 'Nếu còn quyền GM, gõ //vis vào ô chat để hiện hình. Không cần xóa nhân vật. Nếu đăng nhập lại thấy [Invisible], hãy kiểm tra tùy chọn GMStartupInvisible trong game/config/General.ini.'
+        }
     # A real command or a short imperative must reach the native parser, never become a help reply.
     cue = bool(re.search(r'\?|\b(?:huong dan|lam sao|the nao|sao|cach|duoc khong|duoc ko|khong duoc|khong danh|dung nhin|la gi|o dau|lenh|help|khong nhan|khong chuyen|khong doi|khong nap|chi kich lan dau|khong hoat dong|tao bot|tao tai khoan|danh sach|danh muc|list item|id item|biet lure|biet gom)\b', q))
     if not cue:
