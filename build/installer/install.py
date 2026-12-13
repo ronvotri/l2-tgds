@@ -140,7 +140,7 @@ def apply(root, dry=False):
 
                 active['files'][n] = sha(b)
 
-    active.update(version='1.0.4.1-vi-portable', server_version='v0.5.3', share_version='1.0.4.1', last_fix='v0.5.3 dungeon/newbie fixes, cumulative Vietnamese and portable services')
+    active.update(version='1.0.4.1-vi-portable', server_version='v0.5.3', share_version='1.0.4.1', last_fix='v0.5.3 bot trades, war battles and GM visibility, cumulative Vietnamese and portable services')
 
     files[activepath] = enc(active)
 

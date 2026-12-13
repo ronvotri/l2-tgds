@@ -1,0 +1,40 @@
+🎮 L2 VIỆT HÓA 1.3 — LIVING WORLDS v0.5.21
+Gộp cập nhật máy chủ v0.5.20 và v0.5.21 cùng các sửa riêng của bản Việt hóa. Chỉ cần bản đầy đủ 1.0 và patch 1.3.
+
+GM VÀ HIỂN THỊ NHÂN VẬT • BẢN VIỆT HÓA
+• Nếu trên đầu có [Invisible], hãy gõ //vis một lần sau khi cập nhật, lúc nhân vật còn quyền GM. Game ghi nhớ lựa chọn hiện hình riêng cho nhân vật đó qua các lần đăng nhập. Không cần xóa nhân vật.
+• Gõ //invis để ẩn lại và trả lần đăng nhập sau về thiết lập mặc định của máy chủ. Bot hỗ trợ cũng gợi ý //vis khi người chơi hỏi về tình trạng tàng hình.
+• Tách quyền GM dùng chung của người chơi khỏi bot. Bot thường từng nhận nhầm quyền quản trị sẽ được đưa về quyền thường khi vào lại thế giới, tránh hàng loạt bot mang tên vàng của GM. Quyền GM riêng của người chơi vẫn được giữ.
+
+GIAO DỊCH VÀ TẶNG ĐỒ CHO BOT
+• Đến gần một bot đang sống và ngoài giao tranh, mở giao dịch, đặt món muốn tặng rồi xác nhận. Bot đứng yên, không đặt đồ đổi lại và xác nhận sau bạn. Bot đang đánh nhau hoặc đã chết sẽ từ chối.
+• Giáp và trang sức đã tặng được giữ lại, bot không bán đi. Nhắn riêng wear it để bot mặc quà hoặc dùng wear, equip hay put on kèm tên món muốn mặc. Bot ưu tiên món bạn yêu cầu nếu đủ cấp và đúng hạng trang bị.
+• Trong CAU-HINH, có thể bật hoặc tắt riêng “Bot nhận giao dịch” và “Yêu cầu bot mặc quà”. Cả hai mặc định bật.
+
+ADENA, NHIỆM VỤ VÀ SINH HOẠT CỦA BOT
+• Trong phần kinh tế của Living Population, bật “Tăng Adena khi săn” nếu muốn hỗ trợ bot nghèo. Nhập 50 để nhận gấp 1,5 lần hoặc 100 để nhận gấp đôi. Tính năng mặc định tắt.
+• Chỉ tăng Adena từ quái, rương và tiền bán chiến lợi phẩm. Quà tặng, giao dịch, phần chia khi đánh boss và thưởng nhiệm vụ giữ nguyên.
+• Bot có thể gọi quái và dịch chuyển theo bước nhiệm vụ ngay trước mặt bạn. Tắt “Quái nhiệm vụ của bot” nếu muốn các bước này chỉ diễn ra ngoài tầm nhìn.
+• Khi mắc kẹt, bot thử bước ra trước khi về thành. Bot đi tới người quản lý Olympiad, cửa hàng và Gatekeeper trước khi sử dụng dịch vụ.
+• Có thể bật SkillWindowLearning trong module.ini của Living Population để bot học kỹ năng tại chỗ. Mặc định bot vẫn đến gặp thầy.
+
+CHIẾN TRANH BANG VÀ CHIẾN ĐẤU
+• Khi hai tổ đội thuộc các bang đang có chiến tranh gặp nhau ngoài thành, bot chia đội hình, tập trung đánh mục tiêu và gọi viện binh khi yếu thế. Nhật ký ghi kết quả sau trận. Tổ đội người chơi tham gia khi đã bật giao chiến với người chơi.
+• “Trận chiến bang” mặc định bật. Có thể chỉnh giới hạn 20 phút và tầm gọi viện binh 6.000 đơn vị. Trận kết thúc sớm nếu một phe không còn ai đứng vững gần chiến trường trong một phút.
+• Kỹ năng diện rộng của người chơi tác động tối đa 20 quái. Người chơi, thú triệu hồi và thú nuôi trong vùng không tính vào giới hạn 20 quái.
+• Sleep, Hold và Paralysis không áp thêm lên mục tiêu đang chịu hiệu ứng cùng loại.
+
+SUBCLASS, OLYMPIAD, BUFF VÀ BÌNH MÁU
+• Khi đổi Subclass, điều kiện cân nặng chỉ chặn nếu vượt 80% tải trọng. Đúng 80% vẫn qua bước kiểm tra này.
+• Bật OlympiadRetailItemRule trong Olympiad.ini để giới hạn vật phẩm dùng trong trận ở các loại shot, Echo Crystal, Energy Stone và pháo hoa. Mặc định tắt.
+• Buff miễn phí cho bot dùng mẫu theo nghề trong bot_buffs.txt. Chọn Normal hoặc Extended bằng FreeBuffSuiteSet. Tính năng buff miễn phí vẫn mặc định tắt.
+• Bật tự dùng bình bằng .apon. Chế độ này giữ qua lúc chết, giảm tin nhắn lặp trong chat và dùng bình theo thứ tự AutoHpItemIds trong AutoPotions.ini. Mặc định ưu tiên bình hồi máu theo thời gian. Danh sách bạn tự chỉnh được giữ lại.
+
+GIAO DIỆN VÀ NHẬT KÝ
+• Việt hóa tám tùy chọn mới trong CAU-HINH, gồm mô tả và cách chỉnh giao dịch, mặc quà, Adena, quái nhiệm vụ và chiến tranh bang. Bảng điều khiển hiển thị lượng Adena bằng số nguyên.
+• Combat Recorder 0.1.5 ghi từng mục tiêu của chiêu diện rộng và lượt hạ người chơi, loại đồng đội, người cùng bang và liên minh khỏi danh sách đối thủ PvP. Công cụ mặc định tắt.
+
+CÁCH CẬP NHẬT
+• Chạy DUNG-VA-LUU và chờ máy chủ dừng hẳn. Giải nén patch 1.3 vào thư mục game có CHOI-NGAY, chạy CAP-NHAT-1.3.bat rồi mở lại game.
+• Có thể cập nhật thẳng từ 1.0 hoặc các patch trước, kể cả 1.1 và 1.2. Trình cài sao lưu tệp thay đổi và gộp cấu hình.
+• Giữ tài khoản, nhân vật, thế giới, bot, thú, bộ nhớ AI, model đang dùng và các sửa Việt hóa trước đây. Thời lượng buff, Dance và Sing mặc định vẫn là 120 phút.

@@ -337,7 +337,7 @@
   },
   "game/data/scripts/handlers/bypass/npc/NpcViewMod.java": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/handlers/bypass/npc/NpcViewMod.java",
     "base_sha256": "4c018a08642730248eea863b2fc7154de065427c23698ae52cd03be9f8857980",
     "edits": "overlays/Du-lieu/game/data/scripts/handlers/bypass/npc/NpcViewMod.java.edits.json",
@@ -950,7 +950,7 @@
   },
   "game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java",
     "base_sha256": "7051971d098002d0af4a59fe3d3f37fe19436d51bc2100dc0f2cd13c89c4d608",
     "edits": "overlays/Du-lieu/game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java.edits.json",

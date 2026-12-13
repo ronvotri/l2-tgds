@@ -38,6 +38,11 @@ def installer_tests(out):
   with tempfile.TemporaryDirectory(prefix='L2 CI installer ') as tmp,contextlib.redirect_stdout(io.StringIO()):
    for version in versions:
     root=Path(tmp)/('thử '+version);data=fixture(root,version);m.apply(root,True);m.apply(root);m.apply(root);verify(data)
+   for order,expected in [('1540,1539,1061,1060','1539,1061,1060,1540'),('1060,1539','1060,1539')]:
+    root=Path(tmp)/('hp-'+order);data=fixture(root,'1.2');f=data/'game/config/Custom/AutoPotions.ini'
+    b.write(f,'AutoHpItemIds = '+order+'\n')
+    m.apply(root);m.apply(root)
+    assert re.search(r'(?m)^AutoHpItemIds\s*=\s*'+expected+r'\s*$',f.read_text(encoding='utf-8-sig')),order
    # New 0.5.17 default must advance, while a user's explicit custom cap stays intact.
    for cap in ['25','50']:
     root=Path(tmp)/('cap-'+cap);data=fixture(root,'1.1');f=data/'game/config/Player.ini'
