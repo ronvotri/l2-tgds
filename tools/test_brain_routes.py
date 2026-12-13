@@ -27,6 +27,17 @@ def check(source):
         dotenv=types.ModuleType('dotenv');dotenv.load_dotenv=lambda *a,**k:False;sys.modules['dotenv']=dotenv
         with patch.dict(os.environ,{'PROVIDER':'ollama','MODEL':'gemma3:12b','BRAIN_OLLAMA_KEEP_WARM':'0'}),patch('urllib.request.urlopen',side_effect=OSError('network disabled in test')):
             spec=importlib.util.spec_from_file_location('route_under_test',root/'fpc_brain.py');brain=importlib.util.module_from_spec(spec);spec.loader.exec_module(brain)
+            for mode, question in [('WHISPER', 'Sao bật GM xong nhân vật bị tàng hình?'),
+                                   ('PARTY', 'tren dau co chu invisble'),
+                                   ('SAY', 'lệnh hiện hình là gì?'),
+                                   ('SHOUT', 'tắt Invisible sao vậy')]:
+                response = brain.app.test_client().post('/chat', data=question, headers={
+                    'X-FPC': 'GuideQA', 'X-Mode': mode, 'X-Player': 'QA_Alice', 'X-Human': 'true'})
+                body = response.get_data(as_text=True)
+                assert response.status_code == 200 and '//vis' in body and 'quyền GM' in body and len(body) <= 300, body
+            assert not calls, 'GM guidance should not require model inference'
+            for message in ('//vis', '//invis', 'boss tàng hình sao đánh?', 'skill tàng hình là gì?'):
+                assert not brain.guide_support.asks_about_visibility(brain.guide_support.fold(message))
             brain.guide_support.answer=lambda *a,**k:None
             brain.trade_reply=lambda *a,**k:None
             brain.casual_chat=lambda *a,**k:None

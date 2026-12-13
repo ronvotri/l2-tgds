@@ -99,17 +99,17 @@
     "kind": "native",
     "source": "patch",
     "entry": "launcher/version.txt",
-    "sha256": "12e87f1600d1109672906f6a2ac133820517af5f4e02d029beba26ad2f66098a"
+    "sha256": "3a2080fcbdcc2a222a61bda68eaac9395c8a602239588176321a8fb24a2086d6"
   },
   "Du-lieu/libs/GameServer.jar": {
     "kind": "core",
-    "sha256": "432d54dc462bd2c6794cc40ae600a511b6304c58a9bf785cf781c991e1b5a741"
+    "sha256": "cf13872786423b5caafb1e16451ecfef5730950c1ad3f643480635ec11745467"
   },
   "Du-lieu/libs/LoginServer.jar": {
     "kind": "native",
     "source": "patch",
     "entry": "libs/LoginServer.jar",
-    "sha256": "d3f83d9c09f05ffac12462c8c4654da3f55c6165762b0e286e02737425abf41a"
+    "sha256": "8020b763cbb91078cf6e895a00a4a6c7d23f4b6f6877aa24a95a55df5d1b5f37"
   },
   "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": {
     "kind": "text",
@@ -189,7 +189,7 @@
   },
   "Du-lieu/game/config/Player.ini": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior19",
     "entry": "config-updates/game/config/Player.ini",
     "base_sha256": "3eab7dcdad034d6a87be161aad36b96534ab33311685e0dac9f00edc69bafbff",
     "edits": "overlays/Du-lieu/game/config/Player.ini.edits.json",
@@ -213,7 +213,7 @@
   },
   "Du-lieu/game/config/Custom/FakePlayers.ini": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior19",
     "entry": "config-updates/game/config/Custom/FakePlayers.ini",
     "base_sha256": "5c5eb97d45dac8823d718a7fe72e10769af34b55fc77320e62d4c7cbe140644a",
     "edits": "overlays/Du-lieu/game/config/Custom/FakePlayers.ini.edits.json",
@@ -590,7 +590,7 @@
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_22ba.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_22ba.htm",
     "sha256": "a08c85568bdbb0c7b5abd1c81da835fa49e718a50d82421640c42bfa1ace3780"
   },
@@ -668,7 +668,7 @@
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_22fa.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_22fa.htm",
     "sha256": "febd361d4ad3aa83dbea9de598a0da85d6c0586f50bf9b32d624eae82f348607"
   },
@@ -818,7 +818,7 @@
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_29.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_29.htm",
     "sha256": "aafa59585cd61ba3f099956e61ab97353138bff194034d05d27411a542f4640f"
   },
@@ -878,27 +878,27 @@
   },
   "Du-lieu/game/data/stats/skills/00100-00199.xml": {
     "kind": "native",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/stats/skills/00100-00199.xml",
-    "sha256": "d7c1e97e3f5aa9746bd64125bb72435653a01bfa4f1ea8dd2fa74890669bf9b6"
+    "sha256": "aaaa20df63379c1d2759b9420bfd7b1083a0872915a8e798e198c21d10ef761b"
   },
   "Du-lieu/game/data/stats/skills/00300-00399.xml": {
     "kind": "native",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/stats/skills/00300-00399.xml",
-    "sha256": "f22008781a69d73c27e9e61a40209ec8c0a79940848169b3fb5dd645678e13d5"
+    "sha256": "352271492206888bca2ad0571c87a4d3945027977bfb8d47c2c851294671e991"
   },
   "Du-lieu/game/data/stats/skills/00400-00499.xml": {
     "kind": "native",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/stats/skills/00400-00499.xml",
-    "sha256": "0492e40cf9896df69da92726bbf5b3da9176f6ea4bf7ee076e715cca05768fc2"
+    "sha256": "42b566a54956254ca108759a1a8bd0297bab59fdbde94dd74d8d3dd454876c19"
   },
   "Du-lieu/game/data/stats/skills/01300-01399.xml": {
     "kind": "native",
-    "source": "base",
+    "source": "patch",
     "entry": "game/data/stats/skills/01300-01399.xml",
-    "sha256": "b906829dd6cd89a0006b169ed40ac887dc36e5609ba03c5793959ad64aea3ef2"
+    "sha256": "23f81b88cf2047e775db7993f2cd13999880ade90ef08eb04ef193d4726618ad"
   },
   "Du-lieu/game/data/stats/skills/01400-01499.xml": {
     "kind": "native",
@@ -938,18 +938,18 @@
   },
   "Du-lieu/game/modules/living-population/config/clans.ini": {
     "kind": "native",
-    "source": "previous",
+    "source": "patch",
     "entry": "config-updates/game/modules/living-population/config/clans.ini",
-    "sha256": "9e6da6ee4adc2ba187a3fad072dd23b4ec65bf91f1cbd5e017884d5b39a2d316"
+    "sha256": "3f29709e82835dbfc81c2c3cfb2162c1afeb3d1e20f0df574bc1cf076ea634a4"
   },
   "Du-lieu/game/modules/living-population/config/module.ini": {
     "kind": "patch",
     "source": "patch",
     "entry": "config-updates/game/modules/living-population/config/module.ini",
-    "base_sha256": "ffb70ff28a75f9b64b0eb7308fd57de62ecff31fa5f0f65ed9683a30b1ecb261",
+    "base_sha256": "5cf4c9f40f536fd2f683a26963bafac44a04f369cd13fa1e54e98f9007578d91",
     "edits": "overlays/Du-lieu/game/modules/living-population/config/module.ini.edits.json",
     "newline": "crlf",
-    "sha256": "d1b01e795e08cb2332ac06191d64da5487cd187f74b5bdf45d8146d6f36ad2b0"
+    "sha256": "48233af203bcb0b819e4a5d4f2e52d9a09243afd029795bd5593dadad8783edd"
   },
   "Du-lieu/game/modules/living-population/data/zones.xml": {
     "kind": "native",
@@ -973,14 +973,14 @@
     "kind": "patch",
     "source": "patch",
     "entry": "game/modules/living-population/scripts/LivingPopulationModule.java",
-    "base_sha256": "dbbef23545cf8973fc8f15ced5d0ec0212b90a2718769fb089fdbc9a8425b0d1",
+    "base_sha256": "f3ea0ddecddb0073c84cd7c4c389da844b26ad67b8a5105c18f55a10883e9c33",
     "edits": "overlays/Du-lieu/game/modules/living-population/scripts/LivingPopulationModule.java.edits.json",
     "newline": "crlf",
-    "sha256": "692042a6438ea692f5275732e7684192be48e164b412ea16dc01504933baac43"
+    "sha256": "45ce3ccc5cb7a4be2f8768b171ceea2584bc4d9af48fbf746161eaade8d29122"
   },
   "Du-lieu/game/modules/living-population/data/fight/side_quests.tsv": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/modules/living-population/data/fight/side_quests.tsv",
     "sha256": "d57c44483879a542c5a6333442a356342e3336bdb77a609bbfba943cc2967931"
   },
@@ -988,14 +988,14 @@
     "kind": "patch",
     "source": "patch",
     "entry": "tools/l2admin/index.html",
-    "base_sha256": "6f609abda5eb610d74c10c542c030e3715294f2911dbb44f0ec45ba384015cdb",
+    "base_sha256": "dc9484c6033e3624ac951d97814ebc44a8bbe5680a454202ffaccd0d9aed80fc",
     "edits": "overlays/Du-lieu/tools/l2admin/index.html.edits.json",
     "newline": "crlf",
-    "sha256": "a5dbf491a89d00ac8780e7d5ea21d65395162e9ec3ab63a1d2936be1f318c7e4"
+    "sha256": "06298e058a086cf5a5c822e45d7863ca8e8964c4197d8e1c5a27777b55764c45"
   },
   "Du-lieu/tools/l2admin/item-icons.js": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "tools/l2admin/item-icons.js",
     "sha256": "238b2ad3bbb00d25dcb2bdd2a147efd7d243d33679dd22d0a1fbb8cb008f5d36"
   },
@@ -1029,7 +1029,7 @@
   },
   "Du-lieu/game/modules/core-modules.txt": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/modules/core-modules.txt",
     "sha256": "d2f76601ff1b352a53baf21342349d48d2decc9753f26d124183917af32584ac"
   },
@@ -1041,7 +1041,7 @@
   "Du-lieu/brain/guide_support.py": {
     "kind": "text",
     "asset": "overlays/Du-lieu/brain/guide_support.py",
-    "sha256": "00200b6cbed13ac6314bd4a32d153029c58480fe54cf41581aabdd7c79773ad6"
+    "sha256": "914e139fbc9a1eac80e3fbfaae3e0faefa7974b34b466dadea9efce2781e725d"
   },
   "Du-lieu/brain/knowledge/player_guide_vi.json": {
     "kind": "text",
@@ -1417,7 +1417,7 @@
     "kind": "native",
     "source": "patch",
     "entry": "game/modules/living-population/MODULE.md",
-    "sha256": "da7eaaeee44f6dfbb3d53fbf740329c7ca8d7b9c6ed58a367f5cf71d7a0fbb73"
+    "sha256": "057d4c138ac512792aef86523c838ffa73751b6a0898a9ab6dce4679a64ccfde"
   },
   "Du-lieu/game/data/lang/vi/data/html/mods/SchemeBuffer/50008.htm": {
     "kind": "text",
@@ -1514,9 +1514,9 @@
   },
   "Du-lieu/game/data/scripts/handlers/skill/effects/HealOverTime.java": {
     "kind": "native",
-    "source": "prior",
+    "source": "patch",
     "entry": "game/data/scripts/handlers/skill/effects/HealOverTime.java",
-    "sha256": "9f3e3b0538339a42e9cff45533ef2fd6b2cf6d1935bf1be8f509565170027cda"
+    "sha256": "6d585595cc1f017c98bc1528fe0db627dd48c122061abd4ba357b2b0f4819884"
   },
   "Du-lieu/game/data/scripts/handlers/skill/effects/HpByLevel.java": {
     "kind": "native",
@@ -1757,7 +1757,7 @@
   },
   "Du-lieu/game/data/scripts/quests/Q00351_BlackSwan/Q00351_BlackSwan.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00351_BlackSwan/Q00351_BlackSwan.java",
     "sha256": "1ec3eebed42fe3d8eb9967c6e72b98fbd6775c4b8a468efa58e7d6080f389219"
   },
@@ -1781,7 +1781,7 @@
   },
   "Du-lieu/game/data/scripts/quests/Q00360_PlunderTheirSupplies/Q00360_PlunderTheirSupplies.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00360_PlunderTheirSupplies/Q00360_PlunderTheirSupplies.java",
     "sha256": "429675ea3ede7183d8e8480b83f5968e60f9652f3321df5d4296faddc617e9a4"
   },
@@ -1925,7 +1925,7 @@
   },
   "Du-lieu/game/data/scripts/quests/Q00632_NecromancersRequest/Q00632_NecromancersRequest.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00632_NecromancersRequest/Q00632_NecromancersRequest.java",
     "sha256": "25a3a60969a34d43f12eac8d6f2e3079f79c22a48a119acc870df2af09b02aa1"
   },
@@ -2073,7 +2073,7 @@
   },
   "Du-lieu/game/data/scripts/handlers/bypass/npc/NpcViewMod.java": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/handlers/bypass/npc/NpcViewMod.java",
     "base_sha256": "4c018a08642730248eea863b2fc7154de065427c23698ae52cd03be9f8857980",
     "edits": "overlays/Du-lieu/game/data/scripts/handlers/bypass/npc/NpcViewMod.java.edits.json",
@@ -2282,889 +2282,889 @@
   },
   "Du-lieu/game/modules/combat-recorder/config/module.ini": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "config-updates/game/modules/combat-recorder/config/module.ini",
     "sha256": "5f2c4d7280bfda7f843286bb0a1cc29fa53cb5084ba33f41ab3a9d200bbd4ba9"
   },
   "Du-lieu/game/data/buylists/3000100.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3000100.xml",
     "sha256": "663c563de9a3aaaaa209e07df76301d058db3772bbe436a1ed89abb744bbc93a"
   },
   "Du-lieu/game/data/buylists/3006000.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3006000.xml",
     "sha256": "dbe7f29168768265b048aa93677f0364088209d0e86cfed32852ea8ee49d6d90"
   },
   "Du-lieu/game/data/buylists/3013500.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3013500.xml",
     "sha256": "a44032c0213c3f9de4a123e6f4155c9866f5e72c2c7ac8e8aaf0bd50323aaaa9"
   },
   "Du-lieu/game/data/buylists/3014700.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3014700.xml",
     "sha256": "e6530ce712443b06a1f08b94295c02f8472979431a9e990a44024fc36d60ae3b"
   },
   "Du-lieu/game/data/buylists/3017900.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3017900.xml",
     "sha256": "9482a1d0550b0978a026bfb50e072e3f3b099f034c099367bd2b32476757173a"
   },
   "Du-lieu/game/data/buylists/3020700.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3020700.xml",
     "sha256": "43296bff0ee5b9b6a81123cd022621ad2dbfefd856534787a1e5a13d227ea295"
   },
   "Du-lieu/game/data/buylists/3020701.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3020701.xml",
     "sha256": "b074b881845bfd04c229918a8216d81209cea307d080d1ed69dec45af491d700"
   },
   "Du-lieu/game/data/buylists/3032100.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3032100.xml",
     "sha256": "2eec7dd99dfc974aa9694d4a31418b7be7be408bf2951bbfe4a4134066d591bc"
   },
   "Du-lieu/game/data/buylists/3051600.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3051600.xml",
     "sha256": "37fe3ef08a301641fc80955efae3c9411b517c1b7ff6a1cdf16ed7fb04ee5477"
   },
   "Du-lieu/game/data/buylists/3055800.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3055800.xml",
     "sha256": "fbdbdbc46d462d9fdb3e3d573feb70a48586faa20e5605f3f80f7db8b6efaa21"
   },
   "Du-lieu/game/data/buylists/3068400.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3068400.xml",
     "sha256": "306218aa4ed3125a8ba4630e7db3ea6be257e863f974745ef1154f7e873bf6b0"
   },
   "Du-lieu/game/data/buylists/3083700.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3083700.xml",
     "sha256": "bcd91d2b54eeb8d811779745c9941cd14cb715d93be89aa59fd26d943d09cce9"
   },
   "Du-lieu/game/data/buylists/3130000.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3130000.xml",
     "sha256": "56b3685eaf0c5fc610a8fbd433c935a15c5b08ca3b68b0207043db3028460338"
   },
   "Du-lieu/game/data/buylists/3130100.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3130100.xml",
     "sha256": "217dda08afa6372ebb2bd4cf88af7b314c0ddee85cc47616e9c80bea461a858f"
   },
   "Du-lieu/game/data/buylists/3194500.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3194500.xml",
     "sha256": "5c03ddfbc310686adbaf60c19db4c3f09317b0fa022469fdb738d34ef9f2b334"
   },
   "Du-lieu/game/data/buylists/3194600.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/buylists/3194600.xml",
     "sha256": "558659be8f5e84de51565bc3bea3729abc61e9cdc636a24f94e7b20a96412657"
   },
   "Du-lieu/game/data/html/default/30141-1.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30141-1.htm",
     "sha256": "40279408bc209974101bf8a569e8d67400f0ce11ea9303cdc32e1cb7bbd99e75"
   },
   "Du-lieu/game/data/html/default/30311.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30311.htm",
     "sha256": "f2ea942fc8e4c26a779d64f42a6d92d5f66ec34cc905d80a7e575d81b28fa132"
   },
   "Du-lieu/game/data/html/default/30423-1.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30423-1.htm",
     "sha256": "84b1ae2e86e26236d1c6c32520a90b486605fb38384503765b5bcd0fd6d530b6"
   },
   "Du-lieu/game/data/html/default/30524-1.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30524-1.htm",
     "sha256": "7fd5f05648cd5dfe9a45740e14429f8ac249bf4bba8a3ce89d535e1bfeea1631"
   },
   "Du-lieu/game/data/html/default/30524.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30524.htm",
     "sha256": "b399b3e45d8d72f792736d9cfb46c2c666e7efa10f64ca6e96dd3bff4dc545d0"
   },
   "Du-lieu/game/data/html/default/30587.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30587.htm",
     "sha256": "6f92d603c4040005b41ef9ad85de9336e8847f2b038ae4407b24238aeac79d70"
   },
   "Du-lieu/game/data/html/default/30598-12.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30598-12.htm",
     "sha256": "2f4ad27f6f8dcd6733e242a9def4d2e3908c749d5595c0729ad43c621b8f67e2"
   },
   "Du-lieu/game/data/html/default/30598-14.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30598-14.htm",
     "sha256": "a63e669b88ada6a33a84b36d6fce1ccbc1e46ae630a24c2a2acdd3bddc6e0c50"
   },
   "Du-lieu/game/data/html/default/30598-3.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30598-3.htm",
     "sha256": "2ab9b9aaab07f0459a1f800033f5a3874f696ed58efad7108df89bb5f8f39897"
   },
   "Du-lieu/game/data/html/default/30598-4.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30598-4.htm",
     "sha256": "61b92d3947506f4f84b296b35545ece8615d7b2e5eb4719528d5a91e7d595b48"
   },
   "Du-lieu/game/data/html/default/30598-5.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30598-5.htm",
     "sha256": "097e18c8f8d68fe8cce592b74d1e15ca8b6f76f89db26a5c4cdc9db1397ce54b"
   },
   "Du-lieu/game/data/html/default/30598-6.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30598-6.htm",
     "sha256": "034e2bf9a7bdff30b81dfd914036ec9961237464630af42bf85e27cf2c6eb83b"
   },
   "Du-lieu/game/data/html/default/30598-8.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30598-8.htm",
     "sha256": "a5f48295f4a97fdf2691102de73ea03323aaf1185cf583742cf3c8e2fd981903"
   },
   "Du-lieu/game/data/html/default/30599-12.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30599-12.htm",
     "sha256": "2f4ad27f6f8dcd6733e242a9def4d2e3908c749d5595c0729ad43c621b8f67e2"
   },
   "Du-lieu/game/data/html/default/30599-14.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30599-14.htm",
     "sha256": "a63e669b88ada6a33a84b36d6fce1ccbc1e46ae630a24c2a2acdd3bddc6e0c50"
   },
   "Du-lieu/game/data/html/default/30599-3.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30599-3.htm",
     "sha256": "d043eab6fa4d69409566315fffc0728784170bb29767d6e69d7907ec77d3c15a"
   },
   "Du-lieu/game/data/html/default/30599-4.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30599-4.htm",
     "sha256": "09a06360e4ec7754e2790c11b611e8982d77ada3f39a5d20e1b2e5605ee3b32a"
   },
   "Du-lieu/game/data/html/default/30599-5.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30599-5.htm",
     "sha256": "7d74b9399ebdb05908dc3f2660b8544b46a64ddfb89c4a77acba22c3e0e1c3e1"
   },
   "Du-lieu/game/data/html/default/30599-6.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30599-6.htm",
     "sha256": "00bd277ebfd3292cbe452babb12ea703057d6351e0c0f4b75beb3c08b8ff0b5e"
   },
   "Du-lieu/game/data/html/default/30599-7.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30599-7.htm",
     "sha256": "b6bb6c3e02adaaef376ce01771eda867836afeedd024a6896eb646357bab0991"
   },
   "Du-lieu/game/data/html/default/30600-12.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30600-12.htm",
     "sha256": "2f4ad27f6f8dcd6733e242a9def4d2e3908c749d5595c0729ad43c621b8f67e2"
   },
   "Du-lieu/game/data/html/default/30600-14.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30600-14.htm",
     "sha256": "a63e669b88ada6a33a84b36d6fce1ccbc1e46ae630a24c2a2acdd3bddc6e0c50"
   },
   "Du-lieu/game/data/html/default/30600-2.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30600-2.htm",
     "sha256": "9a49d28532666910b075909e0e64d4ec9dccf89dbe6e1bd839e566747ddad0f7"
   },
   "Du-lieu/game/data/html/default/30600-4.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30600-4.htm",
     "sha256": "409e99adbdebf4ec36f5c22178e670785baeded140448e9af99af1d0ea58d1ed"
   },
   "Du-lieu/game/data/html/default/30601-12.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30601-12.htm",
     "sha256": "2f4ad27f6f8dcd6733e242a9def4d2e3908c749d5595c0729ad43c621b8f67e2"
   },
   "Du-lieu/game/data/html/default/30601-14.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30601-14.htm",
     "sha256": "a63e669b88ada6a33a84b36d6fce1ccbc1e46ae630a24c2a2acdd3bddc6e0c50"
   },
   "Du-lieu/game/data/html/default/30601-2.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30601-2.htm",
     "sha256": "870e6df742356ee4a473a29e721981b1caf2af0c9b7d8ddfbe3edfa02c3e64a3"
   },
   "Du-lieu/game/data/html/default/30601-3.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30601-3.htm",
     "sha256": "2dbd4e1d3343c36ed1dd9549f68502fdee5b7b55248548132821a292ef4b7c00"
   },
   "Du-lieu/game/data/html/default/30601-4.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30601-4.htm",
     "sha256": "42cc22bc208c300200023132778f96109976de1e1faf6a797b6f334207717db2"
   },
   "Du-lieu/game/data/html/default/30601-5.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30601-5.htm",
     "sha256": "e4f5b93dc3a38182863f9fc30025f3e4d6f672747e210d8bf61513e177ffd2a3"
   },
   "Du-lieu/game/data/html/default/30602-12.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30602-12.htm",
     "sha256": "2f4ad27f6f8dcd6733e242a9def4d2e3908c749d5595c0729ad43c621b8f67e2"
   },
   "Du-lieu/game/data/html/default/30602-14.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30602-14.htm",
     "sha256": "a63e669b88ada6a33a84b36d6fce1ccbc1e46ae630a24c2a2acdd3bddc6e0c50"
   },
   "Du-lieu/game/data/html/default/30602-2.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/30602-2.htm",
     "sha256": "c50adddfbaaa756b4a99a55bb2c8f072bc61f2deda64a80518fdc6a88c8de0b1"
   },
   "Du-lieu/game/data/html/default/31701.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/default/31701.htm",
     "sha256": "e2c510eb918a37a7f3696a249c9023def393268007fd0169d5c45a9589e0b094"
   },
   "Du-lieu/game/data/html/guard/30073-2.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/guard/30073-2.htm",
     "sha256": "600a1c8e0d389fec600a331d44bc6a1342bddd673bd1fac0cba3b24b132d2406"
   },
   "Du-lieu/game/data/html/guard/30348-1.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/guard/30348-1.htm",
     "sha256": "98535e2af45b2d1892277a79391bd77369cf1703ce290c08e4bcb0c96bd17c69"
   },
   "Du-lieu/game/data/html/guard/30356-1.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/guard/30356-1.htm",
     "sha256": "690e227433916b086484f41a91e973fb1b2f93b1d935f58c3ff6ff6fde1578d1"
   },
   "Du-lieu/game/data/html/guard/30579.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/guard/30579.htm",
     "sha256": "6cb09d2a7dad288a518971d20adc6af669f6051fb49a3d262c414e25bfdcee46"
   },
   "Du-lieu/game/data/html/guard/30873.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/guard/30873.htm",
     "sha256": "edb040f02c6487d152e129a4a13a99bfa63047fd6ead65279018c31ba4d995eb"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-1.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-1.htm",
     "sha256": "afeecf9945bc2e828e1f170a9f2bbdd50229b5049b851bbc0ca53762f99409dd"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-10.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-10.htm",
     "sha256": "c57a636a7ee154675f4b105df86ae7e9ae5db8893aae40a4145836e1b596d604"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-11.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-11.htm",
     "sha256": "8f0d91ea53052b74ed59f43d04896c0fd9fe0a4fe8178599a056b47f1e0e3dbc"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-12.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-12.htm",
     "sha256": "0618f3d12fb771ca3ae908b5dad8673947b79f93e9684a8a5e33eb29918f5889"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-2.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-2.htm",
     "sha256": "4ff3663c38d5ed8d99a49f8ecc37eefbe08ead56dad30aaa7d38776fc8129528"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-3.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-3.htm",
     "sha256": "9933f50f2ec4116887ba9738e376084cd419593c0de2f32879dd43589337d006"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-4.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-4.htm",
     "sha256": "dc05db5d70830cbf0b4ddbaf18fbeb21d164fc72315516f420e81bdb7e451fe3"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-5.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-5.htm",
     "sha256": "e0d02343924aaddbc866274f1b088fc839ffe5d0cec620c22f8b32dfef2972e7"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-6.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-6.htm",
     "sha256": "c0ac48925ee7b3aec18b9c60da1f374df1bb5ca652eeb8795ff9d51b777a4de2"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-7.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-7.htm",
     "sha256": "16739b5ca5db3412bd0d2dc475aa7e66e5ea5656ad98f2873b01fa398b032f35"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-8.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-8.htm",
     "sha256": "59e6d6b97544a84dc389d6974455119811def14aa9fbb2751665947fe75d7168"
   },
   "Du-lieu/game/data/html/help/tutorial/5588-9.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/help/tutorial/5588-9.htm",
     "sha256": "da1b77849264f0337788948cabd9f4059e32beb14c71839ce64c6ff922aa30e5"
   },
   "Du-lieu/game/data/html/merchant/30004.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/merchant/30004.htm",
     "sha256": "e3b5f584353bc960b5bcfb05063d2bb2c83080aac6ac069648e489edee561272"
   },
   "Du-lieu/game/data/html/mods/NpcView/Info.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/mods/NpcView/Info.htm",
     "sha256": "5278ad238328563305041c396a48639d069d75bb620dae90ec3d12b7686ceca3"
   },
   "Du-lieu/game/data/html/villagemaster/30129.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/villagemaster/30129.htm",
     "sha256": "de492476f5f6b272a447279a2f3f6df6347112002183cad7f94f9364f9b3f827"
   },
   "Du-lieu/game/data/html/villagemaster/30565-1.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/villagemaster/30565-1.htm",
     "sha256": "4f5f39a8859b7d7304a972cbb366cc3037bb74314812943024d5a1f38875bf5d"
   },
   "Du-lieu/game/data/html/villagemaster/32093.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/villagemaster/32093.htm",
     "sha256": "68779ebe0698d90c1d6b1b2bf9a191419ded6e292fe282a64859c33b3d41033d"
   },
   "Du-lieu/game/data/html/warehouse/30521.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/html/warehouse/30521.htm",
     "sha256": "c41b3233c40d1c42f5dfae2c426fad6bcbf2e714d3e6b38826ca2923caf31a04"
   },
   "Du-lieu/game/data/multisell/317606003.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/multisell/317606003.xml",
     "sha256": "64e72bb193c8b027e98680e705fac2cf70767834885981e24f602416c2bdb9f3"
   },
   "Du-lieu/game/data/scripts/custom/MissQueen/31760.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/custom/MissQueen/31760.htm",
     "sha256": "d802ee3ad6346cc44c0290b01be5409034ec261f0a9c5128ad4b3e9dc4126d6f"
   },
   "Du-lieu/game/data/scripts/quests/Q00005_MinersFavor/30526-01.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00005_MinersFavor/30526-01.htm",
     "sha256": "1187f4bb115058ce1897cf581029074672592d6e0bd75762a96f52b14aee78da"
   },
   "Du-lieu/game/data/scripts/quests/Q00006_StepIntoTheFuture/30006-01.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00006_StepIntoTheFuture/30006-01.htm",
     "sha256": "185d5ec9ee619a916e3f16dd4286406bf36a9596e8a1263c086e9e81c27a9c4b"
   },
   "Du-lieu/game/data/scripts/quests/Q00006_StepIntoTheFuture/30006-02.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00006_StepIntoTheFuture/30006-02.htm",
     "sha256": "b619c41dc932622f9504dca36482574bc95f99b2e5e814b94bff76ac9f6fd955"
   },
   "Du-lieu/game/data/scripts/quests/Q00006_StepIntoTheFuture/30006-03.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00006_StepIntoTheFuture/30006-03.htm",
     "sha256": "cfab4168aaad9ef311535ced778e28444eaef23f6701bd8c5f4c1f34f2ff7964"
   },
   "Du-lieu/game/data/scripts/quests/Q00008_AnAdventureBegins/30134-03.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00008_AnAdventureBegins/30134-03.htm",
     "sha256": "92a44424f1992bace0f7df6e4c9d8db6a7da74122681e9f5d38031de98e1905a"
   },
   "Du-lieu/game/data/scripts/quests/Q00009_IntoTheCityOfHumans/30583-00.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00009_IntoTheCityOfHumans/30583-00.htm",
     "sha256": "80ea113f8053c6c8a7b6133594a49a9d55624f4ea42e5aa79bdfa08fa1b9614c"
   },
   "Du-lieu/game/data/scripts/quests/Q00018_MeetingWithTheGoldenRam/31314-01.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00018_MeetingWithTheGoldenRam/31314-01.htm",
     "sha256": "efe9b7882698e72553a5a4beaa4db7f6d7b50f97add741e5cae80f3894303ceb"
   },
   "Du-lieu/game/data/scripts/quests/Q00092_SagaOfTheElementalMaster/0-01.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00092_SagaOfTheElementalMaster/0-01.htm",
     "sha256": "6cb1d9e0db313837a40a50985263a711850560ad48d59f50eb5f456543759d84"
   },
   "Du-lieu/game/data/scripts/quests/Q00095_SagaOfTheHellKnight/3-06.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00095_SagaOfTheHellKnight/3-06.htm",
     "sha256": "5fe6204ad2168b9ab7907afc9898489cef5f63963f4e8ccde893236a956511ab"
   },
   "Du-lieu/game/data/scripts/quests/Q00105_SkirmishWithOrcs/30218-01.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00105_SkirmishWithOrcs/30218-01.htm",
     "sha256": "80b27c2211131760c2d8dbc746c0ff8438e39ce999f862e3ed527b1406d5944c"
   },
   "Du-lieu/game/data/scripts/quests/Q00116_BeyondTheHillsOfWinter/30535-02.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00116_BeyondTheHillsOfWinter/30535-02.htm",
     "sha256": "c2561df86e851d9382500de6423d37ab7b1089213c43922885890aad5f17e6f8"
   },
   "Du-lieu/game/data/scripts/quests/Q00117_TheOceanOfDistantStars/32052-06.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00117_TheOceanOfDistantStars/32052-06.htm",
     "sha256": "845f2dfa658b6c69c21b975c800feaca8d83e7420fb102f5836fa24fc566c714"
   },
   "Du-lieu/game/data/scripts/quests/Q00154_SacrificeToTheSea/30312-07.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00154_SacrificeToTheSea/30312-07.htm",
     "sha256": "86a98716b32ec7d3f95806ba6ddec5a42f74d2c73fede482f0ace225770cc42b"
   },
   "Du-lieu/game/data/scripts/quests/Q00221_TestimonyOfProsperity/30104-08a.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00221_TestimonyOfProsperity/30104-08a.htm",
     "sha256": "a8e0ef07562c6f54099b2c75b8944f3d925c2540d97a77152a8dfec9e20be184"
   },
   "Du-lieu/game/data/scripts/quests/Q00221_TestimonyOfProsperity/30621-09.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00221_TestimonyOfProsperity/30621-09.htm",
     "sha256": "83710077a78dad68dd03baaf700613431c1b145b5d49d1b73c4d7de7fa7f7123"
   },
   "Du-lieu/game/data/scripts/quests/Q00232_TestOfTheLord/30643-02.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00232_TestOfTheLord/30643-02.htm",
     "sha256": "0efc82bd7d2896de4527da313d1b41f639e91cbcde7929e518be0587f0acdd5a"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_21b.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_21b.htm",
     "sha256": "55d910d07d343a090a1d4d6484d23dc4a658d62391d252e99cf748eceb887619"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_21c.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_21c.htm",
     "sha256": "c2e5ae51fddd8559071b502a4eec6df39313edb36f2a28049cc7292a6d515b38"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_21z.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_21z.htm",
     "sha256": "d6243ffd1483ed253af0fa3747ec79fc4ac36bc954de7e33c48c596c7386685e"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_27.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_27.htm",
     "sha256": "225b55f4860671d7ed8f89cd7f5115ea2220277ae5f724e31c5e1f7303577ea6"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_delf009.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_delf009.htm",
     "sha256": "f79b8b2df9f08905228d8c82b73a4cec2465eb0beb6cc533be1c1a39954f5137"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_dwarven009.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_dwarven009.htm",
     "sha256": "d55315bba626eb055f6b5aa993f1defc55d478cf8a02cd2a49ec5b82aafcc9f7"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_dwarven017.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_dwarven017.htm",
     "sha256": "c9e3f886a4b5a4fded5ebe354e20d90e10508a692aa689bc29d7e7423845dc92"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_elf009.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_elf009.htm",
     "sha256": "d55315bba626eb055f6b5aa993f1defc55d478cf8a02cd2a49ec5b82aafcc9f7"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_human009.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_human009.htm",
     "sha256": "b0b0c111cc99f9eb1ef57e89d15fb0cc99982049cae217c4d8655dc68218340c"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_orc009.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_orc009.htm",
     "sha256": "a3086658c702f1410e4e3e38f2211321260506c6ce1ef6db7f4225a1430b7564"
   },
   "Du-lieu/game/data/scripts/quests/Q00255_Tutorial/tutorial_orc_fighter017.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00255_Tutorial/tutorial_orc_fighter017.htm",
     "sha256": "c9e3f886a4b5a4fded5ebe354e20d90e10508a692aa689bc29d7e7423845dc92"
   },
   "Du-lieu/game/data/scripts/quests/Q00257_TheGuardIsBusy/Q00257_TheGuardIsBusy.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00257_TheGuardIsBusy/Q00257_TheGuardIsBusy.java",
     "sha256": "81eec21bed6b154fb3ec62b38298c640c8746bdf19978ef148a7cba11baafe7b"
   },
   "Du-lieu/game/data/scripts/quests/Q00260_OrcHunting/Q00260_OrcHunting.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00260_OrcHunting/Q00260_OrcHunting.java",
     "sha256": "92092f1276ce52a3d1ebf1eaf60014c2371710bc96e91c8c56ae4c4fb904e170"
   },
   "Du-lieu/game/data/scripts/quests/Q00263_OrcSubjugation/Q00263_OrcSubjugation.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00263_OrcSubjugation/Q00263_OrcSubjugation.java",
     "sha256": "0f756925f91b43f4408b3fd042cf89da3885b7cc4ad2f7da96890b9889a523f9"
   },
   "Du-lieu/game/data/scripts/quests/Q00265_BondsOfSlavery/Q00265_BondsOfSlavery.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00265_BondsOfSlavery/Q00265_BondsOfSlavery.java",
     "sha256": "ad81ebb44a70adfd840822270071c16e106cb1fb63a9173ac7155c9345fdc415"
   },
   "Du-lieu/game/data/scripts/quests/Q00267_WrathOfVerdure/Q00267_WrathOfVerdure.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00267_WrathOfVerdure/Q00267_WrathOfVerdure.java",
     "sha256": "f44463afd0d56e848cd522b7c1594394f4563aed912c90e2602ace325d169c43"
   },
   "Du-lieu/game/data/scripts/quests/Q00273_InvadersOfTheHolyLand/Q00273_InvadersOfTheHolyLand.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00273_InvadersOfTheHolyLand/Q00273_InvadersOfTheHolyLand.java",
     "sha256": "e63bd4a767e5e1ae625c60ea2e1bd1f6bf672124d04ef018169eb0418ef0f201"
   },
   "Du-lieu/game/data/scripts/quests/Q00274_SkirmishWithTheWerewolves/Q00274_SkirmishWithTheWerewolves.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00274_SkirmishWithTheWerewolves/Q00274_SkirmishWithTheWerewolves.java",
     "sha256": "0c20ffa7daed17c4a3b0b8e71882cf7ae57cf69c265dcd26ade1c191d4d377a9"
   },
   "Du-lieu/game/data/scripts/quests/Q00292_BrigandsSweep/30532-05.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00292_BrigandsSweep/30532-05.htm",
     "sha256": "9c61834cffd9d1b734f3b3e65b90acdf1d8003e4f96fa8eac55ddb6a860c817e"
   },
   "Du-lieu/game/data/scripts/quests/Q00292_BrigandsSweep/Q00292_BrigandsSweep.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00292_BrigandsSweep/Q00292_BrigandsSweep.java",
     "sha256": "13514c466ef40407cd9e4cb0c08b0d42bab71e1487bb8914497b988d21627d4b"
   },
   "Du-lieu/game/data/scripts/quests/Q00293_TheHiddenVeins/Q00293_TheHiddenVeins.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00293_TheHiddenVeins/Q00293_TheHiddenVeins.java",
     "sha256": "9c4b31872565d96b4b23efb712c1b96397adc00c191efd4507ee68e300e8682a"
   },
   "Du-lieu/game/data/scripts/quests/Q00296_TarantulasSpiderSilk/Q00296_TarantulasSpiderSilk.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00296_TarantulasSpiderSilk/Q00296_TarantulasSpiderSilk.java",
     "sha256": "091c7cb1237c95e528b9b23ab7e9e4b0b1f396182126cf1cf406a63997e5448b"
   },
   "Du-lieu/game/data/scripts/quests/Q00306_CrystalOfFireAndIce/Q00306_CrystalOfFireAndIce.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00306_CrystalOfFireAndIce/Q00306_CrystalOfFireAndIce.java",
     "sha256": "ebe8931b2d60f276621e538763d988493f6adc206b8e5f84f60d5497c4ef3221"
   },
   "Du-lieu/game/data/scripts/quests/Q00316_DestroyPlagueCarriers/Q00316_DestroyPlagueCarriers.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00316_DestroyPlagueCarriers/Q00316_DestroyPlagueCarriers.java",
     "sha256": "8d7597942188b203976d5b909cd8d6b6fbeae8d1786fcec4a3abdb226f9e7615"
   },
   "Du-lieu/game/data/scripts/quests/Q00317_CatchTheWind/Q00317_CatchTheWind.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00317_CatchTheWind/Q00317_CatchTheWind.java",
     "sha256": "7989113a9a24924a480051de530ccd5efa315157629c40d1418e7d477d0554a9"
   },
   "Du-lieu/game/data/scripts/quests/Q00325_GrimCollector/Q00325_GrimCollector.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00325_GrimCollector/Q00325_GrimCollector.java",
     "sha256": "2feb8d4901b9995c78a0d7fe396ed4c0c1c3003629c984497b349a0d5293e91e"
   },
   "Du-lieu/game/data/scripts/quests/Q00326_VanquishRemnants/Q00326_VanquishRemnants.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00326_VanquishRemnants/Q00326_VanquishRemnants.java",
     "sha256": "1ca4a8023d2f1910a1a3fe7acb7338a33b8c6397b2177d7b4f8fa3ff02b984a5"
   },
   "Du-lieu/game/data/scripts/quests/Q00327_RecoverTheFarmland/Q00327_RecoverTheFarmland.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00327_RecoverTheFarmland/Q00327_RecoverTheFarmland.java",
     "sha256": "1fde65eb892d0629c1a2e845a12aedfd78364acd8b0a59391219b31923b335d3"
   },
   "Du-lieu/game/data/scripts/quests/Q00328_SenseForBusiness/Q00328_SenseForBusiness.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00328_SenseForBusiness/Q00328_SenseForBusiness.java",
     "sha256": "732939b59528167060ab0ea3f412a3dd458f44fdc7fd3eb328cbb2cef7bc8641"
   },
   "Du-lieu/game/data/scripts/quests/Q00329_CuriosityOfADwarf/Q00329_CuriosityOfADwarf.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00329_CuriosityOfADwarf/Q00329_CuriosityOfADwarf.java",
     "sha256": "eb1648855cf0c4af136f5e6e12a4d323e1ce33dd11e8aad9850e20199ebd2a1f"
   },
   "Du-lieu/game/data/scripts/quests/Q00331_ArrowOfVengeance/Q00331_ArrowOfVengeance.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00331_ArrowOfVengeance/Q00331_ArrowOfVengeance.java",
     "sha256": "a4dbfb02b9be1a295b6840f8eb655e34e68a08ca46fba63012ebcddc95a538e1"
   },
   "Du-lieu/game/data/scripts/quests/Q00333_HuntOfTheBlackLion/Q00333_HuntOfTheBlackLion.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00333_HuntOfTheBlackLion/Q00333_HuntOfTheBlackLion.java",
     "sha256": "fba50d13d4b84192dd1e4db1f8c46ebe66ee3731e75ff36905e5767ea4060720"
   },
   "Du-lieu/game/data/scripts/quests/Q00338_AlligatorHunter/Q00338_AlligatorHunter.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00338_AlligatorHunter/Q00338_AlligatorHunter.java",
     "sha256": "a1214b4e0dcab3ba10e87a25e3f015a9a7af71679182de43c3233f2bf135d338"
   },
   "Du-lieu/game/data/scripts/quests/Q00345_MethodToRaiseTheDead/Q00345_MethodToRaiseTheDead.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00345_MethodToRaiseTheDead/Q00345_MethodToRaiseTheDead.java",
     "sha256": "ca01221a5dcf17e3afe9df89de827adb837a66623a1043a714d92edaf6e3d4d5"
   },
   "Du-lieu/game/data/scripts/quests/Q00352_HelpRoodRaiseANewPet/Q00352_HelpRoodRaiseANewPet.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00352_HelpRoodRaiseANewPet/Q00352_HelpRoodRaiseANewPet.java",
     "sha256": "b1c2656065ab21dc3859369231a031bfcf2ecf42fb586104a68a2f36f58067f0"
   },
   "Du-lieu/game/data/scripts/quests/Q00353_PowerOfDarkness/Q00353_PowerOfDarkness.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00353_PowerOfDarkness/Q00353_PowerOfDarkness.java",
     "sha256": "2ffe826f5c62902d735d783fcfc41e4214d2e0c1b4b22e8ad717220343ea1fcf"
   },
   "Du-lieu/game/data/scripts/quests/Q00385_YokeOfThePast/Q00385_YokeOfThePast.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00385_YokeOfThePast/Q00385_YokeOfThePast.java",
     "sha256": "6c4043d6535a3e29b417a50f06bc396f5cf854357585dcb84cb86b4bd6ef1a58"
   },
   "Du-lieu/game/data/scripts/quests/Q00408_PathOfTheElvenWizard/30371-03.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00408_PathOfTheElvenWizard/30371-03.htm",
     "sha256": "bbb2434fc5a5d371713bc5d1285bd0caab102bc2743a7181f05e59f1eb2689fd"
   },
   "Du-lieu/game/data/scripts/quests/Q00417_PathOfTheScavenger/30538-01.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00417_PathOfTheScavenger/30538-01.htm",
     "sha256": "d36f6bef9fd084afe7b0833eeda5fccb9179e9259cddda0c14ce83aad6507571"
   },
   "Du-lieu/game/data/scripts/quests/Q00417_PathOfTheScavenger/30538-02.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00417_PathOfTheScavenger/30538-02.htm",
     "sha256": "b68690f039360bafcfabc724d9baf1e98d5dad9f49af5b020a6b779c2c52e3bd"
   },
   "Du-lieu/game/data/scripts/quests/Q00417_PathOfTheScavenger/30538-03.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00417_PathOfTheScavenger/30538-03.htm",
     "sha256": "63de5e615bf444546fb9648d1086b164f223f3356b75c2c2cac7a2c63cccf09c"
   },
   "Du-lieu/game/data/scripts/quests/Q00418_PathOfTheArtisan/31963-10.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00418_PathOfTheArtisan/31963-10.htm",
     "sha256": "492b2a9d9ca829c73ad6af9e156d1ca263e3d440f389134fb3c7213bf2a5e7a8"
   },
   "Du-lieu/game/data/scripts/quests/Q00418_PathOfTheArtisan/32052-05.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00418_PathOfTheArtisan/32052-05.htm",
     "sha256": "226cbeda4fcd1717bc9d6e1c4b28a05a7c41771f59fc67d5d6754d0d59d21116"
   },
   "Du-lieu/game/data/scripts/quests/Q00422_RepentYourSins/30981-01.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00422_RepentYourSins/30981-01.htm",
     "sha256": "a0b9fbb20a475f3d74ea7b4704c7b45485d05653809e52eb0941119507f02506"
   },
   "Du-lieu/game/data/scripts/quests/Q00510_AClansPrestige/Q00510_AClansPrestige.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00510_AClansPrestige/Q00510_AClansPrestige.java",
     "sha256": "0ae3e228e5ccc32757f499f01906738db6f85e69dd167ac80e840091be767b45"
   },
   "Du-lieu/game/data/scripts/quests/Q00633_InTheForgottenVillage/Q00633_InTheForgottenVillage.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00633_InTheForgottenVillage/Q00633_InTheForgottenVillage.java",
     "sha256": "b54f4ec1789a22c871eae359fdcfa3eeb8d87f4aa57587d77552a33d1bca4820"
   },
   "Du-lieu/game/data/scripts/quests/Q00634_InSearchOfFragmentsOfDimension/Q00634_InSearchOfFragmentsOfDimension.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00634_InSearchOfFragmentsOfDimension/Q00634_InSearchOfFragmentsOfDimension.java",
     "sha256": "4bd19c253e8a188820a660564ec6f8831bd08f20edeb6e3416917d9b2027b0b3"
   },
   "Du-lieu/game/data/scripts/quests/Q00643_RiseAndFallOfTheElrokiTribe/Q00643_RiseAndFallOfTheElrokiTribe.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00643_RiseAndFallOfTheElrokiTribe/Q00643_RiseAndFallOfTheElrokiTribe.java",
     "sha256": "6d10384291b4081f4462bac14b6cf798a3d17aacb2072eff59e445a6398ba890"
   },
   "Du-lieu/game/data/scripts/quests/Q00648_AnIceMerchantsDream/Q00648_AnIceMerchantsDream.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00648_AnIceMerchantsDream/Q00648_AnIceMerchantsDream.java",
     "sha256": "527b682ad5f391ad44ae2e58cf8dfbdfc6d730220cdbb5c4ec5eb368774b83f7"
   },
   "Du-lieu/game/data/scripts/quests/Q00650_ABrokenDream/Q00650_ABrokenDream.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00650_ABrokenDream/Q00650_ABrokenDream.java",
     "sha256": "32fe6be0f1cfbccbfdd5b782b94727c2525e0577cd5ab9fc41256c834f4505e1"
   },
   "Du-lieu/game/data/scripts/quests/Q00659_IdRatherBeCollectingFairyBreath/Q00659_IdRatherBeCollectingFairyBreath.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00659_IdRatherBeCollectingFairyBreath/Q00659_IdRatherBeCollectingFairyBreath.java",
     "sha256": "20df839272d9f171487186fe5e06c895bf05bf9414753dc7e104be1be031068f"
   },
   "Du-lieu/game/data/scripts/quests/Q00660_AidingTheFloranVillage/Q00660_AidingTheFloranVillage.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00660_AidingTheFloranVillage/Q00660_AidingTheFloranVillage.java",
     "sha256": "cd8c2317375c9df54263388fc333c28814330a8541e3b695a4e5be19023f8f8c"
   },
   "Du-lieu/game/data/scripts/quests/Q00661_MakingTheHarvestGroundsSafe/Q00661_MakingTheHarvestGroundsSafe.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00661_MakingTheHarvestGroundsSafe/Q00661_MakingTheHarvestGroundsSafe.java",
     "sha256": "9233997e67694e22280f4bdbe168282b1d7f1680be186878cdd6bdcdfb9fe5e3"
   },
   "Du-lieu/game/data/scripts/quests/Q00663_SeductiveWhispers/30846-03.htm": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00663_SeductiveWhispers/30846-03.htm",
     "sha256": "426336c2a3e3e982467b87434733a0932c89683c87e9c94ff20cd1c5bba5d08b"
   },
   "Du-lieu/game/data/scripts/quests/Q00688_DefeatTheElrokianRaiders/Q00688_DefeatTheElrokianRaiders.java": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00688_DefeatTheElrokianRaiders/Q00688_DefeatTheElrokianRaiders.java",
     "sha256": "831e06a194e2784f78727b8e6fa423a16f930cab8b112c4de68ff2fce302d0d2"
   },
   "Du-lieu/game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java": {
     "kind": "patch",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java",
     "base_sha256": "7051971d098002d0af4a59fe3d3f37fe19436d51bc2100dc0f2cd13c89c4d608",
     "edits": "overlays/Du-lieu/game/data/scripts/quests/Q00999_T0Tutorial/Q00999_T0Tutorial.java.edits.json",
@@ -3173,25 +3173,25 @@
   },
   "Du-lieu/game/data/stats/items/08600-08699.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/stats/items/08600-08699.xml",
     "sha256": "ef5efe2824fa1c9d448f2121c0aab6f1a6e5fddef0da0a7b9dd4b3637c6487d6"
   },
   "Du-lieu/game/data/stats/items/08800-08899.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/stats/items/08800-08899.xml",
     "sha256": "2ebc74cd92ebce6afb0b2977b353653f3e345b1674e5186aba5a633205045c6e"
   },
   "Du-lieu/game/data/stats/skills/04400-04499.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/stats/skills/04400-04499.xml",
     "sha256": "a5c185f32cec222340c289874bc7297dbd3cd9bdb1369a0a96696add654ad7fd"
   },
   "Du-lieu/game/data/xsd/hennaList.xsd": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/data/xsd/hennaList.xsd",
     "sha256": "966374dca77d25e8610b63a141af95cda95467860d45f9d70b3ed5b8eff6ed8a"
   },
@@ -3199,47 +3199,47 @@
     "kind": "native",
     "source": "patch",
     "entry": "game/modules/combat-recorder/module.json",
-    "sha256": "bf655b2a914a09e89802348547a7542ce6b8cb6351875a267fe02a255406bbfe"
+    "sha256": "a6f59869706934eb3d441437d132e81afcf89cf24975c7c3ab0edc3993e8b1cc"
   },
   "Du-lieu/game/modules/combat-recorder/MODULE.md": {
     "kind": "native",
     "source": "patch",
     "entry": "game/modules/combat-recorder/MODULE.md",
-    "sha256": "1f4ef386be21421422269d2d63a1ec0d85d3d2b120870d3893201c78968e8fba"
+    "sha256": "67f072bdc489bcc905a3dba5558a2d14ad45b3ba4e2c5ae950e479f826ee8cfc"
   },
   "Du-lieu/game/modules/combat-recorder/scripts/CombatRecorderModule.java": {
     "kind": "native",
     "source": "patch",
     "entry": "game/modules/combat-recorder/scripts/CombatRecorderModule.java",
-    "sha256": "454408b4452775d62dee5514c5ce3df091c44e4f85a996c7f4f2a574fb86cce0"
+    "sha256": "3f54c0b7195fc2d6ad5e5d59a9c51a1c1939cc5d293a63a48e19e539886d0e6f"
   },
   "Du-lieu/game/modules/living-population/module.json": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/modules/living-population/module.json",
     "sha256": "dab7b83a87dce93fd4f939495c6416a7b0bc6433e8dbb5ccbeace4310d9dfb5d"
   },
   "Du-lieu/game/modules/living-population/data/armor_ranks.tsv": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/modules/living-population/data/armor_ranks.tsv",
     "sha256": "bfb020deffa59b7a08fb0870bdccc39654ae7989e0515a559837f97e4e7a49c4"
   },
   "Du-lieu/game/modules/living-population/data/class_weapons.tsv": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/modules/living-population/data/class_weapons.tsv",
     "sha256": "c5221b7397d43707b0eb135ef1e4b48fdf2d9a36f248931996604809badd44d9"
   },
   "Du-lieu/game/modules/living-population/data/gear_targets.tsv": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/modules/living-population/data/gear_targets.tsv",
     "sha256": "e70b6ac9b821209c85bc638a3bf8bee7612d3c583408780a1eafacb6d9de0aed"
   },
   "Du-lieu/game/modules/living-population/data/quests.xml": {
     "kind": "native",
-    "source": "patch",
+    "source": "prior19",
     "entry": "game/modules/living-population/data/quests.xml",
     "sha256": "2a4b7e6480ced55831b9bbb923afa419b9f674e2d006c6591bf13cf289502ebe"
   },
@@ -3727,5 +3727,134 @@
     "kind": "text",
     "asset": "overlays/Du-lieu/game/data/lang/vi/data/scripts/quests/Q00663_SeductiveWhispers/30846-03.htm",
     "sha256": "e02f4e780b22ee71a60f64e2a7a7cc4af320abd32c6265c78b46935568f852ea"
+  },
+  "Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminEffects.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminEffects.java",
+    "base_sha256": "8f615c38f2e74be19af55e60844b8b1a90095fd17f577a945d1b7f1d5c453cbc",
+    "edits": "overlays/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminEffects.java.edits.json",
+    "newline": "crlf",
+    "sha256": "8475af24da14965aa19b292206c7b01160a6d6c6103aa1858f814bb6d0cd880e"
+  },
+  "Du-lieu/game/config/Olympiad.ini": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "config-updates/game/config/Olympiad.ini",
+    "sha256": "21cda03df2c7794be77f6b9df8b12bd9a308a7080a0b5e06ac7f0bda4a133681"
+  },
+  "Du-lieu/game/config/Custom/AutoPotions.ini": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "config-updates/game/config/Custom/AutoPotions.ini",
+    "sha256": "182f8c4d1e56e105041004f04ad330b77c72015b8fc6ff43b7ad94de1c57847d"
+  },
+  "Du-lieu/game/modules/living-population/config/bot_buffs.txt": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "config-updates/game/modules/living-population/config/bot_buffs.txt",
+    "sha256": "aad2680ea9ef3c62e513a6cd4b2b28d89e9cc18c6edf2dfebbaf66bc006d3f48"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/Heal.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/Heal.java",
+    "sha256": "68a7024e9e31eda823eee1034d16069d4a2bdd51bf56eca10d73718485cc5b4f"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/effects/HealPercent.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/effects/HealPercent.java",
+    "sha256": "f692b8a9142ade1aa0436f20b6dff10206a49d1c5c962a9a15a2667008a01abe"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/targets/Area.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/targets/Area.java",
+    "sha256": "1f7ad0cc46672db326fe8c2b7eca29536b7a1834783b0230d10b39fb48a9d16f"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/targets/AreaCorpseMob.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/targets/AreaCorpseMob.java",
+    "sha256": "744387d336223423d0bb6e97bc1cac06d8d97b15485997e65736e43cbe4928fa"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/targets/Aura.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/targets/Aura.java",
+    "sha256": "0a661e7fdc2b8bf136e1ac61aeb34ce2b0ccad373f1a485f04b0a070910534df"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/targets/BehindArea.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/targets/BehindArea.java",
+    "sha256": "e0ba8b20afb543be1fe9c955a3cd5daba2734d891f66e5858ba2eaab72f68739"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/targets/BehindAura.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/targets/BehindAura.java",
+    "sha256": "6b507f78f90c68a611ade003b09daa6f4e36f8f2487d13832558a185a1356b5e"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/targets/FrontArea.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/targets/FrontArea.java",
+    "sha256": "6eddd9c7df92c6657ac6c55afc58498de5da4ed64e33a74cd192135087604cc5"
+  },
+  "Du-lieu/game/data/scripts/handlers/skill/targets/FrontAura.java": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/scripts/handlers/skill/targets/FrontAura.java",
+    "sha256": "84b0e4b9b5b6429498976d36be249337b1630502c836220bbf876116cc75c8c7"
+  },
+  "Du-lieu/game/data/stats/skills/00000-00099.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/skills/00000-00099.xml",
+    "sha256": "b35f40316ec1037c5b66640d4603456d441c92ddb3f8b8328ef9544d8451a08b"
+  },
+  "Du-lieu/game/data/stats/skills/00200-00299.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/skills/00200-00299.xml",
+    "sha256": "af08cfe73ca128ce2341ea565a508abb4f2d0f69a34ec31434f30614bbbf4f6f"
+  },
+  "Du-lieu/game/data/stats/skills/01000-01099.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/skills/01000-01099.xml",
+    "sha256": "8d61999da3c29e0ecbd698fd311cbac5b16456763d764748fff6f242f7eb46ba"
+  },
+  "Du-lieu/game/data/stats/skills/01100-01199.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/skills/01100-01199.xml",
+    "sha256": "8a5b744388b99db5d4d56c4fe072cf638a9b3b0455a2a8ada1c28be46be78bba"
+  },
+  "Du-lieu/game/data/stats/skills/01200-01299.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/skills/01200-01299.xml",
+    "sha256": "7987727a12c17d8e7f4a1f13711c15c995a4c29ac49367b98f95b2561ede3230"
+  },
+  "Du-lieu/game/data/stats/skills/03100-03199.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/skills/03100-03199.xml",
+    "sha256": "469ee563451a2a537b82c6726f4a5c9addda2a28a053b6cc5ad92937dc830978"
+  },
+  "Du-lieu/game/data/stats/skills/03600-03699.xml": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/data/stats/skills/03600-03699.xml",
+    "sha256": "5fd1e378f9ca28fcd3463f61a663a2c691e4534a616b9692d6ca04533246834c"
+  },
+  "Du-lieu/game/modules/living-population/data/fight/quest_script_spawns.tsv": {
+    "kind": "native",
+    "source": "patch",
+    "entry": "game/modules/living-population/data/fight/quest_script_spawns.tsv",
+    "sha256": "b4965ff03edbeda2a6a1febfa19d1146e147384cee009e4a3f4ed18cbaeb9858"
   }
 }
