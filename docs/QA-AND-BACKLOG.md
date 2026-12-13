@@ -1,5 +1,11 @@
 # QA & backlog triển khai
 
+## 1.3 / v0.5.21 — 13/12/2026
+
+[Patch tích lũy từ 1.0](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.3-build-21) · [Log đầy đủ](../releases/LOG-1.3.txt) · [Kiểm thử](RELEASE-SHARE-1.3.md) · [GitHub Actions](https://github.com/ronvotri/l2-tgds/actions/runs/49122063609).
+
+Bản 1.3 gộp máy chủ v0.5.20 và v0.5.21. Bot nhận quà, mặc đồ theo yêu cầu và tham chiến theo bang. GM gõ `//vis` một lần để lưu lựa chọn hiện hình theo nhân vật. Bot thường không nhận quyền GM dùng chung. Cài thẳng patch 1.3 lên bản đầy đủ 1.0 hoặc bản đã cập nhật. Đã đối chiếu SHA-256 và kích thước ZIP với GitHub, sao lưu và kiểm tra dữ liệu bản chính cùng bản demo.
+
 ## 1.2 / v0.5.19 — 11/12/2026
 
 [Patch tích lũy](https://github.com/ronvotri/l2-tgds/releases/tag/vi-1.2-build-19) · [Log đầy đủ](../releases/LOG-1.2.txt) · [QA và phạm vi](RELEASE-SHARE-1.2.md). Build19/run48612807552 đã build/publish thành công từ `2c1f39d759f3b9f4000de02c29c7f03b3ca4a3fd`; asset GitHub khớp digest/size ZIP local, không tải lại ZIP. 644 payload, SHA256 `5627d6a45ba7e2f45ff405e663db7cfeecd9705b238da7f54f88c0b94186311e`. Gộp .16–.19, giữ các sửa1.1 và save/config/model/buff120; Recorder tắt mặc định. Rebase97 trang Việt, UI/module và165 native core entries; nhặt hộ giữ ModuleLoot deny, AI grounding dùng trang Việt thực giao. Native loot25, update26, recorder10, buff9, Saga31/527, shots150+50 cast, Subclass8/62/2, custom bot93, party death5 đều qua. Main861 protected hashes và441 tệp save, demo437 tệp save giữ nguyên qua backup/cài; nguồn riêng v0.5.19-vi. Cả hai vẫn đóng như trước lượt cài. Windows full compile/CMD/PS5.1/installer/cap95-vs-custom/rollback qua. Không coi đây là client gameplay/soak hoặc xác nhận ca bless/Subclass người báo đã hết. Một full1.0 + một patch1.2; các ZIP/hash cũ giữ nguyên.
