@@ -61,7 +61,8 @@
     "2c52982d1011a937dac388d6a6b3d9e9bb9d7dd1b024f6ddfa96ce756e13d7f1",
     "a4df1644b37ef6bd0af8fb267379e7ab10ed8180805664b254b64070c51d5ffa",
     "22c240eea6df2a5bd2081a8d711f0962420636777b3073669c542001cfd7a292",
-    "d6270a2bb93b856d0a1f0a5f1a912a4bebe0272a8aa3c192e2f9557f3ac726a5"
+    "d6270a2bb93b856d0a1f0a5f1a912a4bebe0272a8aa3c192e2f9557f3ac726a5",
+    "432d54dc462bd2c6794cc40ae600a511b6304c58a9bf785cf781c991e1b5a741"
   ],
   "files": {
     "BANG-DIEU-KHIEN.bat": "df23ba3d3521d11914ac1f1785e05d62454c4276faf635cc03c70a5beef4a408",
@@ -84,7 +85,7 @@
     "Du-lieu/launcher/Stop.ps1": "4cc21ec43549fae10cf7462e8bbcce8f9afe729ec11c165fd0824dd63379427f",
     "Du-lieu/launcher/update.ps1": "a1c004193c62f6b73b8afdf82c19b6764aa1875f847aec4cece8730811a169ce",
     "Du-lieu/launcher/version.txt": "12e87f1600d1109672906f6a2ac133820517af5f4e02d029beba26ad2f66098a",
-    "Du-lieu/libs/GameServer.jar": "432d54dc462bd2c6794cc40ae600a511b6304c58a9bf785cf781c991e1b5a741",
+    "Du-lieu/libs/GameServer.jar": "5194dadd11ed2dbcc8aae8e8d30be56aa5967153db1a9e37bd163ba47a9fce00",
     "Du-lieu/libs/LoginServer.jar": "d3f83d9c09f05ffac12462c8c4654da3f55c6165762b0e286e02737425abf41a",
     "Du-lieu/tools/HUONG-DAN-GM-VA-TAI-KHOAN.html": "9353907dfc8852ad35cacb88844040dfdb9dcc099830ab8c8d9cdc41a3dbf313",
     "Du-lieu/brain/brain_service/config.py": "da5ddb5f09e48ab5f2765d7898c07dababc362076563ab9c6113ebe3a13b4093",
@@ -239,7 +240,7 @@
     "Du-lieu/game/config/Custom/PhantomOlympiad.ini": "c1af6d49af70dcc0e32034ae6012d7d50f36c6c371900786ea1a9a4943fbba22",
     "Du-lieu/game/modules/core-modules.txt": "d2f76601ff1b352a53baf21342349d48d2decc9753f26d124183917af32584ac",
     "Du-lieu/game/data/scripts/custom/PlayerGuide/PlayerGuide.java": "3f0fdc17668c9a594db8a9a97877238864149ee232fb5dc21e7fd7425c24bbbe",
-    "Du-lieu/brain/guide_support.py": "fa272a067bbee8ee8e09ded0782cc4d067f9bb839969344d9257f47c7635eb94",
+    "Du-lieu/brain/guide_support.py": "914e139fbc9a1eac80e3fbfaae3e0faefa7974b34b466dadea9efce2781e725d",
     "Du-lieu/brain/knowledge/player_guide_vi.json": "2401782ff6f72ae0f4861d475cd61b87f80d31489f4192e43cd9f81cf40e974a",
     "Du-lieu/brain/setup_brain.bat": "87043d6d97f5d8428755535804c6c861d7bf67d07d2a73344bde3e4dac8b21c5",
     "Du-lieu/game/config/Custom/NpcStatMultipliers.ini": "089714bc21c728f349b636ed1abc35b4169a093a8b843970ea211fa0654b5519",
@@ -707,7 +708,8 @@
     "Du-lieu/game/data/lang/vi/data/scripts/quests/Q00418_PathOfTheArtisan/31963-10.htm": "92a2bf5a5bff3d49c4b0459323ee22bcc1c68a83c77adc833d45e079b7993f29",
     "Du-lieu/game/data/lang/vi/data/scripts/quests/Q00418_PathOfTheArtisan/32052-05.htm": "c177a1f942354f5020c7ead0df4d9d1f4357bea7422562c787e763156ab2c713",
     "Du-lieu/game/data/lang/vi/data/scripts/quests/Q00422_RepentYourSins/30981-01.htm": "5da40dd6844a0f29b3d4fc17907bef99d457f75b8fb6d99559ec53f0b33cb91d",
-    "Du-lieu/game/data/lang/vi/data/scripts/quests/Q00663_SeductiveWhispers/30846-03.htm": "e02f4e780b22ee71a60f64e2a7a7cc4af320abd32c6265c78b46935568f852ea"
+    "Du-lieu/game/data/lang/vi/data/scripts/quests/Q00663_SeductiveWhispers/30846-03.htm": "e02f4e780b22ee71a60f64e2a7a7cc4af320abd32c6265c78b46935568f852ea",
+    "Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminEffects.java": "8475af24da14965aa19b292206c7b01160a6d6c6103aa1858f814bb6d0cd880e"
   },
   "remove_files": {
     "Du-lieu/game/data/teleporters/others/30162.xml": "d7af97393854ee3e9983da5573b99e7d07142f1874bd77c7237b74d2eda7d527"

@@ -103,7 +103,7 @@
   },
   "Du-lieu/libs/GameServer.jar": {
     "kind": "core",
-    "sha256": "432d54dc462bd2c6794cc40ae600a511b6304c58a9bf785cf781c991e1b5a741"
+    "sha256": "5194dadd11ed2dbcc8aae8e8d30be56aa5967153db1a9e37bd163ba47a9fce00"
   },
   "Du-lieu/libs/LoginServer.jar": {
     "kind": "native",
@@ -1041,7 +1041,7 @@
   "Du-lieu/brain/guide_support.py": {
     "kind": "text",
     "asset": "overlays/Du-lieu/brain/guide_support.py",
-    "sha256": "fa272a067bbee8ee8e09ded0782cc4d067f9bb839969344d9257f47c7635eb94"
+    "sha256": "914e139fbc9a1eac80e3fbfaae3e0faefa7974b34b466dadea9efce2781e725d"
   },
   "Du-lieu/brain/knowledge/player_guide_vi.json": {
     "kind": "text",
@@ -3727,5 +3727,14 @@
     "kind": "text",
     "asset": "overlays/Du-lieu/game/data/lang/vi/data/scripts/quests/Q00663_SeductiveWhispers/30846-03.htm",
     "sha256": "e02f4e780b22ee71a60f64e2a7a7cc4af320abd32c6265c78b46935568f852ea"
+  },
+  "Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminEffects.java": {
+    "kind": "patch",
+    "source": "base",
+    "entry": "game/data/scripts/handlers/chat/commands/admin/AdminEffects.java",
+    "base_sha256": "8f615c38f2e74be19af55e60844b8b1a90095fd17f577a945d1b7f1d5c453cbc",
+    "edits": "overlays/Du-lieu/game/data/scripts/handlers/chat/commands/admin/AdminEffects.java.edits.json",
+    "newline": "crlf",
+    "sha256": "8475af24da14965aa19b292206c7b01160a6d6c6103aa1858f814bb6d0cd880e"
   }
 }

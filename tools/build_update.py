@@ -88,11 +88,14 @@ def constants(b):
 def core(runtime,work,home,reference=True):
  runtime=Path(runtime);work=Path(work);classes=work/'classes';classes.mkdir(parents=True,exist_ok=True)
  cp=os.pathsep.join([str(runtime/'libs/GameServer.jar'),str(runtime/'libs/*')])
- source_names=['PatchActions','VietnameseActions','PatchBotChat','BotChatVietnamese','PatchChatMode','PatchNullLocale','PatchLoot','LootToPlayers','PatchHtml','HtmlLanguageFallback','PatchPartyDeath']
+ source_names=['PatchActions','VietnameseActions','PatchBotChat','BotChatVietnamese','PatchChatMode','PatchNullLocale','PatchLoot','LootToPlayers','PatchHtml','HtmlLanguageFallback','PatchPartyDeath','PatchGmVisibility','GmVisibility']
  java('javac',home,'-encoding','UTF-8','-cp',cp,'-d',classes,*[DATA/'java'/(n+'.java') for n in source_names])
  spec=importlib.util.spec_from_file_location('strings',DATA/'constant_strings.py');mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
  mod.MAP=load(DATA/'core-strings.json');mod.found=set()
  hooks={
+  'org/l2jmobius/gameserver/model/actor/Player.class':[('PatchGmVisibility',[])],
+  'org/l2jmobius/gameserver/network/clientpackets/CharacterSelect.class':[('PatchGmVisibility',[])],
+  'org/l2jmobius/gameserver/network/clientpackets/EnterWorld.class':[('PatchGmVisibility',[])],
   'org/l2jmobius/gameserver/network/clientpackets/RequestActionUse.class':[('PatchActions',[])],
   'org/l2jmobius/gameserver/network/serverpackets/CreatureSay.class':[('PatchBotChat',[]),('PatchChatMode',[])],
   'org/l2jmobius/gameserver/data/xml/NpcNameLocalisationData.class':[('PatchNullLocale',[])],
@@ -109,7 +112,7 @@ def core(runtime,work,home,reference=True):
     before=work/'hook.before';after=work/'hook.after';write(before,b)
     java('java',home,'-cp',str(classes)+os.pathsep+cp,patcher,before,after,*args);b=after.read_bytes()
    entries[entry.filename]=b
- for name in ['VietnameseActions','BotChatVietnamese','LootToPlayers','HtmlLanguageFallback']:
+ for name in ['VietnameseActions','BotChatVietnamese','LootToPlayers','HtmlLanguageFallback','GmVisibility']:
   n='org/l2jmobius/gameserver/custom/'+name+'.class';entries[n]=(classes/n).read_bytes()
  # Class-scoped Market labels; never rename methods/fields or global trade keywords.
  mapping=load(DATA/'market-mapping.json');market=load(DATA/'market-market.json');phrases=load(DATA/'market-phrases.json')

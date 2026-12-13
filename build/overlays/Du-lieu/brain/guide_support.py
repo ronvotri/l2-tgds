@@ -26,7 +26,7 @@ def lookup(text):
     if asks_about_visibility(q):
         return {
             'id': 'gmvisibility',
-            'reply': 'Nếu còn quyền GM, gõ //vis vào ô chat để hiện hình. Không cần xóa nhân vật. Nếu đăng nhập lại thấy [Invisible], hãy kiểm tra tùy chọn GMStartupInvisible trong game/config/General.ini.'
+            'reply': 'Nếu còn quyền GM, gõ //vis vào ô chat để hiện hình. Không cần xóa nhân vật. Lần đăng nhập sau vẫn hiện hình. Gõ //invis để ẩn lại và dùng thiết lập GM mặc định cho lần sau.'
         }
     # A real command or a short imperative must reach the native parser, never become a help reply.
     cue = bool(re.search(r'\?|\b(?:huong dan|lam sao|the nao|sao|cach|duoc khong|duoc ko|khong duoc|khong danh|dung nhin|la gi|o dau|lenh|help|khong nhan|khong chuyen|khong doi|khong nap|chi kich lan dau|khong hoat dong|tao bot|tao tai khoan|danh sach|danh muc|list item|id item|biet lure|biet gom)\b', q))

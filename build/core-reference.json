@@ -1972,7 +1972,7 @@
     "org/l2jmobius/gameserver/model/actor/Npc.class": "5b9c41393be1c71b249f855e5a6a60004fa83f493d1be272d3b0c4767b6d93a6",
     "org/l2jmobius/gameserver/model/actor/Playable.class": "113d1b45c1c72a61523133581874daa11db66f210a6f966057fc050006868c8b",
     "org/l2jmobius/gameserver/model/actor/Player$1.class": "3d7f9e219b1b49ed14bd26014a121f0e60a43455149c823f3f3b2f10dbdcb579",
-    "org/l2jmobius/gameserver/model/actor/Player.class": "78c2a6e80b06d641ff09c9c118ffb5cedd8509f3c69239b7ac15ae31b21f919f",
+    "org/l2jmobius/gameserver/model/actor/Player.class": "5378576aaf20e9f1a4474fc38f0e10725f2e905ed171aa3c2f6647dc4c3c2695",
     "org/l2jmobius/gameserver/model/actor/Summon$1.class": "7eadf23b029913d5157eab2f11c3a3d2f8a84b767f2d1b6143bccf597bf1a271",
     "org/l2jmobius/gameserver/model/actor/Summon.class": "07bf4fc0091cc01832b076d4ed67e21e7a33422598a528309422a8992323a1d5",
     "org/l2jmobius/gameserver/model/actor/Tower.class": "86dfb3d9727024e43c39900919a442e3e54f3b4ddaa2d6825031946339f735e1",
@@ -2864,10 +2864,10 @@
     "org/l2jmobius/gameserver/network/clientpackets/CharacterCreate.class": "2888687aa46c532813328dafc29cde38763d4af4ea36fe7e32093881fd266add",
     "org/l2jmobius/gameserver/network/clientpackets/CharacterDelete.class": "a202f15cb6587055d55bd392820f2a8d083efb901183a38bcaa5de94a6427a6d",
     "org/l2jmobius/gameserver/network/clientpackets/CharacterRestore.class": "e2d818861bfd7201f76b64ea10eeefdca9eea96014e562fd781a47df1306e950",
-    "org/l2jmobius/gameserver/network/clientpackets/CharacterSelect.class": "bc48c0b2f85d0b652422b60e06cf49064f40fc90b7d85de94b9e98ea79ca6d18",
+    "org/l2jmobius/gameserver/network/clientpackets/CharacterSelect.class": "f1f02a0d2205117380831dcece9e72f0f2341690e5dc7f979cc4de2d3d9361e7",
     "org/l2jmobius/gameserver/network/clientpackets/ClientPacket.class": "7a5b0bb01c766c094e9719fd544c3f5547632861662bc2dda2cb279d7a5bd631",
     "org/l2jmobius/gameserver/network/clientpackets/DlgAnswer.class": "44ccbc9c14a5185ff957ff4099f67991653a54d89fc8d44e48270feeae319cae",
-    "org/l2jmobius/gameserver/network/clientpackets/EnterWorld.class": "bc35556635142344bfe23a599f6daa2065ac870bc4d6f0127580b6108076f3a6",
+    "org/l2jmobius/gameserver/network/clientpackets/EnterWorld.class": "21fdb73b0084d8c09b3df9dbe88836734af0cd33f0c8304b7343083cf83f8a7c",
     "org/l2jmobius/gameserver/network/clientpackets/FinishRotating.class": "425acae77e1ab6d0efb27bc45b5a056d58dcc1067aa51cbb6aec2167160f58cc",
     "org/l2jmobius/gameserver/network/clientpackets/GameGuardReply.class": "54cb6405c420ffc76aae85b99b0ea6792d1119f4758760cf19057bf881e34a7e",
     "org/l2jmobius/gameserver/network/clientpackets/Logout.class": "1490fa95bb4046a244589517efd8aa57cde1870fcdafbc001d32b21fd0292abc",
@@ -3680,6 +3680,7 @@
     "org/l2jmobius/gameserver/custom/VietnameseActions.class": "7895c7a834b66d645c354e242ec3c8757c3db48c4cf38356e343284cdd9a7e54",
     "org/l2jmobius/gameserver/custom/BotChatVietnamese.class": "a667acb2933d31662898a2d42dc547819e9c47fc7029b92cea81c8a3002e6f93",
     "org/l2jmobius/gameserver/custom/LootToPlayers.class": "9835063ad7b25017664817fbcc2c1fd87124cb8fa2f59371b55c7252b1881f66",
-    "org/l2jmobius/gameserver/custom/HtmlLanguageFallback.class": "03d9a0e35864f497a81ee155de99283e37a01103cb1bf7b88ff3108cf111523e"
+    "org/l2jmobius/gameserver/custom/HtmlLanguageFallback.class": "03d9a0e35864f497a81ee155de99283e37a01103cb1bf7b88ff3108cf111523e",
+    "org/l2jmobius/gameserver/custom/GmVisibility.class": "89dc21721e61a8edc879477b75adcb22fd5451ddc66f420eafc7210bfaf1164f"
   }
 }
